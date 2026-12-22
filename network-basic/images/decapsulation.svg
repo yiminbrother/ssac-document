@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 700" width="880" height="700" font-family="'Noto Sans CJK KR','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#555"/>
+    </marker>
+  </defs>
+  <rect width="880" height="700" fill="#ffffff"/>
+  <text x="440" y="30" text-anchor="middle" font-size="20" font-weight="bold" fill="#222">역캡슐화 과정 (수신 측)</text>
+
+  <!-- row labels -->
+  <g font-size="14" fill="#222">
+    <text x="20" y="85" font-weight="bold">7~5 응용·표현·세션</text><text x="20" y="104" fill="#666">데이터</text>
+    <text x="20" y="205" font-weight="bold">4 전송</text><text x="20" y="224" fill="#666">세그먼트</text>
+    <text x="20" y="325" font-weight="bold">3 네트워크</text><text x="20" y="344" fill="#666">패킷</text>
+    <text x="20" y="445" font-weight="bold">2 데이터링크</text><text x="20" y="464" fill="#666">프레임</text>
+    <text x="20" y="565" font-weight="bold">1 물리</text><text x="20" y="584" fill="#666">비트</text>
+  </g>
+
+  <!-- normal boxes -->
+  <g stroke="#444" stroke-width="1.5">
+    <rect x="230" y="70" width="200" height="44" fill="#dbe7f5"/>
+
+    <rect x="330" y="190" width="200" height="44" fill="#dbe7f5"/>
+
+    <rect x="330" y="310" width="100" height="44" fill="#fde2b8"/>
+    <rect x="430" y="310" width="200" height="44" fill="#dbe7f5"/>
+
+    <rect x="350" y="430" width="100" height="44" fill="#cdeccd"/>
+    <rect x="450" y="430" width="100" height="44" fill="#fde2b8"/>
+    <rect x="550" y="430" width="200" height="44" fill="#dbe7f5"/>
+
+    <rect x="230" y="550" width="590" height="44" fill="#f2f2f2" stroke-dasharray="5,4"/>
+  </g>
+
+  <!-- boxes removed at this layer (red dashed outline) -->
+  <g stroke="#c0392b" stroke-width="2.5" stroke-dasharray="6,3">
+    <rect x="230" y="190" width="100" height="44" fill="#fde2b8"/>
+    <rect x="230" y="310" width="100" height="44" fill="#cdeccd"/>
+    <rect x="230" y="430" width="120" height="44" fill="#e2d4f0"/>
+    <rect x="750" y="430" width="70" height="44" fill="#efe6f7"/>
+  </g>
+
+  <!-- box texts -->
+  <g font-size="14" text-anchor="middle" fill="#222">
+    <text x="330" y="97">데이터</text>
+
+    <text x="280" y="217">TCP 헤더</text><text x="430" y="217">데이터</text>
+
+    <text x="280" y="337">IP 헤더</text><text x="380" y="337">TCP 헤더</text><text x="530" y="337">데이터</text>
+
+    <text x="290" y="457">이더넷 헤더</text><text x="400" y="457">IP 헤더</text><text x="500" y="457">TCP 헤더</text><text x="650" y="457">데이터</text><text x="785" y="457">FCS</text>
+
+    <text x="525" y="577" font-family="monospace" letter-spacing="2">0101 1100 0011 1010 ...</text>
+  </g>
+
+  <!-- removal tags -->
+  <g font-size="12" font-weight="bold" text-anchor="middle" fill="#c0392b">
+    <text x="280" y="184">제거</text>
+    <text x="280" y="304">제거</text>
+    <text x="290" y="424">제거</text>
+    <text x="785" y="424">제거</text>
+  </g>
+
+  <!-- arrows (upward) + step labels -->
+  <g stroke="#555" stroke-width="2" fill="none">
+    <line x1="240" y1="184" x2="240" y2="120" marker-end="url(#arr)"/>
+    <line x1="240" y1="304" x2="240" y2="240" marker-end="url(#arr)"/>
+    <line x1="240" y1="424" x2="240" y2="360" marker-end="url(#arr)"/>
+    <line x1="240" y1="544" x2="240" y2="480" marker-end="url(#arr)"/>
+  </g>
+  <g font-size="13" fill="#555">
+    <text x="256" y="158">4계층: TCP 헤더 제거 (포트로 프로그램 구분) → 응용 프로그램에 전달</text>
+    <text x="256" y="278">3계층: IP 헤더 제거 (목적지 IP가 내 것인지 확인)</text>
+    <text x="256" y="398">2계층: 이더넷 헤더·FCS 제거 (MAC 확인, 오류 검사)</text>
+    <text x="256" y="518">1계층: 신호를 비트로 복원</text>
+  </g>
+
+  <!-- legend -->
+  <rect x="20" y="626" width="840" height="54" rx="8" fill="#f8f8f8" stroke="#ccc"/>
+  <rect x="36" y="640" width="34" height="18" fill="#fde2b8" stroke="#c0392b" stroke-width="2.5" stroke-dasharray="6,3"/>
+  <text x="82" y="654" font-size="14" fill="#222">그 계층에서 확인하고 떼어 내는 부분</text>
+  <text x="440" y="672" text-anchor="middle" font-size="12" fill="#888">※ 송신 측 캡슐화의 반대: 아래에서 위로 올라가며 헤더(와 트레일러)를 하나씩 떼어, 마지막에 데이터만 남는다</text>
+</svg>

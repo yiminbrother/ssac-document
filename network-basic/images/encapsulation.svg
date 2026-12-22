@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 740" width="880" height="740" font-family="'Noto Sans CJK KR','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#555"/>
+    </marker>
+  </defs>
+  <rect width="880" height="740" fill="#ffffff"/>
+  <text x="440" y="30" text-anchor="middle" font-size="20" font-weight="bold" fill="#222">캡슐화 과정 (송신 측)</text>
+
+  <!-- row labels -->
+  <g font-size="14" fill="#222">
+    <text x="20" y="85" font-weight="bold">7~5 응용·표현·세션</text><text x="20" y="104" fill="#666">데이터</text>
+    <text x="20" y="205" font-weight="bold">4 전송</text><text x="20" y="224" fill="#666">세그먼트</text>
+    <text x="20" y="325" font-weight="bold">3 네트워크</text><text x="20" y="344" fill="#666">패킷</text>
+    <text x="20" y="445" font-weight="bold">2 데이터링크</text><text x="20" y="464" fill="#666">프레임</text>
+    <text x="20" y="565" font-weight="bold">1 물리</text><text x="20" y="584" fill="#666">비트</text>
+  </g>
+
+  <!-- boxes -->
+  <g stroke="#444" stroke-width="1.5">
+    <rect x="230" y="70" width="200" height="44" fill="#dbe7f5"/>
+
+    <rect x="230" y="190" width="100" height="44" fill="#fde2b8"/>
+    <rect x="330" y="190" width="200" height="44" fill="#dbe7f5"/>
+
+    <rect x="230" y="310" width="100" height="44" fill="#cdeccd"/>
+    <rect x="330" y="310" width="100" height="44" fill="#fde2b8"/>
+    <rect x="430" y="310" width="200" height="44" fill="#dbe7f5"/>
+
+    <rect x="230" y="430" width="120" height="44" fill="#e2d4f0"/>
+    <rect x="350" y="430" width="100" height="44" fill="#cdeccd"/>
+    <rect x="450" y="430" width="100" height="44" fill="#fde2b8"/>
+    <rect x="550" y="430" width="200" height="44" fill="#dbe7f5"/>
+    <rect x="750" y="430" width="70" height="44" fill="#efe6f7"/>
+
+    <rect x="230" y="550" width="590" height="44" fill="#f2f2f2" stroke-dasharray="5,4"/>
+  </g>
+
+  <!-- box texts -->
+  <g font-size="14" text-anchor="middle" fill="#222">
+    <text x="330" y="97">데이터</text>
+
+    <text x="280" y="217">TCP 헤더</text><text x="430" y="217">데이터</text>
+
+    <text x="280" y="337">IP 헤더</text><text x="380" y="337">TCP 헤더</text><text x="530" y="337">데이터</text>
+
+    <text x="290" y="457">이더넷 헤더</text><text x="400" y="457">IP 헤더</text><text x="500" y="457">TCP 헤더</text><text x="650" y="457">데이터</text><text x="785" y="457">FCS</text>
+
+    <text x="525" y="577" font-family="monospace" letter-spacing="2">0101 1100 0011 1010 ...</text>
+  </g>
+
+  <!-- brackets: header (orange) / payload (blue) / trailer (gray) -->
+  <g fill="none" stroke-width="1.8">
+    <g stroke="#1d4ed8">
+      <path d="M230,120 V128 H430 V120"/>
+      <path d="M330,240 V248 H530 V240"/>
+      <path d="M330,360 V368 H630 V360"/>
+      <path d="M350,480 V488 H750 V480"/>
+    </g>
+    <g stroke="#b45309">
+      <path d="M230,240 V248 H330 V240"/>
+      <path d="M230,360 V368 H330 V360"/>
+      <path d="M230,480 V488 H350 V480"/>
+    </g>
+    <path d="M750,480 V488 H820 V480" stroke="#777"/>
+  </g>
+  <g font-size="12" text-anchor="middle">
+    <g fill="#1d4ed8">
+      <text x="330" y="146">페이로드 (보낼 내용)</text>
+      <text x="430" y="266">페이로드 (데이터)</text>
+      <text x="480" y="386">페이로드 (세그먼트 전체)</text>
+      <text x="550" y="506">페이로드 (IP 패킷 전체)</text>
+    </g>
+    <g fill="#b45309">
+      <text x="280" y="266">헤더</text>
+      <text x="280" y="386">헤더</text>
+      <text x="290" y="506">헤더</text>
+    </g>
+    <text x="785" y="506" fill="#777">트레일러</text>
+  </g>
+
+  <!-- arrows + step labels -->
+  <g stroke="#555" stroke-width="2" fill="none">
+    <line x1="240" y1="154" x2="240" y2="184" marker-end="url(#arr)"/>
+    <line x1="240" y1="274" x2="240" y2="304" marker-end="url(#arr)"/>
+    <line x1="240" y1="394" x2="240" y2="424" marker-end="url(#arr)"/>
+    <line x1="240" y1="514" x2="240" y2="544" marker-end="url(#arr)"/>
+  </g>
+  <g font-size="13" fill="#555">
+    <text x="256" y="174">4계층: 앞에 TCP 헤더 추가 (포트 번호, 순서 번호)</text>
+    <text x="256" y="294">3계층: 앞에 IP 헤더 추가 (출발지·목적지 IP 주소)</text>
+    <text x="256" y="414">2계층: 앞에 이더넷 헤더, 뒤에 FCS 추가 (MAC 주소, 오류 검출)</text>
+    <text x="256" y="534">1계층: 전기·광·전파 신호로 변환</text>
+  </g>
+
+  <!-- legend -->
+  <rect x="20" y="620" width="840" height="92" rx="8" fill="#f8f8f8" stroke="#ccc"/>
+  <g font-size="14" fill="#222">
+    <text x="36" y="647"><tspan font-weight="bold" fill="#b45309">헤더(Header)</tspan>: 데이터를 목적지까지 보내기 위한 제어 정보 (주소, 순서 번호 등)  ≒ 택배 송장</text>
+    <text x="36" y="672"><tspan font-weight="bold" fill="#1d4ed8">페이로드(Payload)</tspan>: 실제로 운반하는 내용. 바로 위 계층에서 받은 것 전체가 페이로드  ≒ 상자 속 물건</text>
+    <text x="36" y="697"><tspan font-weight="bold" fill="#777">트레일러(Trailer)</tspan>: 데이터 뒤에 붙는 정보 (이더넷의 FCS)</text>
+  </g>
+
+  <text x="440" y="730" text-anchor="middle" font-size="12" fill="#888">※ 한 계층의 헤더 + 페이로드가 바로 아래 계층의 페이로드가 된다. 수신 측은 이 과정을 거꾸로 진행하며 헤더를 하나씩 뗀다 (역캡슐화)</text>
+</svg>
