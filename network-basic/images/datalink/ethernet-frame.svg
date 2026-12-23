@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 250" width="880" height="250" font-family="'Noto Sans CJK KR','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif">
+  <rect width="880" height="250" fill="#ffffff"/>
+  <text x="440" y="30" text-anchor="middle" font-size="20" font-weight="bold" fill="#222">이더넷 프레임 구조</text>
+  <g stroke="#444" stroke-width="1.5">
+    <rect x="70" y="100" width="110" height="56" fill="#eeeeee"/>
+    <rect x="180" y="100" width="110" height="56" fill="#e2d4f0"/>
+    <rect x="290" y="100" width="110" height="56" fill="#e2d4f0"/>
+    <rect x="400" y="100" width="70" height="56" fill="#e2d4f0"/>
+    <rect x="470" y="100" width="260" height="56" fill="#dbe7f5"/>
+    <rect x="730" y="100" width="80" height="56" fill="#efe6f7"/>
+  </g>
+  <g font-size="14" text-anchor="middle" fill="#222">
+    <text x="125.0" y="124">Preamble+SFD</text><text x="125.0" y="144" font-size="12" fill="#666">8바이트</text>
+    <text x="235.0" y="124">목적지 MAC</text><text x="235.0" y="144" font-size="12" fill="#666">6바이트</text>
+    <text x="345.0" y="124">출발지 MAC</text><text x="345.0" y="144" font-size="12" fill="#666">6바이트</text>
+    <text x="435.0" y="124">타입</text><text x="435.0" y="144" font-size="12" fill="#666">2바이트</text>
+    <text x="600.0" y="124">데이터</text><text x="600.0" y="144" font-size="12" fill="#666">46~1500바이트</text>
+    <text x="770.0" y="124">FCS</text><text x="770.0" y="144" font-size="12" fill="#666">4바이트</text>
+  </g>
+  <g fill="none" stroke-width="1.8">
+    <path d="M70,92 V84 H180 V92" stroke="#777"/>
+    <path d="M180,92 V84 H470 V92" stroke="#7b4fa3"/>
+    <path d="M470,92 V84 H730 V92" stroke="#1d4ed8"/>
+    <path d="M730,92 V84 H810 V92" stroke="#777"/>
+    <path d="M180,164 V172 H730 V164" stroke="#c0392b"/>
+  </g>
+  <g font-size="12" text-anchor="middle">
+    <text x="125" y="76" fill="#777">시작 신호</text>
+    <text x="325" y="76" fill="#7b4fa3" font-weight="bold">이더넷 헤더 (14바이트)</text>
+    <text x="600" y="76" fill="#1d4ed8" font-weight="bold">페이로드 = 3계층 패킷</text>
+    <text x="770" y="76" fill="#777">트레일러</text>
+    <text x="455" y="190" fill="#c0392b" font-weight="bold">FCS는 목적지 MAC부터 데이터까지 계산한 CRC 값</text>
+  </g>
+  <text x="440" y="226" text-anchor="middle" font-size="13" fill="#555">프레임 크기: 최소 64바이트(14 + 46 + 4), 최대 1518바이트(14 + 1500 + 4) — 데이터 최대 1500바이트가 MTU</text>
+</svg>

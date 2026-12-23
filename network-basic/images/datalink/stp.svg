@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 390" width="760" height="390" font-family="'Noto Sans CJK KR','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif">
+  <rect width="760" height="390" fill="#ffffff"/>
+  <text x="380" y="30" text-anchor="middle" font-size="20" font-weight="bold" fill="#222">STP 적용 후: 루프를 끊어 트리 구조로</text>
+
+  <!-- active links -->
+  <g stroke="#27ae60" stroke-width="3">
+    <line x1="380" y1="110" x2="200" y2="270"/>
+    <line x1="380" y1="110" x2="560" y2="270"/>
+    <line x1="260" y1="270" x2="440" y2="270"/>
+  </g>
+  <!-- blocked part -->
+  <line x1="440" y1="270" x2="500" y2="270" stroke="#bbb" stroke-width="3" stroke-dasharray="6,5"/>
+
+  <!-- switches -->
+  <rect x="320" y="85" width="120" height="50" rx="10" fill="#2f3640" stroke="#f1c40f" stroke-width="3"/>
+  <text x="380" y="115" text-anchor="middle" font-size="14" fill="#fff" font-weight="bold">SW1</text>
+  <text x="380" y="70" text-anchor="middle" font-size="13" fill="#b7950b" font-weight="bold">루트 브리지 (Bridge ID 가장 낮음)</text>
+  <rect x="140" y="245" width="120" height="50" rx="10" fill="#2f3640" stroke="#111" stroke-width="1.5"/>
+  <text x="200" y="275" text-anchor="middle" font-size="14" fill="#fff" font-weight="bold">SW2</text>
+  <rect x="500" y="245" width="120" height="50" rx="10" fill="#2f3640" stroke="#111" stroke-width="1.5"/>
+  <text x="560" y="275" text-anchor="middle" font-size="14" fill="#fff" font-weight="bold">SW3</text>
+  <text x="200" y="315" text-anchor="middle" font-size="11" fill="#666">Bridge ID: SW2 &lt; SW3</text>
+
+  <!-- port tags -->
+  <g font-size="12" font-weight="bold" text-anchor="middle">
+    <rect x="322" y="135" width="36" height="20" rx="4" fill="#d6eaf8" stroke="#2e86c1"/><text x="340" y="149" fill="#1b4f72">DP</text>
+    <rect x="402" y="135" width="36" height="20" rx="4" fill="#d6eaf8" stroke="#2e86c1"/><text x="420" y="149" fill="#1b4f72">DP</text>
+    <rect x="222" y="225" width="36" height="20" rx="4" fill="#d5f5e3" stroke="#27ae60"/><text x="240" y="239" fill="#145a32">RP</text>
+    <rect x="502" y="225" width="36" height="20" rx="4" fill="#d5f5e3" stroke="#27ae60"/><text x="520" y="239" fill="#145a32">RP</text>
+    <rect x="272" y="260" width="36" height="20" rx="4" fill="#d6eaf8" stroke="#2e86c1"/><text x="290" y="274" fill="#1b4f72">DP</text>
+    <rect x="452" y="260" width="40" height="20" rx="4" fill="#fadbd8" stroke="#c0392b"/><text x="472" y="274" fill="#922b21">차단</text>
+  </g>
+  <g stroke="#c0392b" stroke-width="3">
+    <line x1="462" y1="286" x2="482" y2="306"/><line x1="482" y1="286" x2="462" y2="306"/>
+  </g>
+  <text x="472" y="324" text-anchor="middle" font-size="12" fill="#c0392b" font-weight="bold">Blocking (예비 경로)</text>
+
+  <!-- legend -->
+  <g font-size="12" fill="#333">
+    <rect x="30" y="80" width="30" height="16" rx="3" fill="#d5f5e3" stroke="#27ae60"/><text x="68" y="93">RP: 루트 포트</text>
+    <rect x="30" y="104" width="30" height="16" rx="3" fill="#d6eaf8" stroke="#2e86c1"/><text x="68" y="117">DP: 지정 포트</text>
+    <rect x="30" y="128" width="30" height="16" rx="3" fill="#fadbd8" stroke="#c0392b"/><text x="68" y="141">차단 포트</text>
+  </g>
+
+  <text x="380" y="355" text-anchor="middle" font-size="12" fill="#666">SW3의 포트 하나를 막아 루프가 사라짐 → 브로드캐스트가 한 번씩만 전달된다</text>
+  <text x="380" y="375" text-anchor="middle" font-size="12" fill="#666">SW1–SW3 링크가 끊기면 차단했던 포트를 Forwarding으로 바꿔 예비 경로로 사용</text>
+</svg>

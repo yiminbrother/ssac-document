@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" width="760" height="400" font-family="'Noto Sans CJK KR','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif">
+  <defs>
+    <marker id="aB" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1f6fb2"/></marker>
+  </defs>
+  <rect width="760" height="400" fill="#ffffff"/>
+  <text x="380" y="30" text-anchor="middle" font-size="20" font-weight="bold" fill="#222">VLAN: 스위치 한 대를 여러 LAN으로 나누기</text>
+
+  <!-- VLAN groups -->
+  <rect x="35" y="55" width="140" height="290" rx="12" fill="#f0f6fc" stroke="#2e86c1" stroke-width="1.5" stroke-dasharray="6,4"/>
+  <rect x="585" y="55" width="140" height="290" rx="12" fill="#eff9f2" stroke="#27ae60" stroke-width="1.5" stroke-dasharray="6,4"/>
+  <text x="105" y="73" text-anchor="middle" font-size="13" font-weight="bold" fill="#1f6fb2">VLAN 10 (영업팀)</text>
+  <text x="655" y="73" text-anchor="middle" font-size="13" font-weight="bold" fill="#1e8449">VLAN 20 (개발팀)</text>
+
+  <!-- links -->
+  <g stroke-width="2.5">
+    <line x1="150" y1="102" x2="300" y2="185" stroke="#2e86c1"/>
+    <line x1="150" y1="298" x2="300" y2="215" stroke="#2e86c1"/>
+    <line x1="610" y1="102" x2="460" y2="185" stroke="#27ae60"/>
+    <line x1="610" y1="298" x2="460" y2="215" stroke="#27ae60"/>
+  </g>
+
+  <!-- PCs -->
+  <rect x="60" y="80" width="90" height="44" rx="7" fill="#d6eaf8" stroke="#444" stroke-width="1.5"/>
+  <text x="105" y="107" text-anchor="middle" font-size="14" fill="#222">PC A</text>
+  <rect x="60" y="276" width="90" height="44" rx="7" fill="#d6eaf8" stroke="#444" stroke-width="1.5"/>
+  <text x="105" y="303" text-anchor="middle" font-size="14" fill="#222">PC B</text>
+  <rect x="610" y="80" width="90" height="44" rx="7" fill="#d5f5e3" stroke="#444" stroke-width="1.5"/>
+  <text x="655" y="107" text-anchor="middle" font-size="14" fill="#222">PC C</text>
+  <rect x="610" y="276" width="90" height="44" rx="7" fill="#d5f5e3" stroke="#444" stroke-width="1.5"/>
+  <text x="655" y="303" text-anchor="middle" font-size="14" fill="#222">PC D</text>
+
+  <!-- switch -->
+  <rect x="300" y="175" width="160" height="50" rx="10" fill="#2f3640" stroke="#111" stroke-width="1.5"/>
+  <text x="380" y="205" text-anchor="middle" font-size="15" fill="#fff" font-weight="bold">스위치 1대</text>
+  <g fill="#fff" stroke="#111" stroke-width="1.5">
+    <circle cx="300" cy="185" r="9"/><circle cx="300" cy="215" r="9"/><circle cx="460" cy="185" r="9"/><circle cx="460" cy="215" r="9"/>
+  </g>
+  <g font-size="11" text-anchor="middle" fill="#111">
+    <text x="300" y="189">1</text><text x="300" y="219">2</text><text x="460" y="189">3</text><text x="460" y="219">4</text>
+  </g>
+
+  <!-- broadcast from A -->
+  <g fill="none" stroke="#1f6fb2" stroke-width="3.5">
+    <path d="M165,88 L285,155" marker-end="url(#aB)"/>
+    <path d="M285,245 L165,312" marker-end="url(#aB)"/>
+  </g>
+  <text x="380" y="150" text-anchor="middle" font-size="12" fill="#1f6fb2" font-weight="bold">PC A의 브로드캐스트</text>
+  <text x="380" y="166" text-anchor="middle" font-size="12" fill="#1f6fb2" font-weight="bold">→ 같은 VLAN 10의 PC B에만 전달</text>
+
+  <!-- blocked -->
+  <g stroke="#c0392b" stroke-width="3">
+    <line x1="525" y1="134" x2="545" y2="154"/><line x1="545" y1="134" x2="525" y2="154"/>
+    <line x1="525" y1="247" x2="545" y2="267"/><line x1="545" y1="247" x2="525" y2="267"/>
+  </g>
+  <text x="535" y="205" text-anchor="middle" font-size="12" fill="#c0392b" font-weight="bold">전달 안 됨</text>
+
+  <text x="380" y="370" text-anchor="middle" font-size="12" fill="#666">VLAN 하나 = 브로드캐스트 도메인 하나. 같은 스위치에 꽂혀 있어도 VLAN이 다르면 다른 네트워크다</text>
+  <text x="380" y="390" text-anchor="middle" font-size="12" fill="#666">VLAN 10과 VLAN 20이 통신하려면 라우터나 L3 스위치를 거쳐야 한다</text>
+</svg>
