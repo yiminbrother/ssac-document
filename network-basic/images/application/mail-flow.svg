@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 372" width="880" height="372" font-family="'Noto Sans CJK KR','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif">
+  <defs><marker id="aO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#e67e22"/></marker><marker id="aG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#27ae60"/></marker><marker id="aP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#8e44ad"/></marker><marker id="sP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8e44ad"/></marker></defs>
+  <rect width="880" height="372" fill="#ffffff"/>
+  <text x="440" y="30" text-anchor="middle" font-size="20" font-weight="bold" fill="#222">메일이 전달되는 과정: kim@a.com → lee@b.com</text>
+  <rect x="22" y="192" width="140" height="52" rx="7" fill="#fde2b8" stroke="#444" stroke-width="1.5"/>
+  <text x="92" y="212" text-anchor="middle" font-size="14" fill="#222">kim의 메일 앱</text>
+  <text x="92" y="229" text-anchor="middle" font-size="11" fill="#555">보내는 사람</text>
+  <rect x="252" y="192" width="144" height="52" rx="7" fill="#d6eaf8" stroke="#444" stroke-width="1.5"/>
+  <text x="324" y="212" text-anchor="middle" font-size="14" fill="#222">a.com 메일 서버</text>
+  <text x="324" y="229" text-anchor="middle" font-size="11" fill="#555">kim의 메일 서버</text>
+  <rect x="484" y="192" width="144" height="52" rx="7" fill="#d5f5e3" stroke="#444" stroke-width="1.5"/>
+  <text x="556" y="212" text-anchor="middle" font-size="14" fill="#222">b.com 메일 서버</text>
+  <text x="556" y="229" text-anchor="middle" font-size="11" fill="#555">lee의 메일 서버</text>
+  <rect x="718" y="192" width="140" height="52" rx="7" fill="#fde2b8" stroke="#444" stroke-width="1.5"/>
+  <text x="788" y="212" text-anchor="middle" font-size="14" fill="#222">lee의 메일 앱</text>
+  <text x="788" y="229" text-anchor="middle" font-size="11" fill="#555">받는 사람</text>
+  <rect x="252" y="68" width="144" height="40" rx="7" fill="#f4ecf7" stroke="#444" stroke-width="1.5"/>
+  <text x="324" y="93" text-anchor="middle" font-size="14" fill="#222">DNS 서버</text>
+  <path d="M324,190 L324,111" fill="none" stroke="#8e44ad" stroke-width="3" marker-end="url(#aP)" marker-start="url(#sP)"/>
+  <text x="340" y="143" text-anchor="start" font-size="13" font-weight="bold" fill="#6c3483">② "b.com의 메일 서버는 어디인가요?"</text>
+  <text x="340" y="162" text-anchor="start" font-size="12" fill="#555">MX 레코드로 찾는다</text>
+  <path d="M167,218 L249,218" fill="none" stroke="#e67e22" stroke-width="3" marker-end="url(#aO)"/>
+  <text x="208" y="206" text-anchor="middle" font-size="13" font-weight="bold" fill="#a04000">① 보냄</text>
+  <text x="208" y="242" text-anchor="middle" font-size="12" font-weight="bold" fill="#a04000">SMTP</text>
+  <path d="M399,218 L481,218" fill="none" stroke="#e67e22" stroke-width="3" marker-end="url(#aO)"/>
+  <text x="440" y="206" text-anchor="middle" font-size="13" font-weight="bold" fill="#a04000">③ 전달</text>
+  <text x="440" y="242" text-anchor="middle" font-size="12" font-weight="bold" fill="#a04000">SMTP</text>
+  <path d="M631,218 L713,218" fill="none" stroke="#27ae60" stroke-width="3" marker-end="url(#aG)"/>
+  <text x="672" y="206" text-anchor="middle" font-size="13" font-weight="bold" fill="#1e8449">④ 읽음</text>
+  <text x="672" y="242" text-anchor="middle" font-size="12" font-weight="bold" fill="#1e8449">IMAP, POP3</text>
+  <rect x="484" y="266" width="144" height="34" rx="5" fill="#fff" stroke="#444" stroke-width="1.3"/>
+  <text x="556" y="288" text-anchor="middle" font-size="12" fill="#222">lee의 메일함에 보관</text>
+  <line x1="556" y1="245" x2="556" y2="265" stroke="#777" stroke-width="1.5"/>
+  <text x="440" y="330" text-anchor="middle" font-size="12" fill="#666">보내고 전달할 때는 SMTP, 메일함에서 읽을 때는 IMAP이나 POP3를 쓴다</text>
+  <text x="440" y="350" text-anchor="middle" font-size="12" fill="#666">lee의 PC가 꺼져 있어도 메일은 b.com 서버에 남아 있어서 나중에 읽을 수 있다</text>
+</svg>

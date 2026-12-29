@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 608" width="880" height="608" font-family="'Noto Sans CJK KR','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif">
+  <defs><marker id="aO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#e67e22"/></marker><marker id="aG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#27ae60"/></marker></defs>
+  <rect width="880" height="608" fill="#ffffff"/>
+  <text x="440" y="30" text-anchor="middle" font-size="20" font-weight="bold" fill="#222">DHCP로 IP 주소를 받는 과정 (DORA)</text>
+  <line x1="220" y1="90" x2="220" y2="520" stroke="#999" stroke-width="2"/>
+  <rect x="135" y="50" width="170" height="40" rx="7" fill="#fde2b8" stroke="#444" stroke-width="1.5"/>
+  <text x="220" y="75" text-anchor="middle" font-size="15" font-weight="bold" fill="#222">PC (클라이언트)</text>
+  <line x1="660" y1="90" x2="660" y2="520" stroke="#999" stroke-width="2"/>
+  <rect x="575" y="50" width="170" height="40" rx="7" fill="#d5f5e3" stroke="#444" stroke-width="1.5"/>
+  <text x="660" y="75" text-anchor="middle" font-size="15" font-weight="bold" fill="#222">공유기 (DHCP 서버)</text>
+  <path d="M223,133 L657,167" fill="none" stroke="#e67e22" stroke-width="3.5" marker-end="url(#aO)"/>
+  <rect x="290" y="112" width="300" height="76" rx="8" fill="#fef5e7" stroke="#e67e22" stroke-width="1.5"/>
+  <text x="440" y="135" text-anchor="middle" font-size="15" font-weight="bold" fill="#222">① 탐색 (Discover)</text>
+  <text x="440" y="155" text-anchor="middle" font-size="14" font-weight="bold" fill="#a04000">모두에게 (브로드캐스트)</text>
+  <text x="440" y="175" text-anchor="middle" font-size="12" fill="#555">"DHCP 서버 있나요?"</text>
+  <text x="206" y="136" text-anchor="end" font-size="13" font-weight="bold" fill="#34495e">IP 없음</text>
+  <text x="206" y="153" text-anchor="end" font-size="11" fill="#777">서버 주소도 모름</text>
+  <path d="M657,233 L223,267" fill="none" stroke="#27ae60" stroke-width="3.5" marker-end="url(#aG)"/>
+  <rect x="290" y="212" width="300" height="76" rx="8" fill="#eafaf1" stroke="#27ae60" stroke-width="1.5"/>
+  <text x="440" y="235" text-anchor="middle" font-size="15" font-weight="bold" fill="#222">② 제안 (Offer)</text>
+  <text x="440" y="255" text-anchor="middle" font-size="14" font-weight="bold" fill="#1e8449">192.168.0.10</text>
+  <text x="440" y="275" text-anchor="middle" font-size="12" fill="#555">"이 주소 쓸래요?"</text>
+  <text x="674" y="236" text-anchor="start" font-size="13" font-weight="bold" fill="#34495e">남는 주소를 고름</text>
+  <text x="674" y="253" text-anchor="start" font-size="11" fill="#777">192.168.0.10</text>
+  <path d="M223,333 L657,367" fill="none" stroke="#e67e22" stroke-width="3.5" marker-end="url(#aO)"/>
+  <rect x="290" y="312" width="300" height="76" rx="8" fill="#fef5e7" stroke="#e67e22" stroke-width="1.5"/>
+  <text x="440" y="335" text-anchor="middle" font-size="15" font-weight="bold" fill="#222">③ 요청 (Request)</text>
+  <text x="440" y="355" text-anchor="middle" font-size="14" font-weight="bold" fill="#a04000">모두에게 (브로드캐스트)</text>
+  <text x="440" y="375" text-anchor="middle" font-size="12" fill="#555">"그 주소 쓸게요"</text>
+  <text x="206" y="336" text-anchor="end" font-size="13" font-weight="bold" fill="#34495e">제안을 고름</text>
+  <path d="M657,433 L223,467" fill="none" stroke="#27ae60" stroke-width="3.5" marker-end="url(#aG)"/>
+  <rect x="290" y="412" width="300" height="76" rx="8" fill="#eafaf1" stroke="#27ae60" stroke-width="1.5"/>
+  <text x="440" y="435" text-anchor="middle" font-size="15" font-weight="bold" fill="#222">④ 확인 (Ack)</text>
+  <text x="440" y="455" text-anchor="middle" font-size="14" font-weight="bold" fill="#1e8449">192.168.0.10 + 네트워크 설정</text>
+  <text x="440" y="475" text-anchor="middle" font-size="12" fill="#555">"네, 쓰세요"</text>
+  <text x="206" y="470" text-anchor="end" font-size="13" font-weight="bold" fill="#34495e">설정 완료</text>
+  <text x="206" y="487" text-anchor="end" font-size="11" fill="#777">192.168.0.10</text>
+  <text x="674" y="436" text-anchor="start" font-size="13" font-weight="bold" fill="#34495e">빌려줬다고 기록</text>
+  <text x="674" y="453" text-anchor="start" font-size="11" fill="#777">임대 시작</text>
+  <text x="440" y="556" text-anchor="middle" font-size="12" fill="#666">네트워크 설정: 서브넷 마스크, 기본 게이트웨이, DNS 서버, 임대 시간</text>
+  <text x="440" y="576" text-anchor="middle" font-size="12" fill="#666">③도 모두에게 보내므로, 선택받지 못한 다른 DHCP 서버도 결과를 알 수 있다</text>
+</svg>

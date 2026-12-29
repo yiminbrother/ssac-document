@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 552" width="880" height="552" font-family="'Noto Sans CJK KR','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif">
+  <defs><marker id="aO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#e67e22"/></marker><marker id="aG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#27ae60"/></marker></defs>
+  <rect width="880" height="552" fill="#ffffff"/>
+  <text x="440" y="30" text-anchor="middle" font-size="20" font-weight="bold" fill="#222">BOOTP: 디스크 없는 컴퓨터가 켜지는 과정</text>
+  <line x1="220" y1="90" x2="220" y2="476" stroke="#999" stroke-width="2"/>
+  <rect x="135" y="50" width="170" height="40" rx="7" fill="#fde2b8" stroke="#444" stroke-width="1.5"/>
+  <text x="220" y="75" text-anchor="middle" font-size="15" font-weight="bold" fill="#222">디스크 없는 컴퓨터</text>
+  <line x1="660" y1="90" x2="660" y2="476" stroke="#999" stroke-width="2"/>
+  <rect x="575" y="50" width="170" height="40" rx="7" fill="#d5f5e3" stroke="#444" stroke-width="1.5"/>
+  <text x="660" y="75" text-anchor="middle" font-size="15" font-weight="bold" fill="#222">BOOTP 서버</text>
+  <path d="M223,133 L657,167" fill="none" stroke="#e67e22" stroke-width="3.5" marker-end="url(#aO)"/>
+  <rect x="285" y="112" width="310" height="76" rx="8" fill="#fef5e7" stroke="#e67e22" stroke-width="1.5"/>
+  <text x="440" y="135" text-anchor="middle" font-size="15" font-weight="bold" fill="#222">① BOOTP 요청 (브로드캐스트)</text>
+  <text x="440" y="155" text-anchor="middle" font-size="14" font-weight="bold" fill="#a04000">내 MAC 주소 = AA</text>
+  <text x="440" y="175" text-anchor="middle" font-size="12" fill="#555">"제 IP 주소는 뭔가요?"</text>
+  <text x="206" y="136" text-anchor="end" font-size="13" font-weight="bold" fill="#34495e">IP 없음</text>
+  <text x="206" y="153" text-anchor="end" font-size="11" fill="#777">MAC 주소만 앎</text>
+  <text x="674" y="170" text-anchor="start" font-size="13" font-weight="bold" fill="#34495e">표에서 AA를 찾음</text>
+  <text x="674" y="187" text-anchor="start" font-size="11" fill="#777">AA = 192.168.0.10</text>
+  <path d="M657,233 L223,267" fill="none" stroke="#27ae60" stroke-width="3.5" marker-end="url(#aG)"/>
+  <rect x="285" y="212" width="310" height="76" rx="8" fill="#eafaf1" stroke="#27ae60" stroke-width="1.5"/>
+  <text x="440" y="235" text-anchor="middle" font-size="15" font-weight="bold" fill="#222">② BOOTP 응답</text>
+  <text x="440" y="255" text-anchor="middle" font-size="14" font-weight="bold" fill="#1e8449">IP = 192.168.0.10</text>
+  <text x="440" y="275" text-anchor="middle" font-size="12" fill="#555">"boot.img 파일로 부팅하세요"</text>
+  <text x="206" y="270" text-anchor="end" font-size="13" font-weight="bold" fill="#34495e">IP 설정</text>
+  <text x="206" y="287" text-anchor="end" font-size="11" fill="#777">192.168.0.10</text>
+  <path d="M223,323 L657,357" fill="none" stroke="#e67e22" stroke-width="3.5" marker-end="url(#aO)"/>
+  <rect x="285" y="312" width="310" height="56" rx="8" fill="#fef5e7" stroke="#e67e22" stroke-width="1.5"/>
+  <text x="440" y="335" text-anchor="middle" font-size="15" font-weight="bold" fill="#222">③ 부팅 파일 요청 (TFTP)</text>
+  <text x="440" y="355" text-anchor="middle" font-size="12" fill="#555">"boot.img 주세요"</text>
+  <path d="M657,403 L223,437" fill="none" stroke="#27ae60" stroke-width="3.5" marker-end="url(#aG)"/>
+  <rect x="285" y="392" width="310" height="56" rx="8" fill="#eafaf1" stroke="#27ae60" stroke-width="1.5"/>
+  <text x="440" y="415" text-anchor="middle" font-size="15" font-weight="bold" fill="#222">④ 부팅 파일 전송 (TFTP)</text>
+  <text x="440" y="435" text-anchor="middle" font-size="14" font-weight="bold" fill="#1e8449">운영체제가 들어 있는 파일</text>
+  <text x="206" y="440" text-anchor="end" font-size="13" font-weight="bold" fill="#34495e">운영체제 시작</text>
+  <text x="440" y="510" text-anchor="middle" font-size="12" fill="#666">BOOTP는 IP 주소와 부팅 파일의 위치만 알려 주고, 파일은 TFTP로 따로 받는다</text>
+  <text x="440" y="530" text-anchor="middle" font-size="12" fill="#666">부팅 파일을 다른 서버에 두기도 한다. 그림은 한 서버가 둘 다 맡은 예다</text>
+</svg>

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 326" width="880" height="326" font-family="'Noto Sans CJK KR','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif">
+  <defs><marker id="aK" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#555555"/></marker></defs>
+  <rect width="880" height="326" fill="#ffffff"/>
+  <text x="440" y="30" text-anchor="middle" font-size="20" font-weight="bold" fill="#222">주소창에 https://www.example.com을 입력하면</text>
+  <rect x="20" y="60" width="148" height="134" rx="8" fill="#f4ecf7" stroke="#8e44ad" stroke-width="1.8"/>
+  <text x="94" y="88" text-anchor="middle" font-size="15" font-weight="bold" fill="#222">① DNS</text>
+  <text x="94" y="109" text-anchor="middle" font-size="12" font-weight="bold" fill="#6c3483">7계층</text>
+  <text x="94" y="152" text-anchor="middle" font-size="13" fill="#222">IP 주소를 찾는다</text>
+  <rect x="20" y="206" width="148" height="40" rx="6" fill="#f8f8f8" stroke="#bbb" stroke-width="1.2"/>
+  <text x="94" y="231" text-anchor="middle" font-size="13" fill="#444">전화번호 찾기</text>
+  <path d="M169,127 L192,127" fill="none" stroke="#555555" stroke-width="3" marker-end="url(#aK)"/>
+  <rect x="193" y="60" width="148" height="134" rx="8" fill="#ebf5fb" stroke="#2980b9" stroke-width="1.8"/>
+  <text x="267" y="88" text-anchor="middle" font-size="15" font-weight="bold" fill="#222">② TCP</text>
+  <text x="267" y="109" text-anchor="middle" font-size="12" font-weight="bold" fill="#1a5276">4계층</text>
+  <text x="267" y="152" text-anchor="middle" font-size="13" fill="#222">서버와 연결한다</text>
+  <rect x="193" y="206" width="148" height="40" rx="6" fill="#f8f8f8" stroke="#bbb" stroke-width="1.2"/>
+  <text x="267" y="231" text-anchor="middle" font-size="13" fill="#444">전화 걸기</text>
+  <path d="M342,127 L365,127" fill="none" stroke="#555555" stroke-width="3" marker-end="url(#aK)"/>
+  <rect x="366" y="60" width="148" height="134" rx="8" fill="#fdecea" stroke="#c0392b" stroke-width="1.8"/>
+  <text x="440" y="88" text-anchor="middle" font-size="15" font-weight="bold" fill="#222">③ TLS</text>
+  <text x="440" y="109" text-anchor="middle" font-size="12" font-weight="bold" fill="#922b21">6계층</text>
+  <text x="440" y="143" text-anchor="middle" font-size="13" fill="#222">상대를 확인하고</text>
+  <text x="440" y="162" text-anchor="middle" font-size="13" fill="#222">암호화를 준비한다</text>
+  <rect x="366" y="206" width="148" height="40" rx="6" fill="#f8f8f8" stroke="#bbb" stroke-width="1.2"/>
+  <text x="440" y="231" text-anchor="middle" font-size="13" fill="#444">상대 확인하기</text>
+  <path d="M515,127 L538,127" fill="none" stroke="#555555" stroke-width="3" marker-end="url(#aK)"/>
+  <rect x="539" y="60" width="148" height="134" rx="8" fill="#fef5e7" stroke="#e67e22" stroke-width="1.8"/>
+  <text x="613" y="88" text-anchor="middle" font-size="15" font-weight="bold" fill="#222">④ HTTP 요청</text>
+  <text x="613" y="109" text-anchor="middle" font-size="12" font-weight="bold" fill="#a04000">7계층</text>
+  <text x="613" y="143" text-anchor="middle" font-size="13" fill="#222">페이지를</text>
+  <text x="613" y="162" text-anchor="middle" font-size="13" fill="#222">달라고 한다</text>
+  <rect x="539" y="206" width="148" height="40" rx="6" fill="#f8f8f8" stroke="#bbb" stroke-width="1.2"/>
+  <text x="613" y="231" text-anchor="middle" font-size="13" fill="#444">용건 말하기</text>
+  <path d="M688,127 L711,127" fill="none" stroke="#555555" stroke-width="3" marker-end="url(#aK)"/>
+  <rect x="712" y="60" width="148" height="134" rx="8" fill="#eafaf1" stroke="#27ae60" stroke-width="1.8"/>
+  <text x="786" y="88" text-anchor="middle" font-size="15" font-weight="bold" fill="#222">⑤ HTTP 응답</text>
+  <text x="786" y="109" text-anchor="middle" font-size="12" font-weight="bold" fill="#1e8449">7계층</text>
+  <text x="786" y="143" text-anchor="middle" font-size="13" fill="#222">페이지를 받아</text>
+  <text x="786" y="162" text-anchor="middle" font-size="13" fill="#222">화면에 그린다</text>
+  <rect x="712" y="206" width="148" height="40" rx="6" fill="#f8f8f8" stroke="#bbb" stroke-width="1.2"/>
+  <text x="786" y="231" text-anchor="middle" font-size="13" fill="#444">대답 듣기</text>
+  <text x="440" y="278" text-anchor="middle" font-size="12" fill="#666">아래 회색 칸은 전화에 비유한 것이다</text>
+  <text x="440" y="298" text-anchor="middle" font-size="12" fill="#666">모든 단계의 패킷은 IP 주소로 라우터를 지나고(3계층), 구간마다 MAC 주소로 전달된다(2계층)</text>
+</svg>
