@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 442" width="880" height="442" font-family="'Noto Sans CJK KR','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif">
+  <defs><marker id="aO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#e67e22"/></marker><marker id="aB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2980b9"/></marker><marker id="aG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#27ae60"/></marker></defs>
+  <rect width="880" height="442" fill="#ffffff"/>
+  <text x="440" y="30" text-anchor="middle" font-size="20" font-weight="bold" fill="#222">포트(Port)와 소켓(Socket)</text>
+  <rect x="30" y="60" width="270" height="170" rx="7" fill="#fdf6ec" stroke="#444" stroke-width="1.5"/>
+  <text x="165" y="84" text-anchor="middle" font-size="15" font-weight="bold" fill="#222">PC A</text>
+  <text x="165" y="102" text-anchor="middle" font-size="12" fill="#555">IP 주소(IP Address): 192.168.1.10</text>
+  <rect x="30" y="255" width="270" height="110" rx="7" fill="#fdf6ec" stroke="#444" stroke-width="1.5"/>
+  <text x="165" y="279" text-anchor="middle" font-size="15" font-weight="bold" fill="#222">PC B</text>
+  <text x="165" y="297" text-anchor="middle" font-size="12" fill="#555">IP 주소(IP Address): 192.168.1.20</text>
+  <rect x="580" y="60" width="270" height="305" rx="7" fill="#f0faf4" stroke="#444" stroke-width="1.5"/>
+  <text x="715" y="84" text-anchor="middle" font-size="15" font-weight="bold" fill="#222">서버 (Server)</text>
+  <text x="715" y="102" text-anchor="middle" font-size="12" fill="#555">IP 주소(IP Address): 172.16.0.10</text>
+  <rect x="45" y="114" width="150" height="44" rx="7" fill="#fde2b8" stroke="#444" stroke-width="1.5"/>
+  <text x="120.0" y="133" text-anchor="middle" font-size="13" font-weight="bold" fill="#222">웹 브라우저</text>
+  <text x="120.0" y="150" text-anchor="middle" font-size="11" fill="#666">Web Browser</text>
+  <rect x="205" y="114" width="80" height="44" rx="7" fill="#fff" stroke="#444" stroke-width="1.5"/>
+  <text x="245" y="132" text-anchor="middle" font-size="11" fill="#777">포트(Port)</text>
+  <text x="245" y="150" text-anchor="middle" font-size="14" font-weight="bold" fill="#222">50001</text>
+  <rect x="45" y="170" width="150" height="44" rx="7" fill="#d6eaf8" stroke="#444" stroke-width="1.5"/>
+  <text x="120.0" y="189" text-anchor="middle" font-size="13" font-weight="bold" fill="#222">SSH 클라이언트</text>
+  <text x="120.0" y="206" text-anchor="middle" font-size="11" fill="#666">SSH Client</text>
+  <rect x="205" y="170" width="80" height="44" rx="7" fill="#fff" stroke="#444" stroke-width="1.5"/>
+  <text x="245" y="188" text-anchor="middle" font-size="11" fill="#777">포트(Port)</text>
+  <text x="245" y="206" text-anchor="middle" font-size="14" font-weight="bold" fill="#222">50002</text>
+  <rect x="45" y="309" width="150" height="44" rx="7" fill="#d5f5e3" stroke="#444" stroke-width="1.5"/>
+  <text x="120.0" y="328" text-anchor="middle" font-size="13" font-weight="bold" fill="#222">웹 브라우저</text>
+  <text x="120.0" y="345" text-anchor="middle" font-size="11" fill="#666">Web Browser</text>
+  <rect x="205" y="309" width="80" height="44" rx="7" fill="#fff" stroke="#444" stroke-width="1.5"/>
+  <text x="245" y="327" text-anchor="middle" font-size="11" fill="#777">포트(Port)</text>
+  <text x="245" y="345" text-anchor="middle" font-size="14" font-weight="bold" fill="#222">50001</text>
+  <rect x="595" y="125" width="80" height="44" rx="7" fill="#fff" stroke="#444" stroke-width="1.5"/>
+  <text x="635" y="143" text-anchor="middle" font-size="11" fill="#777">포트(Port)</text>
+  <text x="635" y="161" text-anchor="middle" font-size="14" font-weight="bold" fill="#222">80</text>
+  <rect x="685" y="125" width="150" height="44" rx="7" fill="#fff3cd" stroke="#444" stroke-width="1.5"/>
+  <text x="760.0" y="144" text-anchor="middle" font-size="13" font-weight="bold" fill="#222">웹 서버</text>
+  <text x="760.0" y="161" text-anchor="middle" font-size="11" fill="#666">Web Server</text>
+  <rect x="595" y="205" width="80" height="44" rx="7" fill="#fff" stroke="#444" stroke-width="1.5"/>
+  <text x="635" y="223" text-anchor="middle" font-size="11" fill="#777">포트(Port)</text>
+  <text x="635" y="241" text-anchor="middle" font-size="14" font-weight="bold" fill="#222">22</text>
+  <rect x="685" y="205" width="150" height="44" rx="7" fill="#d6eaf8" stroke="#444" stroke-width="1.5"/>
+  <text x="760.0" y="224" text-anchor="middle" font-size="13" font-weight="bold" fill="#222">SSH 서버</text>
+  <text x="760.0" y="241" text-anchor="middle" font-size="11" fill="#666">SSH Server</text>
+  <rect x="595" y="285" width="80" height="44" rx="7" fill="#fff" stroke="#444" stroke-width="1.5"/>
+  <text x="635" y="303" text-anchor="middle" font-size="11" fill="#777">포트(Port)</text>
+  <text x="635" y="321" text-anchor="middle" font-size="14" font-weight="bold" fill="#222">3306</text>
+  <rect x="685" y="285" width="150" height="44" rx="7" fill="#eeeeee" stroke="#444" stroke-width="1.5"/>
+  <text x="760.0" y="304" text-anchor="middle" font-size="13" font-weight="bold" fill="#222">데이터베이스</text>
+  <text x="760.0" y="321" text-anchor="middle" font-size="11" fill="#666">Database (MySQL)</text>
+  <path d="M287,136 L592,140" fill="none" stroke="#e67e22" stroke-width="3.5" marker-end="url(#aO)"/>
+  <path d="M287,192 L592,227" fill="none" stroke="#2980b9" stroke-width="3.5" marker-end="url(#aB)"/>
+  <path d="M287,331 L592,156" fill="none" stroke="#27ae60" stroke-width="3.5" marker-end="url(#aG)"/>
+  <text x="440" y="400" text-anchor="middle" font-size="13" font-weight="bold" fill="#222">IP 주소(IP Address)로 서버를 찾고, 목적지 포트(Destination Port)로 서버 안의 프로그램을 찾는다</text>
+  <text x="440" y="424" text-anchor="middle" font-size="12" fill="#666">두 PC의 웹 브라우저는 출발지 포트(Source Port)와 목적지 포트가 모두 같지만, 출발지 IP(Source IP)가 달라 다른 연결로 구분된다</text>
+</svg>

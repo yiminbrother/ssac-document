@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 390" width="880" height="390" font-family="'Noto Sans CJK KR','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif">
+  <rect width="880" height="390" fill="#ffffff"/>
+  <text x="440" y="30" text-anchor="middle" font-size="20" font-weight="bold" fill="#222">충돌 도메인과 브로드캐스트 도메인</text>
+  <text x="146.667" y="66" text-anchor="middle" font-size="16" font-weight="bold" fill="#222">허브</text>
+  <rect x="14" y="82" width="265.333" height="186" rx="14" fill="#f3f8fd" stroke="#2980b9" stroke-width="1.8" stroke-dasharray="7,5"/>
+  <rect x="24" y="92" width="245.333" height="166" rx="12" fill="#fdecea" stroke="#c0392b" stroke-width="1.8" stroke-dasharray="3,4"/>
+  <line x1="60" y1="120" x2="146.667" y2="175" stroke="#8a94a0" stroke-width="2.5"/>
+  <rect x="36" y="104" width="48" height="32" rx="7" fill="#fff" stroke="#444" stroke-width="1.5"/>
+  <text x="60" y="125" text-anchor="middle" font-size="12" fill="#222">PC</text>
+  <line x1="60" y1="230" x2="146.667" y2="175" stroke="#8a94a0" stroke-width="2.5"/>
+  <rect x="36" y="214" width="48" height="32" rx="7" fill="#fff" stroke="#444" stroke-width="1.5"/>
+  <text x="60" y="235" text-anchor="middle" font-size="12" fill="#222">PC</text>
+  <line x1="233.333" y1="120" x2="146.667" y2="175" stroke="#8a94a0" stroke-width="2.5"/>
+  <rect x="209.333" y="104" width="48" height="32" rx="7" fill="#fff" stroke="#444" stroke-width="1.5"/>
+  <text x="233.333" y="125" text-anchor="middle" font-size="12" fill="#222">PC</text>
+  <line x1="233.333" y1="230" x2="146.667" y2="175" stroke="#8a94a0" stroke-width="2.5"/>
+  <rect x="209.333" y="214" width="48" height="32" rx="7" fill="#fff" stroke="#444" stroke-width="1.5"/>
+  <text x="233.333" y="235" text-anchor="middle" font-size="12" fill="#222">PC</text>
+  <rect x="108.667" y="157" width="76" height="36" rx="8" fill="#2f3640" stroke="#111" stroke-width="1.5"/>
+  <text x="146.667" y="180" text-anchor="middle" font-size="13" font-weight="bold" fill="#fff">허브</text>
+  <text x="146.667" y="296" text-anchor="middle" font-size="13" font-weight="bold" fill="#922b21">충돌 도메인 1개</text>
+  <text x="146.667" y="318" text-anchor="middle" font-size="13" font-weight="bold" fill="#1a5276">브로드캐스트 도메인 1개</text>
+  <line x1="293.333" y1="50" x2="293.333" y2="340" stroke="#ddd" stroke-width="1.5" stroke-dasharray="4,4"/>
+  <text x="440" y="66" text-anchor="middle" font-size="16" font-weight="bold" fill="#222">스위치</text>
+  <rect x="307.333" y="82" width="265.333" height="186" rx="14" fill="#f3f8fd" stroke="#2980b9" stroke-width="1.8" stroke-dasharray="7,5"/>
+  <rect x="319.333" y="94" width="68" height="52" rx="12" fill="#fdecea" stroke="#c0392b" stroke-width="1.8" stroke-dasharray="3,4"/>
+  <line x1="353.333" y1="120" x2="440" y2="175" stroke="#8a94a0" stroke-width="2.5"/>
+  <rect x="329.333" y="104" width="48" height="32" rx="7" fill="#fff" stroke="#444" stroke-width="1.5"/>
+  <text x="353.333" y="125" text-anchor="middle" font-size="12" fill="#222">PC</text>
+  <rect x="319.333" y="204" width="68" height="52" rx="12" fill="#fdecea" stroke="#c0392b" stroke-width="1.8" stroke-dasharray="3,4"/>
+  <line x1="353.333" y1="230" x2="440" y2="175" stroke="#8a94a0" stroke-width="2.5"/>
+  <rect x="329.333" y="214" width="48" height="32" rx="7" fill="#fff" stroke="#444" stroke-width="1.5"/>
+  <text x="353.333" y="235" text-anchor="middle" font-size="12" fill="#222">PC</text>
+  <rect x="492.667" y="94" width="68" height="52" rx="12" fill="#fdecea" stroke="#c0392b" stroke-width="1.8" stroke-dasharray="3,4"/>
+  <line x1="526.667" y1="120" x2="440" y2="175" stroke="#8a94a0" stroke-width="2.5"/>
+  <rect x="502.667" y="104" width="48" height="32" rx="7" fill="#fff" stroke="#444" stroke-width="1.5"/>
+  <text x="526.667" y="125" text-anchor="middle" font-size="12" fill="#222">PC</text>
+  <rect x="492.667" y="204" width="68" height="52" rx="12" fill="#fdecea" stroke="#c0392b" stroke-width="1.8" stroke-dasharray="3,4"/>
+  <line x1="526.667" y1="230" x2="440" y2="175" stroke="#8a94a0" stroke-width="2.5"/>
+  <rect x="502.667" y="214" width="48" height="32" rx="7" fill="#fff" stroke="#444" stroke-width="1.5"/>
+  <text x="526.667" y="235" text-anchor="middle" font-size="12" fill="#222">PC</text>
+  <rect x="402" y="157" width="76" height="36" rx="8" fill="#2f3640" stroke="#111" stroke-width="1.5"/>
+  <text x="440" y="180" text-anchor="middle" font-size="13" font-weight="bold" fill="#fff">스위치</text>
+  <text x="440" y="296" text-anchor="middle" font-size="13" font-weight="bold" fill="#922b21">충돌 도메인 4개</text>
+  <text x="440" y="318" text-anchor="middle" font-size="13" font-weight="bold" fill="#1a5276">브로드캐스트 도메인 1개</text>
+  <line x1="586.667" y1="50" x2="586.667" y2="340" stroke="#ddd" stroke-width="1.5" stroke-dasharray="4,4"/>
+  <text x="733.333" y="66" text-anchor="middle" font-size="16" font-weight="bold" fill="#222">라우터</text>
+  <rect x="596.667" y="102" width="128" height="146" rx="14" fill="#f3f8fd" stroke="#2980b9" stroke-width="1.8" stroke-dasharray="7,5"/>
+  <rect x="742" y="102" width="128" height="146" rx="14" fill="#f3f8fd" stroke="#2980b9" stroke-width="1.8" stroke-dasharray="7,5"/>
+  <rect x="608.667" y="114" width="80" height="122" rx="12" fill="#fdecea" stroke="#c0392b" stroke-width="1.8" stroke-dasharray="3,4"/>
+  <line x1="648.667" y1="175" x2="733.333" y2="175" stroke="#8a94a0" stroke-width="2.5"/>
+  <rect x="624.667" y="159" width="48" height="32" rx="7" fill="#fff" stroke="#444" stroke-width="1.5"/>
+  <text x="648.667" y="180" text-anchor="middle" font-size="12" fill="#222">PC</text>
+  <rect x="778" y="114" width="80" height="122" rx="12" fill="#fdecea" stroke="#c0392b" stroke-width="1.8" stroke-dasharray="3,4"/>
+  <line x1="818" y1="175" x2="733.333" y2="175" stroke="#8a94a0" stroke-width="2.5"/>
+  <rect x="794" y="159" width="48" height="32" rx="7" fill="#fff" stroke="#444" stroke-width="1.5"/>
+  <text x="818" y="180" text-anchor="middle" font-size="12" fill="#222">PC</text>
+  <rect x="702.333" y="157" width="62" height="36" rx="8" fill="#1f4e79" stroke="#111" stroke-width="1.5"/>
+  <text x="733.333" y="180" text-anchor="middle" font-size="13" font-weight="bold" fill="#fff">라우터</text>
+  <text x="733.333" y="296" text-anchor="middle" font-size="13" font-weight="bold" fill="#922b21">충돌 도메인 2개</text>
+  <text x="733.333" y="318" text-anchor="middle" font-size="13" font-weight="bold" fill="#1a5276">브로드캐스트 도메인 2개</text>
+  <rect x="130" y="346" width="26" height="14" rx="4" fill="#fdecea" stroke="#c0392b" stroke-width="1.8" stroke-dasharray="3,4"/>
+  <text x="164" y="358" text-anchor="start" font-size="12" fill="#444">충돌 도메인: 동시에 보내면 부딪히는 범위</text>
+  <rect x="470" y="346" width="26" height="14" rx="4" fill="#f3f8fd" stroke="#2980b9" stroke-width="1.8" stroke-dasharray="7,5"/>
+  <text x="504" y="358" text-anchor="start" font-size="12" fill="#444">브로드캐스트 도메인: 브로드캐스트가 닿는 범위</text>
+  <text x="440" y="380" text-anchor="middle" font-size="12" fill="#666">스위치는 충돌 도메인만 나누고, 브로드캐스트 도메인은 라우터(또는 VLAN)가 나눈다</text>
+</svg>

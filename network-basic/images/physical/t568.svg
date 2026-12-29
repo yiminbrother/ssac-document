@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 410" width="880" height="410" font-family="'Noto Sans CJK KR','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif">
+  <rect width="880" height="410" fill="#ffffff"/>
+  <text x="440" y="30" text-anchor="middle" font-size="20" font-weight="bold" fill="#222">UTP 케이블 결선: T568A와 T568B</text>
+  <text x="230" y="66" text-anchor="middle" font-size="16" font-weight="bold" fill="#222">T568A</text>
+  <rect x="40" y="80" width="380" height="200" rx="10" fill="#f7f9fb" stroke="#9aa5b1" stroke-width="1.5"/>
+  <text x="79" y="104" text-anchor="middle" font-size="14" font-weight="bold" fill="#222">1</text>
+  <rect x="66" y="114" width="26" height="112" rx="3" fill="#fff" stroke="#666" stroke-width="1.2"/>
+  <rect x="66.8" y="122" width="24.4" height="10" rx="0" fill="#2e9e4f" stroke="none" stroke-width="0"/>
+  <rect x="66.8" y="143" width="24.4" height="10" rx="0" fill="#2e9e4f" stroke="none" stroke-width="0"/>
+  <rect x="66.8" y="164" width="24.4" height="10" rx="0" fill="#2e9e4f" stroke="none" stroke-width="0"/>
+  <rect x="66.8" y="185" width="24.4" height="10" rx="0" fill="#2e9e4f" stroke="none" stroke-width="0"/>
+  <rect x="66.8" y="206" width="24.4" height="10" rx="0" fill="#2e9e4f" stroke="none" stroke-width="0"/>
+  <text x="79" y="246" text-anchor="middle" font-size="11.5" fill="#333">흰/초</text>
+  <text x="79" y="266" text-anchor="middle" font-size="11" font-weight="bold" fill="#a04000">송신</text>
+  <text x="122" y="104" text-anchor="middle" font-size="14" font-weight="bold" fill="#222">2</text>
+  <rect x="109" y="114" width="26" height="112" rx="3" fill="#2e9e4f" stroke="#666" stroke-width="1.2"/>
+  <text x="122" y="246" text-anchor="middle" font-size="11.5" fill="#333">초록</text>
+  <text x="122" y="266" text-anchor="middle" font-size="11" font-weight="bold" fill="#a04000">송신</text>
+  <text x="165" y="104" text-anchor="middle" font-size="14" font-weight="bold" fill="#222">3</text>
+  <rect x="152" y="114" width="26" height="112" rx="3" fill="#fff" stroke="#666" stroke-width="1.2"/>
+  <rect x="152.8" y="122" width="24.4" height="10" rx="0" fill="#f08c1e" stroke="none" stroke-width="0"/>
+  <rect x="152.8" y="143" width="24.4" height="10" rx="0" fill="#f08c1e" stroke="none" stroke-width="0"/>
+  <rect x="152.8" y="164" width="24.4" height="10" rx="0" fill="#f08c1e" stroke="none" stroke-width="0"/>
+  <rect x="152.8" y="185" width="24.4" height="10" rx="0" fill="#f08c1e" stroke="none" stroke-width="0"/>
+  <rect x="152.8" y="206" width="24.4" height="10" rx="0" fill="#f08c1e" stroke="none" stroke-width="0"/>
+  <text x="165" y="246" text-anchor="middle" font-size="11.5" fill="#333">흰/주</text>
+  <text x="165" y="266" text-anchor="middle" font-size="11" font-weight="bold" fill="#1a5276">수신</text>
+  <text x="208" y="104" text-anchor="middle" font-size="14" fill="#222">4</text>
+  <rect x="195" y="114" width="26" height="112" rx="3" fill="#2f6fd0" stroke="#666" stroke-width="1.2"/>
+  <text x="208" y="246" text-anchor="middle" font-size="11.5" fill="#333">파랑</text>
+  <text x="251" y="104" text-anchor="middle" font-size="14" fill="#222">5</text>
+  <rect x="238" y="114" width="26" height="112" rx="3" fill="#fff" stroke="#666" stroke-width="1.2"/>
+  <rect x="238.8" y="122" width="24.4" height="10" rx="0" fill="#2f6fd0" stroke="none" stroke-width="0"/>
+  <rect x="238.8" y="143" width="24.4" height="10" rx="0" fill="#2f6fd0" stroke="none" stroke-width="0"/>
+  <rect x="238.8" y="164" width="24.4" height="10" rx="0" fill="#2f6fd0" stroke="none" stroke-width="0"/>
+  <rect x="238.8" y="185" width="24.4" height="10" rx="0" fill="#2f6fd0" stroke="none" stroke-width="0"/>
+  <rect x="238.8" y="206" width="24.4" height="10" rx="0" fill="#2f6fd0" stroke="none" stroke-width="0"/>
+  <text x="251" y="246" text-anchor="middle" font-size="11.5" fill="#333">흰/파</text>
+  <text x="294" y="104" text-anchor="middle" font-size="14" font-weight="bold" fill="#222">6</text>
+  <rect x="281" y="114" width="26" height="112" rx="3" fill="#f08c1e" stroke="#666" stroke-width="1.2"/>
+  <text x="294" y="246" text-anchor="middle" font-size="11.5" fill="#333">주황</text>
+  <text x="294" y="266" text-anchor="middle" font-size="11" font-weight="bold" fill="#1a5276">수신</text>
+  <text x="337" y="104" text-anchor="middle" font-size="14" fill="#222">7</text>
+  <rect x="324" y="114" width="26" height="112" rx="3" fill="#fff" stroke="#666" stroke-width="1.2"/>
+  <rect x="324.8" y="122" width="24.4" height="10" rx="0" fill="#8a5a2b" stroke="none" stroke-width="0"/>
+  <rect x="324.8" y="143" width="24.4" height="10" rx="0" fill="#8a5a2b" stroke="none" stroke-width="0"/>
+  <rect x="324.8" y="164" width="24.4" height="10" rx="0" fill="#8a5a2b" stroke="none" stroke-width="0"/>
+  <rect x="324.8" y="185" width="24.4" height="10" rx="0" fill="#8a5a2b" stroke="none" stroke-width="0"/>
+  <rect x="324.8" y="206" width="24.4" height="10" rx="0" fill="#8a5a2b" stroke="none" stroke-width="0"/>
+  <text x="337" y="246" text-anchor="middle" font-size="11.5" fill="#333">흰/갈</text>
+  <text x="380" y="104" text-anchor="middle" font-size="14" fill="#222">8</text>
+  <rect x="367" y="114" width="26" height="112" rx="3" fill="#8a5a2b" stroke="#666" stroke-width="1.2"/>
+  <text x="380" y="246" text-anchor="middle" font-size="11.5" fill="#333">갈색</text>
+  <text x="650" y="66" text-anchor="middle" font-size="16" font-weight="bold" fill="#222">T568B (많이 씀)</text>
+  <rect x="460" y="80" width="380" height="200" rx="10" fill="#f7f9fb" stroke="#9aa5b1" stroke-width="1.5"/>
+  <text x="499" y="104" text-anchor="middle" font-size="14" font-weight="bold" fill="#222">1</text>
+  <rect x="486" y="114" width="26" height="112" rx="3" fill="#fff" stroke="#666" stroke-width="1.2"/>
+  <rect x="486.8" y="122" width="24.4" height="10" rx="0" fill="#f08c1e" stroke="none" stroke-width="0"/>
+  <rect x="486.8" y="143" width="24.4" height="10" rx="0" fill="#f08c1e" stroke="none" stroke-width="0"/>
+  <rect x="486.8" y="164" width="24.4" height="10" rx="0" fill="#f08c1e" stroke="none" stroke-width="0"/>
+  <rect x="486.8" y="185" width="24.4" height="10" rx="0" fill="#f08c1e" stroke="none" stroke-width="0"/>
+  <rect x="486.8" y="206" width="24.4" height="10" rx="0" fill="#f08c1e" stroke="none" stroke-width="0"/>
+  <text x="499" y="246" text-anchor="middle" font-size="11.5" fill="#333">흰/주</text>
+  <text x="499" y="266" text-anchor="middle" font-size="11" font-weight="bold" fill="#a04000">송신</text>
+  <text x="542" y="104" text-anchor="middle" font-size="14" font-weight="bold" fill="#222">2</text>
+  <rect x="529" y="114" width="26" height="112" rx="3" fill="#f08c1e" stroke="#666" stroke-width="1.2"/>
+  <text x="542" y="246" text-anchor="middle" font-size="11.5" fill="#333">주황</text>
+  <text x="542" y="266" text-anchor="middle" font-size="11" font-weight="bold" fill="#a04000">송신</text>
+  <text x="585" y="104" text-anchor="middle" font-size="14" font-weight="bold" fill="#222">3</text>
+  <rect x="572" y="114" width="26" height="112" rx="3" fill="#fff" stroke="#666" stroke-width="1.2"/>
+  <rect x="572.8" y="122" width="24.4" height="10" rx="0" fill="#2e9e4f" stroke="none" stroke-width="0"/>
+  <rect x="572.8" y="143" width="24.4" height="10" rx="0" fill="#2e9e4f" stroke="none" stroke-width="0"/>
+  <rect x="572.8" y="164" width="24.4" height="10" rx="0" fill="#2e9e4f" stroke="none" stroke-width="0"/>
+  <rect x="572.8" y="185" width="24.4" height="10" rx="0" fill="#2e9e4f" stroke="none" stroke-width="0"/>
+  <rect x="572.8" y="206" width="24.4" height="10" rx="0" fill="#2e9e4f" stroke="none" stroke-width="0"/>
+  <text x="585" y="246" text-anchor="middle" font-size="11.5" fill="#333">흰/초</text>
+  <text x="585" y="266" text-anchor="middle" font-size="11" font-weight="bold" fill="#1a5276">수신</text>
+  <text x="628" y="104" text-anchor="middle" font-size="14" fill="#222">4</text>
+  <rect x="615" y="114" width="26" height="112" rx="3" fill="#2f6fd0" stroke="#666" stroke-width="1.2"/>
+  <text x="628" y="246" text-anchor="middle" font-size="11.5" fill="#333">파랑</text>
+  <text x="671" y="104" text-anchor="middle" font-size="14" fill="#222">5</text>
+  <rect x="658" y="114" width="26" height="112" rx="3" fill="#fff" stroke="#666" stroke-width="1.2"/>
+  <rect x="658.8" y="122" width="24.4" height="10" rx="0" fill="#2f6fd0" stroke="none" stroke-width="0"/>
+  <rect x="658.8" y="143" width="24.4" height="10" rx="0" fill="#2f6fd0" stroke="none" stroke-width="0"/>
+  <rect x="658.8" y="164" width="24.4" height="10" rx="0" fill="#2f6fd0" stroke="none" stroke-width="0"/>
+  <rect x="658.8" y="185" width="24.4" height="10" rx="0" fill="#2f6fd0" stroke="none" stroke-width="0"/>
+  <rect x="658.8" y="206" width="24.4" height="10" rx="0" fill="#2f6fd0" stroke="none" stroke-width="0"/>
+  <text x="671" y="246" text-anchor="middle" font-size="11.5" fill="#333">흰/파</text>
+  <text x="714" y="104" text-anchor="middle" font-size="14" font-weight="bold" fill="#222">6</text>
+  <rect x="701" y="114" width="26" height="112" rx="3" fill="#2e9e4f" stroke="#666" stroke-width="1.2"/>
+  <text x="714" y="246" text-anchor="middle" font-size="11.5" fill="#333">초록</text>
+  <text x="714" y="266" text-anchor="middle" font-size="11" font-weight="bold" fill="#1a5276">수신</text>
+  <text x="757" y="104" text-anchor="middle" font-size="14" fill="#222">7</text>
+  <rect x="744" y="114" width="26" height="112" rx="3" fill="#fff" stroke="#666" stroke-width="1.2"/>
+  <rect x="744.8" y="122" width="24.4" height="10" rx="0" fill="#8a5a2b" stroke="none" stroke-width="0"/>
+  <rect x="744.8" y="143" width="24.4" height="10" rx="0" fill="#8a5a2b" stroke="none" stroke-width="0"/>
+  <rect x="744.8" y="164" width="24.4" height="10" rx="0" fill="#8a5a2b" stroke="none" stroke-width="0"/>
+  <rect x="744.8" y="185" width="24.4" height="10" rx="0" fill="#8a5a2b" stroke="none" stroke-width="0"/>
+  <rect x="744.8" y="206" width="24.4" height="10" rx="0" fill="#8a5a2b" stroke="none" stroke-width="0"/>
+  <text x="757" y="246" text-anchor="middle" font-size="11.5" fill="#333">흰/갈</text>
+  <text x="800" y="104" text-anchor="middle" font-size="14" fill="#222">8</text>
+  <rect x="787" y="114" width="26" height="112" rx="3" fill="#8a5a2b" stroke="#666" stroke-width="1.2"/>
+  <text x="800" y="246" text-anchor="middle" font-size="11.5" fill="#333">갈색</text>
+  <rect x="40" y="300" width="380" height="46" rx="8" fill="#ebf5fb" stroke="#2980b9" stroke-width="1.5"/>
+  <text x="230" y="320" text-anchor="middle" font-size="13" font-weight="bold" fill="#222">다이렉트 케이블: 양쪽 모두 B (B – B)</text>
+  <text x="230" y="338" text-anchor="middle" font-size="12" fill="#1a5276">PC와 스위치처럼 서로 다른 종류를 연결</text>
+  <rect x="460" y="300" width="380" height="46" rx="8" fill="#fef5e7" stroke="#e67e22" stroke-width="1.5"/>
+  <text x="650" y="320" text-anchor="middle" font-size="13" font-weight="bold" fill="#222">크로스오버 케이블: 한쪽 A, 한쪽 B (A – B)</text>
+  <text x="650" y="338" text-anchor="middle" font-size="12" fill="#a04000">PC와 PC처럼 같은 종류를 연결 (송신 ↔ 수신이 엇갈림)</text>
+  <text x="440" y="370" text-anchor="middle" font-size="12" fill="#666">A와 B는 주황과 초록의 자리(1·2번과 3·6번)만 서로 바뀐다. 송신·수신은 PC 쪽에서 본 10/100Mbps 기준이다</text>
+  <text x="440" y="390" text-anchor="middle" font-size="12" fill="#666">커넥터의 고리가 아래로 가게 놓고, 금색 접점이 보이는 쪽에서 왼쪽부터 1번이다</text>
+</svg>

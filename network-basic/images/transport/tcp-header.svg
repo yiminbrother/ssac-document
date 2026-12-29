@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 489" width="880" height="489" font-family="'Noto Sans CJK KR','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif">
+  <defs><marker id="aO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#e67e22"/></marker><marker id="aB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2980b9"/></marker><marker id="aG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#27ae60"/></marker></defs>
+  <rect width="880" height="489" fill="#ffffff"/>
+  <text x="440" y="30" text-anchor="middle" font-size="20" font-weight="bold" fill="#222">TCP 헤더 (TCP Header)</text>
+  <text x="81.5625" y="76" text-anchor="middle" font-size="11" fill="#777">0</text>
+  <text x="174.0625" y="76" text-anchor="middle" font-size="11" fill="#777">4</text>
+  <text x="266.5625" y="76" text-anchor="middle" font-size="11" fill="#777">8</text>
+  <text x="451.5625" y="76" text-anchor="middle" font-size="11" fill="#777">16</text>
+  <text x="798.4375" y="76" text-anchor="middle" font-size="11" fill="#777">31</text>
+  <rect x="70" y="85" width="370.0" height="60" rx="0" fill="#fde2b8" stroke="#444" stroke-width="1.5"/>
+  <text x="255.0" y="105" text-anchor="middle" font-size="13" font-weight="bold" fill="#222">출발지 포트</text>
+  <text x="255.0" y="121" text-anchor="middle" font-size="12" fill="#444">Source Port</text>
+  <text x="255.0" y="137" text-anchor="middle" font-size="11" fill="#777">16비트</text>
+  <rect x="440.0" y="85" width="370.0" height="60" rx="0" fill="#fde2b8" stroke="#444" stroke-width="1.5"/>
+  <text x="625.0" y="105" text-anchor="middle" font-size="13" font-weight="bold" fill="#222">목적지 포트</text>
+  <text x="625.0" y="121" text-anchor="middle" font-size="12" fill="#444">Destination Port</text>
+  <text x="625.0" y="137" text-anchor="middle" font-size="11" fill="#777">16비트</text>
+  <rect x="70" y="145" width="740.0" height="60" rx="0" fill="#d6eaf8" stroke="#444" stroke-width="1.5"/>
+  <text x="440.0" y="165" text-anchor="middle" font-size="13" font-weight="bold" fill="#222">순서 번호</text>
+  <text x="440.0" y="181" text-anchor="middle" font-size="12" fill="#444">Sequence Number</text>
+  <text x="440.0" y="197" text-anchor="middle" font-size="11" fill="#777">32비트</text>
+  <rect x="70" y="205" width="740.0" height="60" rx="0" fill="#d5f5e3" stroke="#444" stroke-width="1.5"/>
+  <text x="440.0" y="225" text-anchor="middle" font-size="13" font-weight="bold" fill="#222">확인 응답 번호</text>
+  <text x="440.0" y="241" text-anchor="middle" font-size="12" fill="#444">Acknowledgment Number</text>
+  <text x="440.0" y="257" text-anchor="middle" font-size="11" fill="#777">32비트</text>
+  <rect x="70" y="265" width="92.5" height="60" rx="0" fill="#eeeeee" stroke="#444" stroke-width="1.5"/>
+  <text x="116.25" y="285" text-anchor="middle" font-size="13" font-weight="bold" fill="#222">헤더 길이</text>
+  <text x="116.25" y="301" text-anchor="middle" font-size="12" fill="#444">Data Offset</text>
+  <text x="116.25" y="317" text-anchor="middle" font-size="11" fill="#777">4비트</text>
+  <rect x="162.5" y="265" width="92.5" height="60" rx="0" fill="#fafafa" stroke="#444" stroke-width="1.5"/>
+  <text x="208.75" y="285" text-anchor="middle" font-size="13" font-weight="bold" fill="#222">예약</text>
+  <text x="208.75" y="301" text-anchor="middle" font-size="12" fill="#444">Reserved</text>
+  <text x="208.75" y="317" text-anchor="middle" font-size="11" fill="#777">4비트</text>
+  <rect x="255.0" y="265" width="185.0" height="60" rx="0" fill="#f9d6d5" stroke="#444" stroke-width="1.5"/>
+  <text x="347.5" y="285" text-anchor="middle" font-size="13" font-weight="bold" fill="#222">플래그</text>
+  <text x="347.5" y="301" text-anchor="middle" font-size="12" fill="#444">Flags</text>
+  <text x="347.5" y="317" text-anchor="middle" font-size="11" fill="#777">8비트</text>
+  <rect x="440.0" y="265" width="370.0" height="60" rx="0" fill="#e8daef" stroke="#444" stroke-width="1.5"/>
+  <text x="625.0" y="285" text-anchor="middle" font-size="13" font-weight="bold" fill="#222">윈도우 크기</text>
+  <text x="625.0" y="301" text-anchor="middle" font-size="12" fill="#444">Window Size</text>
+  <text x="625.0" y="317" text-anchor="middle" font-size="11" fill="#777">16비트</text>
+  <rect x="70" y="325" width="370.0" height="60" rx="0" fill="#eeeeee" stroke="#444" stroke-width="1.5"/>
+  <text x="255.0" y="345" text-anchor="middle" font-size="13" font-weight="bold" fill="#222">체크섬</text>
+  <text x="255.0" y="361" text-anchor="middle" font-size="12" fill="#444">Checksum</text>
+  <text x="255.0" y="377" text-anchor="middle" font-size="11" fill="#777">16비트</text>
+  <rect x="440.0" y="325" width="370.0" height="60" rx="0" fill="#eeeeee" stroke="#444" stroke-width="1.5"/>
+  <text x="625.0" y="345" text-anchor="middle" font-size="13" font-weight="bold" fill="#222">긴급 포인터</text>
+  <text x="625.0" y="361" text-anchor="middle" font-size="12" fill="#444">Urgent Pointer</text>
+  <text x="625.0" y="377" text-anchor="middle" font-size="11" fill="#777">16비트</text>
+  <rect x="70" y="385" width="740.0" height="60" rx="0" fill="#fafafa" stroke="#444" stroke-width="1.5"/>
+  <text x="440.0" y="405" text-anchor="middle" font-size="13" font-weight="bold" fill="#222">옵션</text>
+  <text x="440.0" y="421" text-anchor="middle" font-size="12" fill="#444">Options</text>
+  <text x="440.0" y="437" text-anchor="middle" font-size="11" fill="#777">0 ~ 40바이트, 있을 때만</text>
+  <text x="440" y="471" text-anchor="middle" font-size="12" fill="#666">한 줄이 32비트(4바이트)이고, 옵션(Options)을 뺀 5줄이 기본 헤더 20바이트다</text>
+</svg>

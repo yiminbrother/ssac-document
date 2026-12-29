@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 676" width="880" height="676" font-family="'Noto Sans CJK KR','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif">
+  <defs><marker id="aO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#e67e22"/></marker><marker id="aG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#27ae60"/></marker><marker id="aR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#c0392b"/></marker></defs>
+  <rect width="880" height="676" fill="#ffffff"/>
+  <text x="440" y="30" text-anchor="middle" font-size="20" font-weight="bold" fill="#222">흐름 제어 (Flow Control): 받을 수 있는 만큼만 보낸다</text>
+  <line x1="220" y1="90" x2="220" y2="612" stroke="#999" stroke-width="2"/>
+  <rect x="135" y="50" width="170" height="40" rx="7" fill="#fde2b8" stroke="#444" stroke-width="1.5"/>
+  <text x="220" y="75" text-anchor="middle" font-size="15" font-weight="bold" fill="#222">보내는 쪽</text>
+  <line x1="660" y1="90" x2="660" y2="612" stroke="#999" stroke-width="2"/>
+  <rect x="575" y="50" width="170" height="40" rx="7" fill="#d5f5e3" stroke="#444" stroke-width="1.5"/>
+  <text x="660" y="75" text-anchor="middle" font-size="15" font-weight="bold" fill="#222">받는 쪽</text>
+  <path d="M657,133 L223,167" fill="none" stroke="#27ae60" stroke-width="3.5" marker-end="url(#aG)"/>
+  <rect x="290" y="112" width="300" height="76" rx="8" fill="#eafaf1" stroke="#27ae60" stroke-width="1.5"/>
+  <text x="440" y="135" text-anchor="middle" font-size="15" font-weight="bold" fill="#222">① 빈 공간 알림</text>
+  <text x="440" y="155" text-anchor="middle" font-size="14" font-weight="bold" fill="#1e8449">윈도우 크기 = 3,000</text>
+  <text x="440" y="175" text-anchor="middle" font-size="12" fill="#555">"지금 3,000바이트까지 받을 수 있어"</text>
+  <rect x="690" y="110" width="32" height="24" rx="2" fill="#fff" stroke="#444" stroke-width="1.3"/>
+  <rect x="724" y="110" width="32" height="24" rx="2" fill="#fff" stroke="#444" stroke-width="1.3"/>
+  <rect x="758" y="110" width="32" height="24" rx="2" fill="#fff" stroke="#444" stroke-width="1.3"/>
+  <text x="741" y="151" text-anchor="middle" font-size="11" fill="#555">버퍼 비어 있음</text>
+  <path d="M223,233 L657,267" fill="none" stroke="#e67e22" stroke-width="3.5" marker-end="url(#aO)"/>
+  <rect x="290" y="212" width="300" height="76" rx="8" fill="#fef5e7" stroke="#e67e22" stroke-width="1.5"/>
+  <text x="440" y="235" text-anchor="middle" font-size="15" font-weight="bold" fill="#222">② 데이터 3,000바이트 전송</text>
+  <text x="440" y="255" text-anchor="middle" font-size="14" font-weight="bold" fill="#a04000">1,000바이트씩 3개를 연달아</text>
+  <text x="440" y="275" text-anchor="middle" font-size="12" fill="#555">(하나마다 응답을 기다리지 않는다)</text>
+  <text x="206" y="236" text-anchor="end" font-size="13" font-weight="bold" fill="#34495e">한꺼번에 보냄</text>
+  <rect x="690" y="226" width="32" height="24" rx="2" fill="#e67e22" stroke="#444" stroke-width="1.3"/>
+  <rect x="724" y="226" width="32" height="24" rx="2" fill="#e67e22" stroke="#444" stroke-width="1.3"/>
+  <rect x="758" y="226" width="32" height="24" rx="2" fill="#e67e22" stroke="#444" stroke-width="1.3"/>
+  <text x="741" y="267" text-anchor="middle" font-size="11" fill="#555">버퍼 가득 참</text>
+  <path d="M657,333 L223,367" fill="none" stroke="#c0392b" stroke-width="3.5" marker-end="url(#aR)"/>
+  <rect x="290" y="312" width="300" height="76" rx="8" fill="#fdecea" stroke="#c0392b" stroke-width="1.5"/>
+  <text x="440" y="335" text-anchor="middle" font-size="15" font-weight="bold" fill="#222">③ 확인 응답 (ACK)</text>
+  <text x="440" y="355" text-anchor="middle" font-size="14" font-weight="bold" fill="#922b21">윈도우 크기 = 0</text>
+  <text x="440" y="375" text-anchor="middle" font-size="12" fill="#555">"잘 받았는데 자리가 없어, 멈춰 줘"</text>
+  <text x="206" y="370" text-anchor="end" font-size="13" font-weight="bold" fill="#34495e">전송 멈춤</text>
+  <text x="741" y="383" text-anchor="middle" font-size="11" fill="#555">프로그램이 읽어 가면</text>
+  <text x="741" y="398" text-anchor="middle" font-size="11" fill="#555">자리가 생긴다</text>
+  <path d="M657,433 L223,467" fill="none" stroke="#27ae60" stroke-width="3.5" marker-end="url(#aG)"/>
+  <rect x="290" y="412" width="300" height="76" rx="8" fill="#eafaf1" stroke="#27ae60" stroke-width="1.5"/>
+  <text x="440" y="435" text-anchor="middle" font-size="15" font-weight="bold" fill="#222">④ 빈 공간 알림</text>
+  <text x="440" y="455" text-anchor="middle" font-size="14" font-weight="bold" fill="#1e8449">윈도우 크기 = 2,000</text>
+  <text x="440" y="475" text-anchor="middle" font-size="12" fill="#555">"2,000바이트를 처리했어, 보내도 돼"</text>
+  <text x="206" y="470" text-anchor="end" font-size="13" font-weight="bold" fill="#34495e">전송 다시 시작</text>
+  <rect x="690" y="410" width="32" height="24" rx="2" fill="#e67e22" stroke="#444" stroke-width="1.3"/>
+  <rect x="724" y="410" width="32" height="24" rx="2" fill="#fff" stroke="#444" stroke-width="1.3"/>
+  <rect x="758" y="410" width="32" height="24" rx="2" fill="#fff" stroke="#444" stroke-width="1.3"/>
+  <text x="741" y="451" text-anchor="middle" font-size="11" fill="#555">2칸 비었음</text>
+  <path d="M223,533 L657,567" fill="none" stroke="#e67e22" stroke-width="3.5" marker-end="url(#aO)"/>
+  <rect x="290" y="512" width="300" height="76" rx="8" fill="#fef5e7" stroke="#e67e22" stroke-width="1.5"/>
+  <text x="440" y="535" text-anchor="middle" font-size="15" font-weight="bold" fill="#222">⑤ 데이터 2,000바이트 전송</text>
+  <text x="440" y="555" text-anchor="middle" font-size="14" font-weight="bold" fill="#a04000">1,000바이트씩 2개</text>
+  <text x="440" y="575" text-anchor="middle" font-size="12" fill="#555">(알려 준 크기까지만 보낸다)</text>
+  <text x="206" y="536" text-anchor="end" font-size="13" font-weight="bold" fill="#34495e">맞춰서 보냄</text>
+  <rect x="690" y="526" width="32" height="24" rx="2" fill="#e67e22" stroke="#444" stroke-width="1.3"/>
+  <rect x="724" y="526" width="32" height="24" rx="2" fill="#e67e22" stroke="#444" stroke-width="1.3"/>
+  <rect x="758" y="526" width="32" height="24" rx="2" fill="#e67e22" stroke="#444" stroke-width="1.3"/>
+  <text x="741" y="567" text-anchor="middle" font-size="11" fill="#555">버퍼 가득 참</text>
+  <text x="440" y="638" text-anchor="middle" font-size="12" fill="#666">버퍼(Buffer): 받은 데이터를 프로그램이 읽기 전까지 잠시 쌓아 두는 공간. 한 칸이 1,000바이트다</text>
+  <text x="440" y="658" text-anchor="middle" font-size="12" fill="#666">윈도우 크기(Window Size): 버퍼에 남은 공간. 받는 쪽이 TCP 헤더에 적어 계속 알려 준다</text>
+</svg>

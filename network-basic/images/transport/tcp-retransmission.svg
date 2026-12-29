@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 814" width="880" height="814" font-family="'Noto Sans CJK KR','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif">
+  <defs><marker id="aO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#e67e22"/></marker><marker id="aB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2980b9"/></marker><marker id="aG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#27ae60"/></marker></defs>
+  <rect width="880" height="814" fill="#ffffff"/>
+  <text x="440" y="30" text-anchor="middle" font-size="20" font-weight="bold" fill="#222">데이터 전송과 재전송 (Retransmission)</text>
+  <line x1="220" y1="90" x2="220" y2="738" stroke="#999" stroke-width="2"/>
+  <rect x="135" y="50" width="170" height="40" rx="7" fill="#fde2b8" stroke="#444" stroke-width="1.5"/>
+  <text x="220" y="75" text-anchor="middle" font-size="15" font-weight="bold" fill="#222">클라이언트 (Client)</text>
+  <line x1="660" y1="90" x2="660" y2="738" stroke="#999" stroke-width="2"/>
+  <rect x="575" y="50" width="170" height="40" rx="7" fill="#d5f5e3" stroke="#444" stroke-width="1.5"/>
+  <text x="660" y="75" text-anchor="middle" font-size="15" font-weight="bold" fill="#222">서버 (Server)</text>
+  <path d="M223,138 L657,172" fill="none" stroke="#e67e22" stroke-width="3.5" marker-end="url(#aO)"/>
+  <rect x="290" y="117" width="300" height="76" rx="8" fill="#fef5e7" stroke="#e67e22" stroke-width="1.5"/>
+  <text x="440" y="140" text-anchor="middle" font-size="15" font-weight="bold" fill="#222">① 데이터 1 (Data 1)</text>
+  <text x="440" y="160" text-anchor="middle" font-size="14" font-weight="bold" fill="#a04000">순서 번호(seq) = 101</text>
+  <text x="440" y="180" text-anchor="middle" font-size="12" fill="#555">101 ~ 200번 바이트(Byte)</text>
+  <path d="M657,260 L223,294" fill="none" stroke="#27ae60" stroke-width="3.5" marker-end="url(#aG)"/>
+  <rect x="290" y="239" width="300" height="76" rx="8" fill="#eafaf1" stroke="#27ae60" stroke-width="1.5"/>
+  <text x="440" y="262" text-anchor="middle" font-size="15" font-weight="bold" fill="#222">② 확인 응답 (ACK)</text>
+  <text x="440" y="282" text-anchor="middle" font-size="14" font-weight="bold" fill="#1e8449">확인 응답 번호(ack) = 201</text>
+  <text x="440" y="302" text-anchor="middle" font-size="12" fill="#555">"200까지 받았어, 다음엔 201을 보내 줘"</text>
+  <path d="M223,382 L612,412.3" fill="none" stroke="#c0392b" stroke-width="3.5" stroke-dasharray="8,5"/><path d="M614,403.3 l18,18 m0,-18 l-18,18" stroke="#c0392b" stroke-width="4"/>
+  <rect x="290" y="361" width="300" height="76" rx="8" fill="#fdedec" stroke="#c0392b" stroke-width="1.5"/>
+  <text x="440" y="384" text-anchor="middle" font-size="15" font-weight="bold" fill="#222">③ 데이터 2 유실 (Data 2 Lost)</text>
+  <text x="440" y="404" text-anchor="middle" font-size="14" font-weight="bold" fill="#c0392b">순서 번호(seq) = 201</text>
+  <text x="440" y="424" text-anchor="middle" font-size="12" fill="#555">201 ~ 300번 바이트(Byte)</text>
+  <path d="M223,504 L657,538" fill="none" stroke="#e67e22" stroke-width="3.5" marker-end="url(#aO)"/>
+  <rect x="290" y="483" width="300" height="76" rx="8" fill="#fef5e7" stroke="#e67e22" stroke-width="1.5"/>
+  <text x="440" y="506" text-anchor="middle" font-size="15" font-weight="bold" fill="#222">④ 데이터 2 재전송 (Retransmission)</text>
+  <text x="440" y="526" text-anchor="middle" font-size="14" font-weight="bold" fill="#a04000">순서 번호(seq) = 201</text>
+  <text x="440" y="546" text-anchor="middle" font-size="12" fill="#555">같은 번호로 다시 보낸다</text>
+  <path d="M657,626 L223,660" fill="none" stroke="#27ae60" stroke-width="3.5" marker-end="url(#aG)"/>
+  <rect x="290" y="605" width="300" height="76" rx="8" fill="#eafaf1" stroke="#27ae60" stroke-width="1.5"/>
+  <text x="440" y="628" text-anchor="middle" font-size="15" font-weight="bold" fill="#222">⑤ 확인 응답 (ACK)</text>
+  <text x="440" y="648" text-anchor="middle" font-size="14" font-weight="bold" fill="#1e8449">확인 응답 번호(ack) = 301</text>
+  <text x="440" y="668" text-anchor="middle" font-size="12" fill="#555">"300까지 받았어, 다음엔 301을 보내 줘"</text>
+  <text x="206" y="141" text-anchor="end" font-size="13" font-weight="bold" fill="#34495e">데이터 1 보냄</text>
+  <text x="206" y="158" text-anchor="end" font-size="11" fill="#777">Send</text>
+  <text x="206" y="297" text-anchor="end" font-size="13" font-weight="bold" fill="#34495e">확인 응답 받음</text>
+  <text x="206" y="314" text-anchor="end" font-size="11" fill="#777">ACK Received</text>
+  <text x="206" y="385" text-anchor="end" font-size="13" font-weight="bold" fill="#34495e">데이터 2 보냄</text>
+  <text x="206" y="402" text-anchor="end" font-size="11" fill="#777">Send</text>
+  <text x="206" y="452.1" text-anchor="end" font-size="13" font-weight="bold" fill="#34495e">시간 초과</text>
+  <text x="206" y="469.1" text-anchor="end" font-size="11" fill="#777">Timeout</text>
+  <text x="206" y="507" text-anchor="end" font-size="13" font-weight="bold" fill="#34495e">데이터 2 다시 보냄</text>
+  <text x="206" y="524" text-anchor="end" font-size="11" fill="#777">Retransmit</text>
+  <text x="206" y="663" text-anchor="end" font-size="13" font-weight="bold" fill="#34495e">확인 응답 받음</text>
+  <text x="206" y="680" text-anchor="end" font-size="11" fill="#777">ACK Received</text>
+  <text x="674" y="175" text-anchor="start" font-size="13" font-weight="bold" fill="#34495e">데이터 1 받음</text>
+  <text x="674" y="192" text-anchor="start" font-size="11" fill="#777">Received</text>
+  <text x="674" y="419" text-anchor="start" font-size="13" font-weight="bold" fill="#34495e">데이터 2 못 받음</text>
+  <text x="674" y="436" text-anchor="start" font-size="11" fill="#777">Not Received</text>
+  <text x="674" y="541" text-anchor="start" font-size="13" font-weight="bold" fill="#34495e">데이터 2 받음</text>
+  <text x="674" y="558" text-anchor="start" font-size="11" fill="#777">Received</text>
+  <text x="440" y="766" text-anchor="middle" font-size="12" fill="#666">다음 순서 번호(seq) = 이전 순서 번호(seq) + 보낸 바이트 수 (101 + 100 = 201)</text>
+  <text x="440" y="788" text-anchor="middle" font-size="12" fill="#666">정해진 시간 안에 확인 응답(ACK)이 오지 않으면 데이터가 사라졌다고 보고 다시 보낸다</text>
+</svg>

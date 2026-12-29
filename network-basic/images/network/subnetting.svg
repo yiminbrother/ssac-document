@@ -17,13 +17,13 @@
     <rect x="615" y="92" width="185" height="60" fill="#eeeeee"/>
   </g>
   <g font-size="14" text-anchor="middle" fill="#222">
-    <text x="152" y="117" font-weight="bold">서브넷 1</text><text x="152" y="138" font-size="13">.0 ~ .63</text>
-    <text x="337" y="117" font-weight="bold" fill="#a04000">서브넷 2</text><text x="337" y="138" font-size="13" fill="#a04000">.64 ~ .127</text>
-    <text x="522" y="117" font-weight="bold">서브넷 3</text><text x="522" y="138" font-size="13">.128 ~ .191</text>
-    <text x="707" y="117" font-weight="bold">서브넷 4</text><text x="707" y="138" font-size="13">.192 ~ .255</text>
+    <text x="152" y="111" font-weight="bold">서브넷 1</text><text x="152" y="129" font-size="13">.0 ~ .63</text>
+    <text x="337" y="111" font-weight="bold" fill="#a04000">서브넷 2</text><text x="337" y="129" font-size="13" fill="#a04000">.64 ~ .127</text>
+    <text x="522" y="111" font-weight="bold">서브넷 3</text><text x="522" y="129" font-size="13">.128 ~ .191</text>
+    <text x="707" y="111" font-weight="bold">서브넷 4</text><text x="707" y="129" font-size="13">.192 ~ .255</text>
   </g>
   <g font-size="11" text-anchor="middle" fill="#666">
-    <text x="152" y="170">주소 64개</text><text x="337" y="170">주소 64개</text><text x="522" y="170">주소 64개</text><text x="707" y="170">주소 64개</text>
+    <text x="152" y="145">주소 64개</text><text x="337" y="145">주소 64개</text><text x="522" y="145">주소 64개</text><text x="707" y="145">주소 64개</text>
   </g>
 
   <!-- detail of subnet 2 -->

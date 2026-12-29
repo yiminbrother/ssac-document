@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 500" width="880" height="500" font-family="'Noto Sans CJK KR','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif">
+  <defs><marker id="aO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#e67e22"/></marker><marker id="aG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#27ae60"/></marker></defs>
+  <rect width="880" height="500" fill="#ffffff"/>
+  <text x="440" y="30" text-anchor="middle" font-size="20" font-weight="bold" fill="#222">NAT: 공유기가 IP 주소를 바꿔 주는 과정 (PAT)</text>
+  <rect x="20" y="50" width="330" height="270" rx="12" fill="#ebf5fb" stroke="#2980b9" stroke-width="1.5" stroke-dasharray="6,4"/>
+  <text x="185" y="67" text-anchor="middle" font-size="12" font-weight="bold" fill="#1a5276">집 안 (사설 IP)</text>
+  <rect x="530" y="50" width="330" height="270" rx="12" fill="#eafaf1" stroke="#27ae60" stroke-width="1.5" stroke-dasharray="6,4"/>
+  <text x="695" y="67" text-anchor="middle" font-size="12" font-weight="bold" fill="#1e8449">인터넷 (공인 IP)</text>
+  <rect x="40" y="107" width="130" height="46" rx="7" fill="#fde2b8" stroke="#444" stroke-width="1.5"/>
+  <text x="105" y="127" text-anchor="middle" font-size="14" fill="#222">PC A</text>
+  <text x="105" y="144" text-anchor="middle" font-size="11" fill="#555">192.168.0.10</text>
+  <rect x="40" y="232" width="130" height="46" rx="7" fill="#fff" stroke="#444" stroke-width="1.5"/>
+  <text x="105" y="252" text-anchor="middle" font-size="14" fill="#222">PC B</text>
+  <text x="105" y="269" text-anchor="middle" font-size="11" fill="#555">192.168.0.11</text>
+  <rect x="710" y="167" width="130" height="46" rx="7" fill="#d5f5e3" stroke="#444" stroke-width="1.5"/>
+  <text x="775" y="187" text-anchor="middle" font-size="14" fill="#222">웹 서버</text>
+  <text x="775" y="204" text-anchor="middle" font-size="11" fill="#555">198.51.100.20</text>
+  <rect x="380" y="130" width="120" height="120" rx="10" fill="#1f4e79" stroke="#111" stroke-width="1.5"/>
+  <text x="440" y="158" text-anchor="middle" font-size="15" font-weight="bold" fill="#fff">공유기</text>
+  <text x="440" y="182" text-anchor="middle" font-size="11" fill="#b9cce0">안쪽 IP</text>
+  <text x="440" y="197" text-anchor="middle" font-size="12" fill="#fff">192.168.0.1</text>
+  <text x="440" y="220" text-anchor="middle" font-size="11" fill="#b9cce0">바깥쪽 IP</text>
+  <text x="440" y="235" text-anchor="middle" font-size="12" fill="#fff">203.0.113.5</text>
+  <path d="M173,120 L377,150" fill="none" stroke="#e67e22" stroke-width="3.5" marker-end="url(#aO)"/>
+  <path d="M503,160 L707,176" fill="none" stroke="#e67e22" stroke-width="3.5" marker-end="url(#aO)"/>
+  <path d="M707,206 L503,224" fill="none" stroke="#27ae60" stroke-width="3.5" marker-end="url(#aG)"/>
+  <path d="M377,224 L173,144" fill="none" stroke="#27ae60" stroke-width="3.5" marker-end="url(#aG)"/>
+  <text x="236" y="92" text-anchor="middle" font-size="12" font-weight="bold" fill="#a04000">① 출발지 192.168.0.10:50001</text>
+  <text x="632" y="148" text-anchor="middle" font-size="12" font-weight="bold" fill="#a04000">② 출발지 203.0.113.5:40001</text>
+  <text x="632" y="238" text-anchor="middle" font-size="12" font-weight="bold" fill="#1e8449">③ 목적지 203.0.113.5:40001</text>
+  <text x="240" y="222" text-anchor="middle" font-size="12" font-weight="bold" fill="#1e8449">④ 목적지 192.168.0.10:50001</text>
+  <line x1="172" y1="264" x2="377" y2="242" stroke="#ccc" stroke-width="2" stroke-dasharray="4,4"/>
+  <text x="440" y="342" text-anchor="middle" font-size="13" font-weight="bold" fill="#222">공유기의 NAT 테이블</text>
+  <rect x="190" y="352" width="250" height="26" rx="0" fill="#eef2f6" stroke="#888" stroke-width="1.2"/>
+  <rect x="440" y="352" width="250" height="26" rx="0" fill="#eef2f6" stroke="#888" stroke-width="1.2"/>
+  <text x="315" y="370" text-anchor="middle" font-size="12" font-weight="bold" fill="#222">안쪽 (사설 IP:포트)</text>
+  <text x="565" y="370" text-anchor="middle" font-size="12" font-weight="bold" fill="#222">바깥쪽 (공인 IP:포트)</text>
+  <rect x="190" y="378" width="250" height="26" rx="0" fill="#fff7ea" stroke="#888" stroke-width="1.2"/>
+  <rect x="440" y="378" width="250" height="26" rx="0" fill="#fff7ea" stroke="#888" stroke-width="1.2"/>
+  <text x="315" y="396" text-anchor="middle" font-size="12" fill="#222">192.168.0.10:50001</text>
+  <text x="565" y="396" text-anchor="middle" font-size="12" fill="#222">203.0.113.5:40001</text>
+  <rect x="190" y="404" width="250" height="26" rx="0" fill="#fff" stroke="#888" stroke-width="1.2"/>
+  <rect x="440" y="404" width="250" height="26" rx="0" fill="#fff" stroke="#888" stroke-width="1.2"/>
+  <text x="315" y="422" text-anchor="middle" font-size="12" fill="#222">192.168.0.11:50001</text>
+  <text x="565" y="422" text-anchor="middle" font-size="12" fill="#222">203.0.113.5:40002</text>
+  <text x="440" y="456" text-anchor="middle" font-size="12" fill="#666">나갈 때는 출발지 주소를, 돌아올 때는 목적지 주소를 바꾼다</text>
+  <text x="440" y="476" text-anchor="middle" font-size="12" fill="#666">공인 IP는 하나지만 포트 번호가 달라서, 응답이 누구 것인지 공유기가 구분할 수 있다</text>
+</svg>

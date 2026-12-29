@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 300" width="880" height="300" font-family="'Noto Sans CJK KR','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif">
+  <defs><marker id="aO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#e67e22"/></marker><marker id="aG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#27ae60"/></marker></defs>
+  <rect width="880" height="300" fill="#ffffff"/>
+  <text x="440" y="30" text-anchor="middle" font-size="20" font-weight="bold" fill="#222">전송 방식: 단방향, 반이중, 전이중</text>
+  <text x="146.667" y="72" text-anchor="middle" font-size="16" font-weight="bold" fill="#222">단방향</text>
+  <text x="146.667" y="90" text-anchor="middle" font-size="12" fill="#666">Simplex</text>
+  <rect x="20" y="113" width="50" height="64" rx="7" fill="#fde2b8" stroke="#444" stroke-width="1.5"/>
+  <text x="45" y="150" text-anchor="middle" font-size="14" fill="#222">A</text>
+  <rect x="223.333" y="113" width="50" height="64" rx="7" fill="#d5f5e3" stroke="#444" stroke-width="1.5"/>
+  <text x="248.333" y="150" text-anchor="middle" font-size="14" fill="#222">B</text>
+  <path d="M76,145 L217.333,145" fill="none" stroke="#e67e22" stroke-width="3.5" marker-end="url(#aO)"/>
+  <text x="146.667" y="222" text-anchor="middle" font-size="13" font-weight="bold" fill="#222">한쪽으로만 보낸다</text>
+  <text x="146.667" y="243" text-anchor="middle" font-size="12" fill="#666">예: 라디오, TV 방송</text>
+  <line x1="293.333" y1="55" x2="293.333" y2="262" stroke="#ddd" stroke-width="1.5" stroke-dasharray="4,4"/>
+  <text x="440" y="72" text-anchor="middle" font-size="16" font-weight="bold" fill="#222">반이중</text>
+  <text x="440" y="90" text-anchor="middle" font-size="12" fill="#666">Half-duplex</text>
+  <rect x="313.333" y="113" width="50" height="64" rx="7" fill="#fde2b8" stroke="#444" stroke-width="1.5"/>
+  <text x="338.333" y="150" text-anchor="middle" font-size="14" fill="#222">A</text>
+  <rect x="516.667" y="113" width="50" height="64" rx="7" fill="#d5f5e3" stroke="#444" stroke-width="1.5"/>
+  <text x="541.667" y="150" text-anchor="middle" font-size="14" fill="#222">B</text>
+  <path d="M369.333,128 L510.667,128" fill="none" stroke="#e67e22" stroke-width="3.5" marker-end="url(#aO)"/>
+  <path d="M510.667,162 L369.333,162" fill="none" stroke="#27ae60" stroke-width="3.5" stroke-dasharray="7,5" marker-end="url(#aG)"/>
+  <text x="440" y="119" text-anchor="middle" font-size="11" fill="#a04000">먼저 A가 보내고</text>
+  <text x="440" y="182" text-anchor="middle" font-size="11" fill="#1e8449">끝나면 B가 보낸다</text>
+  <text x="440" y="222" text-anchor="middle" font-size="13" font-weight="bold" fill="#222">양쪽 다 보내지만 번갈아</text>
+  <text x="440" y="243" text-anchor="middle" font-size="12" fill="#666">예: 무전기, 허브</text>
+  <line x1="586.667" y1="55" x2="586.667" y2="262" stroke="#ddd" stroke-width="1.5" stroke-dasharray="4,4"/>
+  <text x="733.333" y="72" text-anchor="middle" font-size="16" font-weight="bold" fill="#222">전이중</text>
+  <text x="733.333" y="90" text-anchor="middle" font-size="12" fill="#666">Full-duplex</text>
+  <rect x="606.667" y="113" width="50" height="64" rx="7" fill="#fde2b8" stroke="#444" stroke-width="1.5"/>
+  <text x="631.667" y="150" text-anchor="middle" font-size="14" fill="#222">A</text>
+  <rect x="810" y="113" width="50" height="64" rx="7" fill="#d5f5e3" stroke="#444" stroke-width="1.5"/>
+  <text x="835" y="150" text-anchor="middle" font-size="14" fill="#222">B</text>
+  <path d="M662.667,128 L804,128" fill="none" stroke="#e67e22" stroke-width="3.5" marker-end="url(#aO)"/>
+  <path d="M804,162 L662.667,162" fill="none" stroke="#27ae60" stroke-width="3.5" marker-end="url(#aG)"/>
+  <text x="733.333" y="150" text-anchor="middle" font-size="12" font-weight="bold" fill="#444">동시에</text>
+  <text x="733.333" y="222" text-anchor="middle" font-size="13" font-weight="bold" fill="#222">양쪽이 동시에 보낸다</text>
+  <text x="733.333" y="243" text-anchor="middle" font-size="12" fill="#666">예: 전화, 스위치</text>
+  <text x="440" y="284" text-anchor="middle" font-size="12" fill="#666">전이중은 보내는 길과 받는 길이 따로 있어서 충돌이 없다</text>
+</svg>

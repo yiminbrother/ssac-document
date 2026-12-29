@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 380" width="880" height="380" font-family="'Noto Sans CJK KR','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#555"/></marker>
+    <marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#27ae60"/></marker>
+    <marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#c0392b"/></marker>
+  </defs>
+  <rect width="880" height="380" fill="#ffffff"/>
+  <text x="440" y="30" text-anchor="middle" font-size="20" font-weight="bold" fill="#222">문자 인코딩과 디코딩 (Encoding / Decoding)</text>
+  <text x="100" y="72" font-size="14" font-weight="bold" fill="#a04000">보내는 쪽 (인코딩)</text>
+  <text x="100" y="222" font-size="14" font-weight="bold" fill="#1e8449">받는 쪽 (디코딩)</text>
+  <rect x="100" y="85" width="140" height="80" rx="8" fill="#fde2b8" stroke="#444" stroke-width="1.5"/>
+  <text x="170.0" y="125" text-anchor="middle" font-size="24" font-weight="bold" fill="#222">가</text>
+  <text x="170.0" y="151" text-anchor="middle" font-size="12" fill="#555">문자</text>
+  <path d="M243,125 L337,125" fill="none" stroke="#555" stroke-width="3" marker-end="url(#a)"/>
+  <text x="290.0" y="115" text-anchor="middle" font-size="12" font-weight="bold" fill="#555">유니코드</text>
+  <rect x="340" y="85" width="170" height="80" rx="8" fill="#d6eaf8" stroke="#444" stroke-width="1.5"/>
+  <text x="425.0" y="125" text-anchor="middle" font-size="24" font-weight="bold" fill="#222">U+AC00</text>
+  <text x="425.0" y="151" text-anchor="middle" font-size="12" fill="#555">코드 포인트 (문자 번호)</text>
+  <path d="M513,125 L607,125" fill="none" stroke="#555" stroke-width="3" marker-end="url(#a)"/>
+  <text x="560.0" y="115" text-anchor="middle" font-size="12" font-weight="bold" fill="#555">UTF-8</text>
+  <rect x="610" y="85" width="170" height="80" rx="8" fill="#e8daef" stroke="#444" stroke-width="1.5"/>
+  <text x="695.0" y="125" text-anchor="middle" font-size="24" font-weight="bold" fill="#222">EA B0 80</text>
+  <text x="695.0" y="151" text-anchor="middle" font-size="12" fill="#555">전송하는 바이트</text>
+  <path d="M695,168 L695,232" fill="none" stroke="#555" stroke-width="3" marker-end="url(#a)"/>
+  <text x="710" y="205" font-size="12" font-weight="bold" fill="#555">전송</text>
+  <rect x="610" y="235" width="170" height="80" rx="8" fill="#e8daef" stroke="#444" stroke-width="1.5"/>
+  <text x="695.0" y="275" text-anchor="middle" font-size="24" font-weight="bold" fill="#222">EA B0 80</text>
+  <text x="695.0" y="301" text-anchor="middle" font-size="12" fill="#555">받은 바이트</text>
+  <rect x="100" y="235" width="140" height="80" rx="8" fill="#d5f5e3" stroke="#27ae60" stroke-width="1.5"/>
+  <text x="170.0" y="275" text-anchor="middle" font-size="24" font-weight="bold" fill="#222">가</text>
+  <text x="170.0" y="301" text-anchor="middle" font-size="12" fill="#555">정상</text>
+  <rect x="355" y="235" width="140" height="80" rx="8" fill="#f9d6d5" stroke="#c0392b" stroke-width="1.5"/>
+  <text x="425.0" y="275" text-anchor="middle" font-size="24" font-weight="bold" fill="#222">媛�</text>
+  <text x="425.0" y="301" text-anchor="middle" font-size="12" fill="#555">깨짐</text>
+  <path d="M607,275 L498,275" fill="none" stroke="#c0392b" stroke-width="3" marker-end="url(#r)"/>
+  <text x="552.5" y="265" text-anchor="middle" font-size="12" font-weight="bold" fill="#c0392b">CP949로 해석</text>
+  <path d="M695,318 L695,340 L170,340 L170,318" fill="none" stroke="#27ae60" stroke-width="3" marker-end="url(#g)"/>
+  <text x="432" y="333" text-anchor="middle" font-size="12" font-weight="bold" fill="#27ae60">UTF-8로 해석</text>
+  <text x="440" y="366" text-anchor="middle" font-size="12" fill="#666">바이트는 같아도 어떤 인코딩으로 해석하느냐에 따라 다른 글자가 된다</text>
+</svg>

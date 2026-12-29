@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 520" width="880" height="520" font-family="'Noto Sans CJK KR','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif">
+  <defs><marker id="aO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#e67e22"/></marker><marker id="aG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#27ae60"/></marker><marker id="aR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#c0392b"/></marker></defs>
+  <rect width="880" height="520" fill="#ffffff"/>
+  <text x="440" y="30" text-anchor="middle" font-size="20" font-weight="bold" fill="#222">ping과 traceroute의 동작</text>
+  <text x="24" y="66" text-anchor="start" font-size="15" font-weight="bold" fill="#222">ping: 상대가 응답하는지 확인</text>
+  <text x="24" y="226" text-anchor="start" font-size="15" font-weight="bold" fill="#222">traceroute: 가는 길에 있는 라우터를 차례로 확인</text>
+  <line x1="90" y1="96" x2="790" y2="96" stroke="#ccc" stroke-width="2"/>
+  <rect x="50" y="79" width="80" height="34" rx="7" fill="#fde2b8" stroke="#444" stroke-width="1.5"/>
+  <text x="90" y="101" text-anchor="middle" font-size="14" fill="#222">PC</text>
+  <rect x="295" y="79" width="70" height="34" rx="8" fill="#1f4e79" stroke="#111" stroke-width="1.5"/>
+  <text x="330" y="101" text-anchor="middle" font-size="14" font-weight="bold" fill="#fff">R1</text>
+  <rect x="515" y="79" width="70" height="34" rx="8" fill="#1f4e79" stroke="#111" stroke-width="1.5"/>
+  <text x="550" y="101" text-anchor="middle" font-size="14" font-weight="bold" fill="#fff">R2</text>
+  <rect x="750" y="79" width="80" height="34" rx="7" fill="#d5f5e3" stroke="#444" stroke-width="1.5"/>
+  <text x="790" y="101" text-anchor="middle" font-size="14" fill="#222">서버</text>
+  <path d="M100,136 L780,136" fill="none" stroke="#e67e22" stroke-width="3.2" marker-end="url(#aO)"/>
+  <text x="440" y="129" text-anchor="middle" font-size="12" font-weight="bold" fill="#a04000">에코 요청 (Echo Request, 타입 8): 거기 있어?</text>
+  <path d="M780,172 L100,172" fill="none" stroke="#27ae60" stroke-width="3.2" marker-end="url(#aG)"/>
+  <text x="440" y="165" text-anchor="middle" font-size="12" font-weight="bold" fill="#1e8449">에코 응답 (Echo Reply, 타입 0): 응, 있어 (왕복 시간 측정)</text>
+  <line x1="20" y1="196" x2="860" y2="196" stroke="#ddd" stroke-width="1.5" stroke-dasharray="4,4"/>
+  <line x1="90" y1="256" x2="790" y2="256" stroke="#ccc" stroke-width="2"/>
+  <rect x="50" y="239" width="80" height="34" rx="7" fill="#fde2b8" stroke="#444" stroke-width="1.5"/>
+  <text x="90" y="261" text-anchor="middle" font-size="14" fill="#222">PC</text>
+  <rect x="295" y="239" width="70" height="34" rx="8" fill="#1f4e79" stroke="#111" stroke-width="1.5"/>
+  <text x="330" y="261" text-anchor="middle" font-size="14" font-weight="bold" fill="#fff">R1</text>
+  <rect x="515" y="239" width="70" height="34" rx="8" fill="#1f4e79" stroke="#111" stroke-width="1.5"/>
+  <text x="550" y="261" text-anchor="middle" font-size="14" font-weight="bold" fill="#fff">R2</text>
+  <rect x="750" y="239" width="80" height="34" rx="7" fill="#d5f5e3" stroke="#444" stroke-width="1.5"/>
+  <text x="790" y="261" text-anchor="middle" font-size="14" fill="#222">서버</text>
+  <line x1="90" y1="274" x2="90" y2="462" stroke="#ddd" stroke-width="1.5" stroke-dasharray="3,4"/>
+  <line x1="330" y1="274" x2="330" y2="462" stroke="#ddd" stroke-width="1.5" stroke-dasharray="3,4"/>
+  <line x1="550" y1="274" x2="550" y2="462" stroke="#ddd" stroke-width="1.5" stroke-dasharray="3,4"/>
+  <line x1="790" y1="274" x2="790" y2="462" stroke="#ddd" stroke-width="1.5" stroke-dasharray="3,4"/>
+  <path d="M96,304 L318,304" fill="none" stroke="#e67e22" stroke-width="3" marker-end="url(#aO)"/>
+  <text x="104" y="297" text-anchor="start" font-size="12" font-weight="bold" fill="#a04000">TTL=1</text>
+  <path d="M324,328 L96,328" fill="none" stroke="#c0392b" stroke-width="2.5" stroke-dasharray="6,4" marker-end="url(#aR)"/>
+  <path d="M323,297 L337,311 M337,297 L323,311" stroke="#c0392b" stroke-width="3.5" fill="none"/>
+  <text x="346" y="309" text-anchor="start" font-size="12" font-weight="bold" fill="#922b21">TTL이 0이 되어 버림</text>
+  <text x="210" y="322" text-anchor="middle" font-size="12" fill="#922b21">시간 초과 (타입 11) → 1번째는 R1</text>
+  <path d="M96,362 L538,362" fill="none" stroke="#e67e22" stroke-width="3" marker-end="url(#aO)"/>
+  <text x="104" y="355" text-anchor="start" font-size="12" font-weight="bold" fill="#a04000">TTL=2</text>
+  <path d="M544,386 L96,386" fill="none" stroke="#c0392b" stroke-width="2.5" stroke-dasharray="6,4" marker-end="url(#aR)"/>
+  <path d="M543,355 L557,369 M557,355 L543,369" stroke="#c0392b" stroke-width="3.5" fill="none"/>
+  <text x="566" y="367" text-anchor="start" font-size="12" font-weight="bold" fill="#922b21">TTL이 0이 되어 버림</text>
+  <text x="320" y="380" text-anchor="middle" font-size="12" fill="#922b21">시간 초과 (타입 11) → 2번째는 R2</text>
+  <path d="M96,420 L784,420" fill="none" stroke="#e67e22" stroke-width="3" marker-end="url(#aO)"/>
+  <text x="104" y="413" text-anchor="start" font-size="12" font-weight="bold" fill="#a04000">TTL=3</text>
+  <path d="M784,444 L96,444" fill="none" stroke="#27ae60" stroke-width="2.5" stroke-dasharray="6,4" marker-end="url(#aG)"/>
+  <text x="440" y="438" text-anchor="middle" font-size="12" fill="#1e8449">목적지가 응답 → 도착, 끝</text>
+  <text x="440" y="488" text-anchor="middle" font-size="12" fill="#666">TTL은 라우터를 지날 때마다 1씩 줄고, 0이 되면 그 라우터가 패킷을 버리고 출발지에 알린다</text>
+  <text x="440" y="508" text-anchor="middle" font-size="12" fill="#666">traceroute는 이 성질을 이용해 TTL을 1씩 늘려 가며 길을 알아낸다</text>
+</svg>

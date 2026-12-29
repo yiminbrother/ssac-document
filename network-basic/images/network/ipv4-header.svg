@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 452" width="880" height="452" font-family="'Noto Sans CJK KR','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif">
+  <rect width="880" height="452" fill="#ffffff"/>
+  <text x="440" y="30" text-anchor="middle" font-size="20" font-weight="bold" fill="#222">IPv4 헤더 (IPv4 Header)</text>
+  <text x="81.5625" y="64" text-anchor="middle" font-size="11" fill="#777">0</text>
+  <text x="174.062" y="64" text-anchor="middle" font-size="11" fill="#777">4</text>
+  <text x="266.562" y="64" text-anchor="middle" font-size="11" fill="#777">8</text>
+  <text x="451.562" y="64" text-anchor="middle" font-size="11" fill="#777">16</text>
+  <text x="520.938" y="64" text-anchor="middle" font-size="11" fill="#777">19</text>
+  <text x="798.438" y="64" text-anchor="middle" font-size="11" fill="#777">31</text>
+  <rect x="70" y="74" width="92.5" height="56" rx="0" fill="#eeeeee" stroke="#444" stroke-width="1.5"/>
+  <text x="116.25" y="93" text-anchor="middle" font-size="13" font-weight="bold" fill="#222">버전</text>
+  <text x="116.25" y="109" text-anchor="middle" font-size="11.5" fill="#555">Version</text>
+  <text x="116.25" y="123" text-anchor="middle" font-size="10.5" fill="#777">4비트</text>
+  <rect x="162.5" y="74" width="92.5" height="56" rx="0" fill="#eeeeee" stroke="#444" stroke-width="1.5"/>
+  <text x="208.75" y="93" text-anchor="middle" font-size="13" font-weight="bold" fill="#222">헤더 길이</text>
+  <text x="208.75" y="109" text-anchor="middle" font-size="11.5" fill="#555">IHL</text>
+  <text x="208.75" y="123" text-anchor="middle" font-size="10.5" fill="#777">4비트</text>
+  <rect x="255" y="74" width="185" height="56" rx="0" fill="#eeeeee" stroke="#444" stroke-width="1.5"/>
+  <text x="347.5" y="93" text-anchor="middle" font-size="13" font-weight="bold" fill="#222">서비스 유형</text>
+  <text x="347.5" y="109" text-anchor="middle" font-size="11.5" fill="#555">ToS (DSCP + ECN)</text>
+  <text x="347.5" y="123" text-anchor="middle" font-size="10.5" fill="#777">8비트</text>
+  <rect x="440" y="74" width="370" height="56" rx="0" fill="#eeeeee" stroke="#444" stroke-width="1.5"/>
+  <text x="625" y="93" text-anchor="middle" font-size="13" font-weight="bold" fill="#222">전체 길이</text>
+  <text x="625" y="109" text-anchor="middle" font-size="11.5" fill="#555">Total Length</text>
+  <text x="625" y="123" text-anchor="middle" font-size="10.5" fill="#777">16비트</text>
+  <rect x="70" y="130" width="370" height="56" rx="0" fill="#e8daef" stroke="#444" stroke-width="1.5"/>
+  <text x="255" y="149" text-anchor="middle" font-size="13" font-weight="bold" fill="#222">식별자</text>
+  <text x="255" y="165" text-anchor="middle" font-size="11.5" fill="#555">Identification</text>
+  <text x="255" y="179" text-anchor="middle" font-size="10.5" fill="#777">16비트</text>
+  <rect x="440" y="130" width="69.375" height="56" rx="0" fill="#e8daef" stroke="#444" stroke-width="1.5"/>
+  <text x="474.688" y="149" text-anchor="middle" font-size="13" font-weight="bold" fill="#222">플래그</text>
+  <text x="474.688" y="165" text-anchor="middle" font-size="11.5" fill="#555">Flags</text>
+  <text x="474.688" y="179" text-anchor="middle" font-size="10.5" fill="#777">3비트</text>
+  <rect x="509.375" y="130" width="300.625" height="56" rx="0" fill="#e8daef" stroke="#444" stroke-width="1.5"/>
+  <text x="659.688" y="149" text-anchor="middle" font-size="13" font-weight="bold" fill="#222">단편 오프셋</text>
+  <text x="659.688" y="165" text-anchor="middle" font-size="11.5" fill="#555">Fragment Offset</text>
+  <text x="659.688" y="179" text-anchor="middle" font-size="10.5" fill="#777">13비트</text>
+  <rect x="70" y="186" width="185" height="56" rx="0" fill="#fadbd8" stroke="#444" stroke-width="1.5"/>
+  <text x="162.5" y="205" text-anchor="middle" font-size="13" font-weight="bold" fill="#222">TTL</text>
+  <text x="162.5" y="221" text-anchor="middle" font-size="11.5" fill="#555">Time To Live</text>
+  <text x="162.5" y="235" text-anchor="middle" font-size="10.5" fill="#777">8비트</text>
+  <rect x="255" y="186" width="185" height="56" rx="0" fill="#fde2b8" stroke="#444" stroke-width="1.5"/>
+  <text x="347.5" y="205" text-anchor="middle" font-size="13" font-weight="bold" fill="#222">프로토콜</text>
+  <text x="347.5" y="221" text-anchor="middle" font-size="11.5" fill="#555">Protocol</text>
+  <text x="347.5" y="235" text-anchor="middle" font-size="10.5" fill="#777">8비트</text>
+  <rect x="440" y="186" width="370" height="56" rx="0" fill="#eeeeee" stroke="#444" stroke-width="1.5"/>
+  <text x="625" y="205" text-anchor="middle" font-size="13" font-weight="bold" fill="#222">헤더 체크섬</text>
+  <text x="625" y="221" text-anchor="middle" font-size="11.5" fill="#555">Header Checksum</text>
+  <text x="625" y="235" text-anchor="middle" font-size="10.5" fill="#777">16비트</text>
+  <rect x="70" y="242" width="740" height="56" rx="0" fill="#d6eaf8" stroke="#444" stroke-width="1.5"/>
+  <text x="440" y="261" text-anchor="middle" font-size="13" font-weight="bold" fill="#222">출발지 IP 주소</text>
+  <text x="440" y="277" text-anchor="middle" font-size="11.5" fill="#555">Source IP Address</text>
+  <text x="440" y="291" text-anchor="middle" font-size="10.5" fill="#777">32비트</text>
+  <rect x="70" y="298" width="740" height="56" rx="0" fill="#d5f5e3" stroke="#444" stroke-width="1.5"/>
+  <text x="440" y="317" text-anchor="middle" font-size="13" font-weight="bold" fill="#222">목적지 IP 주소</text>
+  <text x="440" y="333" text-anchor="middle" font-size="11.5" fill="#555">Destination IP Address</text>
+  <text x="440" y="347" text-anchor="middle" font-size="10.5" fill="#777">32비트</text>
+  <rect x="70" y="354" width="740" height="56" rx="0" fill="#fafafa" stroke="#444" stroke-width="1.5"/>
+  <text x="440" y="373" text-anchor="middle" font-size="13" font-weight="bold" fill="#222">옵션</text>
+  <text x="440" y="389" text-anchor="middle" font-size="11.5" fill="#555">Options</text>
+  <text x="440" y="403" text-anchor="middle" font-size="10.5" fill="#777">0 ~ 40바이트, 있을 때만</text>
+  <text x="440" y="432" text-anchor="middle" font-size="12" fill="#666">한 줄이 32비트(4바이트)이고, 옵션을 뺀 5줄이 기본 헤더 20바이트다. 보라색 세 칸은 나눠 보낸 패킷을 다시 합칠 때 쓴다</text>
+</svg>

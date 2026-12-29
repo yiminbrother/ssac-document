@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 370" width="880" height="370" font-family="'Noto Sans CJK KR','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif">
+  <defs><marker id="aO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#e67e22"/></marker><marker id="aG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#27ae60"/></marker><marker id="aB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2980b9"/></marker></defs>
+  <rect width="880" height="370" fill="#ffffff"/>
+  <text x="440" y="30" text-anchor="middle" font-size="20" font-weight="bold" fill="#222">L4 스위치(로드 밸런서): 여러 서버에 요청을 나눠 준다</text>
+  <rect x="640" y="56" width="220" height="240" rx="12" fill="#eafaf1" stroke="#27ae60" stroke-width="1.5" stroke-dasharray="6,4"/>
+  <text x="750" y="73" text-anchor="middle" font-size="12" font-weight="bold" fill="#1e8449">같은 일을 하는 서버들</text>
+  <rect x="350" y="125" width="180" height="100" rx="10" fill="#2f3640" stroke="#111" stroke-width="1.5"/>
+  <text x="440" y="152" text-anchor="middle" font-size="15" font-weight="bold" fill="#fff">L4 스위치</text>
+  <text x="440" y="176" text-anchor="middle" font-size="11.5" fill="#c9d1da">대표 주소 (가상 IP)</text>
+  <text x="440" y="196" text-anchor="middle" font-size="13" font-weight="bold" fill="#fff">203.0.113.10:443</text>
+  <rect x="30" y="80" width="120" height="40" rx="7" fill="#fde2b8" stroke="#444" stroke-width="1.5"/>
+  <text x="90" y="105" text-anchor="middle" font-size="14" fill="#222">사용자 1</text>
+  <path d="M153,100 L346,150" fill="none" stroke="#e67e22" stroke-width="3.2" marker-end="url(#aO)"/>
+  <rect x="30" y="155" width="120" height="40" rx="7" fill="#fde2b8" stroke="#444" stroke-width="1.5"/>
+  <text x="90" y="180" text-anchor="middle" font-size="14" fill="#222">사용자 2</text>
+  <path d="M153,175 L346,175" fill="none" stroke="#2980b9" stroke-width="3.2" marker-end="url(#aB)"/>
+  <rect x="30" y="230" width="120" height="40" rx="7" fill="#fde2b8" stroke="#444" stroke-width="1.5"/>
+  <text x="90" y="255" text-anchor="middle" font-size="14" fill="#222">사용자 3</text>
+  <path d="M153,250 L346,200" fill="none" stroke="#27ae60" stroke-width="3.2" marker-end="url(#aG)"/>
+  <rect x="675" y="83" width="150" height="46" rx="7" fill="#d5f5e3" stroke="#444" stroke-width="1.5"/>
+  <text x="750" y="103" text-anchor="middle" font-size="14" fill="#222">서버 1</text>
+  <text x="750" y="120" text-anchor="middle" font-size="11" fill="#555">10.0.0.11:443</text>
+  <rect x="675" y="158" width="150" height="46" rx="7" fill="#f0f0f0" stroke="#bbb" stroke-width="1.5"/>
+  <text x="750" y="178" text-anchor="middle" font-size="14" fill="#999">서버 2</text>
+  <text x="750" y="195" text-anchor="middle" font-size="11" fill="#555">10.0.0.12:443</text>
+  <rect x="675" y="233" width="150" height="46" rx="7" fill="#d5f5e3" stroke="#444" stroke-width="1.5"/>
+  <text x="750" y="253" text-anchor="middle" font-size="14" fill="#222">서버 3</text>
+  <text x="750" y="270" text-anchor="middle" font-size="11" fill="#555">10.0.0.13:443</text>
+  <path d="M533,150 L671,104" fill="none" stroke="#e67e22" stroke-width="3.2" marker-end="url(#aO)"/>
+  <path d="M533,175 L671,246" fill="none" stroke="#2980b9" stroke-width="3.2" marker-end="url(#aB)"/>
+  <path d="M533,200 L671,262" fill="none" stroke="#27ae60" stroke-width="3.2" marker-end="url(#aG)"/>
+  <line x1="533" y1="170" x2="640" y2="178" stroke="#bbb" stroke-width="2" stroke-dasharray="4,4"/>
+  <path d="M643,172 L657,186 M657,172 L643,186" stroke="#c0392b" stroke-width="3.5" fill="none"/>
+  <text x="750" y="221" text-anchor="middle" font-size="11.5" font-weight="bold" fill="#922b21">고장 → 자동으로 제외</text>
+  <text x="440" y="326" text-anchor="middle" font-size="12" fill="#666">사용자는 대표 주소 하나로만 접속하고, 어느 서버가 처리하는지는 알 필요가 없다</text>
+  <text x="440" y="346" text-anchor="middle" font-size="12" fill="#666">L4 스위치는 IP 주소와 포트 번호를 보고 나눠 주며, 서버가 살아 있는지 주기적으로 확인한다(헬스 체크)</text>
+</svg>

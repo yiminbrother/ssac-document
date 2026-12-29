@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 400" width="880" height="400" font-family="'Noto Sans CJK KR','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif">
+  <rect width="880" height="400" fill="#ffffff"/>
+  <text x="440" y="30" text-anchor="middle" font-size="20" font-weight="bold" fill="#222">네트워크 한눈에 보기: 노드(Node)와 링크(Link)</text>
+  <rect x="20" y="50" width="440" height="270" rx="12" fill="#ebf5fb" stroke="#2980b9" stroke-width="1.5" stroke-dasharray="6,4"/>
+  <text x="240" y="67" text-anchor="middle" font-size="12" font-weight="bold" fill="#1a5276">집이나 회사의 네트워크 (LAN)</text>
+  <rect x="660" y="50" width="200" height="270" rx="12" fill="#eafaf1" stroke="#27ae60" stroke-width="1.5" stroke-dasharray="6,4"/>
+  <text x="760" y="67" text-anchor="middle" font-size="12" font-weight="bold" fill="#1e8449">다른 네트워크</text>
+  <line x1="130" y1="110" x2="215" y2="145" stroke="#8a94a0" stroke-width="2.5"/>
+  <line x1="130" y1="180" x2="215" y2="145" stroke="#8a94a0" stroke-width="2.5"/>
+  <line x1="250" y1="165" x2="250" y2="232" stroke="#8a94a0" stroke-width="2.5"/>
+  <line x1="300" y1="145" x2="350" y2="145" stroke="#8a94a0" stroke-width="2.5"/>
+  <line x1="450" y1="145" x2="505" y2="145" stroke="#8a94a0" stroke-width="2.5"/>
+  <line x1="615" y1="145" x2="710" y2="145" stroke="#8a94a0" stroke-width="2.5"/>
+  <line x1="130" y1="255" x2="205" y2="255" stroke="#e67e22" stroke-width="2.5" stroke-dasharray="5,5"/>
+  <rect x="30" y="90" width="100" height="40" rx="7" fill="#fde2b8" stroke="#444" stroke-width="1.5"/>
+  <text x="80" y="115" text-anchor="middle" font-size="14" fill="#222">PC</text>
+  <rect x="30" y="160" width="100" height="40" rx="7" fill="#fde2b8" stroke="#444" stroke-width="1.5"/>
+  <text x="80" y="185" text-anchor="middle" font-size="14" fill="#222">노트북</text>
+  <rect x="30" y="235" width="100" height="40" rx="7" fill="#fde2b8" stroke="#444" stroke-width="1.5"/>
+  <text x="80" y="260" text-anchor="middle" font-size="14" fill="#222">스마트폰</text>
+  <rect x="200" y="125" width="100" height="40" rx="8" fill="#2f3640" stroke="#111" stroke-width="1.5"/>
+  <text x="250" y="150" text-anchor="middle" font-size="14" font-weight="bold" fill="#fff">스위치</text>
+  <rect x="205" y="235" width="90" height="40" rx="7" fill="#d6eaf8" stroke="#444" stroke-width="1.5"/>
+  <text x="250" y="260" text-anchor="middle" font-size="14" fill="#222">무선 AP</text>
+  <rect x="350" y="125" width="100" height="40" rx="8" fill="#1f4e79" stroke="#111" stroke-width="1.5"/>
+  <text x="400" y="150" text-anchor="middle" font-size="14" font-weight="bold" fill="#fff">라우터</text>
+  <path d="M520,175 a22,22 0 0 1 -4,-43 a30,30 0 0 1 48,-24 a26,26 0 0 1 42,22 a23,23 0 0 1 -2,45 z" fill="#f4f6f8" stroke="#8a94a0" stroke-width="1.5"/>
+  <text x="561" y="151" text-anchor="middle" font-size="14" font-weight="bold" fill="#222">인터넷</text>
+  <line x1="760" y1="165" x2="760" y2="225" stroke="#8a94a0" stroke-width="2.5"/>
+  <rect x="710" y="125" width="100" height="40" rx="8" fill="#1f4e79" stroke="#111" stroke-width="1.5"/>
+  <text x="760" y="150" text-anchor="middle" font-size="14" font-weight="bold" fill="#fff">라우터</text>
+  <rect x="700" y="225" width="120" height="40" rx="7" fill="#d5f5e3" stroke="#444" stroke-width="1.5"/>
+  <text x="760" y="250" text-anchor="middle" font-size="14" fill="#222">서버</text>
+  <text x="400" y="185" text-anchor="middle" font-size="11" fill="#1f4e79">LAN과 바깥을 연결</text>
+  <text x="250" y="295" text-anchor="middle" font-size="11" fill="#1a5276">무선 장치를 LAN에 연결</text>
+  <text x="168" y="246" text-anchor="middle" font-size="11" fill="#a04000">Wi-Fi</text>
+  <text x="760" y="285" text-anchor="middle" font-size="11" fill="#1e8449">웹, 메일 같은 서비스를 제공</text>
+  <rect x="120" y="340" width="24" height="18" rx="4" fill="#fff" stroke="#444" stroke-width="1.5"/>
+  <text x="154" y="354" text-anchor="start" font-size="12" fill="#444">노드: 데이터를 주고받는 장치</text>
+  <line x1="370" y1="349" x2="404" y2="349" stroke="#8a94a0" stroke-width="2.5"/>
+  <text x="414" y="354" text-anchor="start" font-size="12" fill="#444">유선 링크 (케이블)</text>
+  <line x1="570" y1="349" x2="604" y2="349" stroke="#e67e22" stroke-width="2.5" stroke-dasharray="5,5"/>
+  <text x="614" y="354" text-anchor="start" font-size="12" fill="#444">무선 링크 (전파)</text>
+  <text x="440" y="385" text-anchor="middle" font-size="12" fill="#666">네모 상자는 모두 노드이고, 상자를 잇는 선은 모두 링크다</text>
+</svg>

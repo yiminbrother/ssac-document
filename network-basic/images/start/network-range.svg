@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 400" width="880" height="400" font-family="'Noto Sans CJK KR','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif">
+  <rect width="880" height="400" fill="#ffffff"/>
+  <text x="440" y="30" text-anchor="middle" font-size="20" font-weight="bold" fill="#222">네트워크 분류: 범위가 넓어질수록 PAN → LAN → MAN → WAN</text>
+  <rect x="20" y="50" width="840" height="300" rx="12" fill="#f4ecf7" stroke="#8e44ad" stroke-width="1.5" stroke-dasharray="6,4"/>
+  <rect x="40" y="85" width="620" height="245" rx="12" fill="#eafaf1" stroke="#27ae60" stroke-width="1.5" stroke-dasharray="6,4"/>
+  <rect x="60" y="120" width="420" height="190" rx="12" fill="#ebf5fb" stroke="#2980b9" stroke-width="1.5" stroke-dasharray="6,4"/>
+  <rect x="80" y="155" width="190" height="135" rx="12" fill="#fef5e7" stroke="#e67e22" stroke-width="1.5" stroke-dasharray="6,4"/>
+  <text x="760" y="74" text-anchor="middle" font-size="13" font-weight="bold" fill="#6c3483">WAN · 도시와 국가를 연결</text>
+  <text x="570" y="108" text-anchor="middle" font-size="13" font-weight="bold" fill="#1e8449">MAN · 도시 하나</text>
+  <text x="375" y="143" text-anchor="middle" font-size="13" font-weight="bold" fill="#1a5276">LAN · 건물이나 사무실 안</text>
+  <text x="175" y="177" text-anchor="middle" font-size="13" font-weight="bold" fill="#a04000">PAN · 내 주변 몇 m</text>
+  <rect x="88" y="205" width="74" height="40" rx="7" fill="#fde2b8" stroke="#444" stroke-width="1.5"/>
+  <text x="125" y="230" text-anchor="middle" font-size="12" fill="#222">스마트폰</text>
+  <rect x="193" y="205" width="66" height="40" rx="7" fill="#fde2b8" stroke="#444" stroke-width="1.5"/>
+  <text x="226" y="230" text-anchor="middle" font-size="12" fill="#222">이어폰</text>
+  <line x1="163" y1="225" x2="192" y2="225" stroke="#e67e22" stroke-width="2.5" stroke-dasharray="4,4"/>
+  <text x="175" y="268" text-anchor="middle" font-size="11" fill="#777">블루투스</text>
+  <rect x="290" y="180" width="80" height="40" rx="8" fill="#2f3640" stroke="#111" stroke-width="1.5"/>
+  <text x="330" y="205" text-anchor="middle" font-size="13" font-weight="bold" fill="#fff">스위치</text>
+  <rect x="385" y="240" width="70" height="40" rx="7" fill="#d6eaf8" stroke="#444" stroke-width="1.5"/>
+  <text x="420" y="265" text-anchor="middle" font-size="13" fill="#222">PC</text>
+  <rect x="290" y="240" width="80" height="40" rx="7" fill="#d6eaf8" stroke="#444" stroke-width="1.5"/>
+  <text x="330" y="265" text-anchor="middle" font-size="13" fill="#222">무선 AP</text>
+  <line x1="330" y1="220" x2="330" y2="240" stroke="#8a94a0" stroke-width="2.5"/>
+  <line x1="352" y1="220" x2="400" y2="240" stroke="#8a94a0" stroke-width="2.5"/>
+  <rect x="515" y="145" width="110" height="40" rx="7" fill="#d5f5e3" stroke="#444" stroke-width="1.5"/>
+  <text x="570" y="170" text-anchor="middle" font-size="13" fill="#222">다른 건물</text>
+  <rect x="515" y="205" width="110" height="40" rx="7" fill="#d5f5e3" stroke="#444" stroke-width="1.5"/>
+  <text x="570" y="230" text-anchor="middle" font-size="13" fill="#222">시청</text>
+  <rect x="515" y="265" width="110" height="40" rx="7" fill="#d5f5e3" stroke="#444" stroke-width="1.5"/>
+  <text x="570" y="290" text-anchor="middle" font-size="13" fill="#222">CCTV망</text>
+  <rect x="690" y="110" width="140" height="40" rx="7" fill="#ead9f2" stroke="#444" stroke-width="1.5"/>
+  <text x="760" y="135" text-anchor="middle" font-size="13" fill="#222">다른 도시의 지점</text>
+  <rect x="690" y="180" width="140" height="40" rx="7" fill="#ead9f2" stroke="#444" stroke-width="1.5"/>
+  <text x="760" y="205" text-anchor="middle" font-size="13" fill="#222">해외 서버</text>
+  <rect x="690" y="250" width="140" height="40" rx="7" fill="#ead9f2" stroke="#444" stroke-width="1.5"/>
+  <text x="760" y="275" text-anchor="middle" font-size="13" fill="#222">인터넷</text>
+  <text x="440" y="378" text-anchor="middle" font-size="12" fill="#666">넓은 네트워크는 좁은 네트워크 여러 개를 이어서 만든다</text>
+</svg>

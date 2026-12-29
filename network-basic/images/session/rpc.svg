@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 360" width="880" height="360" font-family="'Noto Sans CJK KR','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif">
+  <defs><marker id="aO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#e67e22"/></marker><marker id="aG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#27ae60"/></marker></defs>
+  <rect width="880" height="360" fill="#ffffff"/>
+  <text x="440" y="30" text-anchor="middle" font-size="20" font-weight="bold" fill="#222">RPC: 다른 컴퓨터의 함수를 내 것처럼 부른다</text>
+  <rect x="20" y="52" width="330" height="222" rx="12" fill="#fef5e7" stroke="#e67e22" stroke-width="1.5" stroke-dasharray="6,4"/>
+  <text x="185" y="72" text-anchor="middle" font-size="14" font-weight="bold" fill="#a04000">클라이언트</text>
+  <rect x="530" y="52" width="330" height="222" rx="12" fill="#eafaf1" stroke="#27ae60" stroke-width="1.5" stroke-dasharray="6,4"/>
+  <text x="695" y="72" text-anchor="middle" font-size="14" font-weight="bold" fill="#1e8449">서버</text>
+  <rect x="85" y="84" width="200" height="52" rx="7" fill="#fde2b8" stroke="#444" stroke-width="1.5"/>
+  <text x="185" y="104" text-anchor="middle" font-size="14" fill="#222">내 프로그램</text>
+  <text x="185" y="121" text-anchor="middle" font-size="11" fill="#555">result = add(2, 3)</text>
+  <rect x="85" y="190" width="200" height="52" rx="7" fill="#fff" stroke="#444" stroke-width="1.5"/>
+  <text x="185" y="210" text-anchor="middle" font-size="14" fill="#222">스텁 (Stub)</text>
+  <text x="185" y="227" text-anchor="middle" font-size="11" fill="#555">호출 내용을 메시지로 포장</text>
+  <rect x="595" y="84" width="200" height="52" rx="7" fill="#d5f5e3" stroke="#444" stroke-width="1.5"/>
+  <text x="695" y="104" text-anchor="middle" font-size="14" fill="#222">add 함수</text>
+  <text x="695" y="121" text-anchor="middle" font-size="11" fill="#555">2 + 3 = 5</text>
+  <rect x="595" y="190" width="200" height="52" rx="7" fill="#fff" stroke="#444" stroke-width="1.5"/>
+  <text x="695" y="210" text-anchor="middle" font-size="14" fill="#222">스텁 (Stub)</text>
+  <text x="695" y="227" text-anchor="middle" font-size="11" fill="#555">메시지를 풀어 함수 호출</text>
+  <path d="M150,138 L150,187" fill="none" stroke="#e67e22" stroke-width="3" marker-end="url(#aO)"/>
+  <text x="140" y="167" text-anchor="end" font-size="12" font-weight="bold" fill="#a04000">① 호출</text>
+  <path d="M288,206 L592,206" fill="none" stroke="#e67e22" stroke-width="3" marker-end="url(#aO)"/>
+  <text x="440" y="197" text-anchor="middle" font-size="12" font-weight="bold" fill="#a04000">② "add, 2, 3" 전송</text>
+  <path d="M660,188 L660,139" fill="none" stroke="#e67e22" stroke-width="3" marker-end="url(#aO)"/>
+  <text x="650" y="167" text-anchor="end" font-size="12" font-weight="bold" fill="#a04000">③ 실행</text>
+  <path d="M730,138 L730,187" fill="none" stroke="#27ae60" stroke-width="3" marker-end="url(#aG)"/>
+  <text x="740" y="167" text-anchor="start" font-size="12" font-weight="bold" fill="#1e8449">④ 결과 5</text>
+  <path d="M592,228 L288,228" fill="none" stroke="#27ae60" stroke-width="3" marker-end="url(#aG)"/>
+  <text x="440" y="246" text-anchor="middle" font-size="12" font-weight="bold" fill="#1e8449">⑤ "5" 전송</text>
+  <path d="M220,188 L220,139" fill="none" stroke="#27ae60" stroke-width="3" marker-end="url(#aG)"/>
+  <text x="230" y="167" text-anchor="start" font-size="12" font-weight="bold" fill="#1e8449">⑥ 5를 돌려줌</text>
+  <text x="440" y="302" text-anchor="middle" font-size="12" fill="#666">프로그램은 add(2, 3)만 부르면 된다. 네트워크로 보내고 받는 일은 스텁이 대신 한다</text>
+  <text x="440" y="322" text-anchor="middle" font-size="12" fill="#666">네트워크를 거치므로 내 컴퓨터의 함수보다 느리고, 연결이 끊기면 실패할 수 있다</text>
+</svg>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 640" width="880" height="640" font-family="'Noto Sans CJK KR','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif">
+  <defs><marker id="aO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#e67e22"/></marker><marker id="aG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#27ae60"/></marker></defs>
+  <rect width="880" height="640" fill="#ffffff"/>
+  <text x="440" y="30" text-anchor="middle" font-size="20" font-weight="bold" fill="#222">웹에서 세션을 유지하는 방법 (쿠키와 세션 ID)</text>
+  <line x1="220" y1="90" x2="220" y2="566" stroke="#999" stroke-width="2"/>
+  <rect x="135" y="50" width="170" height="40" rx="7" fill="#fde2b8" stroke="#444" stroke-width="1.5"/>
+  <text x="220" y="75" text-anchor="middle" font-size="15" font-weight="bold" fill="#222">웹 브라우저</text>
+  <line x1="660" y1="90" x2="660" y2="566" stroke="#999" stroke-width="2"/>
+  <rect x="575" y="50" width="170" height="40" rx="7" fill="#d5f5e3" stroke="#444" stroke-width="1.5"/>
+  <text x="660" y="75" text-anchor="middle" font-size="15" font-weight="bold" fill="#222">웹 서버</text>
+  <path d="M223,123 L657,157" fill="none" stroke="#e67e22" stroke-width="3.5" marker-end="url(#aO)"/>
+  <rect x="280" y="112" width="320" height="56" rx="8" fill="#fef5e7" stroke="#e67e22" stroke-width="1.5"/>
+  <text x="440" y="135" text-anchor="middle" font-size="15" font-weight="bold" fill="#222">① 로그인 요청</text>
+  <text x="440" y="155" text-anchor="middle" font-size="14" font-weight="bold" fill="#a04000">ID: minsu, 비밀번호: ****</text>
+  <path d="M657,213 L223,247" fill="none" stroke="#27ae60" stroke-width="3.5" marker-end="url(#aG)"/>
+  <rect x="280" y="192" width="320" height="76" rx="8" fill="#eafaf1" stroke="#27ae60" stroke-width="1.5"/>
+  <text x="440" y="215" text-anchor="middle" font-size="15" font-weight="bold" fill="#222">② 로그인 성공</text>
+  <text x="440" y="235" text-anchor="middle" font-size="14" font-weight="bold" fill="#1e8449">Set-Cookie: SID=ab12</text>
+  <text x="440" y="255" text-anchor="middle" font-size="12" fill="#555">"다음부터 이 번호표를 보여 줘"</text>
+  <text x="206" y="250" text-anchor="end" font-size="13" font-weight="bold" fill="#34495e">쿠키에 저장</text>
+  <text x="206" y="267" text-anchor="end" font-size="11" fill="#777">SID=ab12</text>
+  <text x="674" y="216" text-anchor="start" font-size="13" font-weight="bold" fill="#34495e">세션을 만듦</text>
+  <text x="674" y="233" text-anchor="start" font-size="11" fill="#777">ab12 = minsu</text>
+  <line x1="60" y1="292" x2="820" y2="292" stroke="#bbb" stroke-width="1.5" stroke-dasharray="6,5"/>
+  <text x="440" y="312" text-anchor="middle" font-size="12" font-weight="bold" fill="#666">페이지를 옮기거나 TCP 연결이 바뀐 뒤</text>
+  <path d="M223,351 L657,385" fill="none" stroke="#e67e22" stroke-width="3.5" marker-end="url(#aO)"/>
+  <rect x="280" y="330" width="320" height="76" rx="8" fill="#fef5e7" stroke="#e67e22" stroke-width="1.5"/>
+  <text x="440" y="353" text-anchor="middle" font-size="15" font-weight="bold" fill="#222">③ 다음 요청</text>
+  <text x="440" y="373" text-anchor="middle" font-size="14" font-weight="bold" fill="#a04000">Cookie: SID=ab12</text>
+  <text x="440" y="393" text-anchor="middle" font-size="12" fill="#555">(브라우저가 자동으로 함께 보낸다)</text>
+  <path d="M657,441 L223,475" fill="none" stroke="#27ae60" stroke-width="3.5" marker-end="url(#aG)"/>
+  <rect x="280" y="430" width="320" height="56" rx="8" fill="#eafaf1" stroke="#27ae60" stroke-width="1.5"/>
+  <text x="440" y="453" text-anchor="middle" font-size="15" font-weight="bold" fill="#222">④ minsu의 페이지</text>
+  <text x="440" y="473" text-anchor="middle" font-size="12" fill="#555">"ab12는 minsu구나, 로그인된 상태네"</text>
+  <text x="674" y="444" text-anchor="start" font-size="13" font-weight="bold" fill="#34495e">세션을 찾음</text>
+  <text x="674" y="461" text-anchor="start" font-size="11" fill="#777">ab12 → minsu</text>
+  <line x1="60" y1="508" x2="820" y2="508" stroke="#ddd" stroke-width="1.2"/>
+  <text x="206" y="534" text-anchor="end" font-size="12" font-weight="bold" fill="#a04000">가진 것: 세션 ID(번호표)</text>
+  <text x="674" y="534" text-anchor="start" font-size="12" font-weight="bold" fill="#1e8449">가진 것: 사용자 정보</text>
+  <text x="440" y="596" text-anchor="middle" font-size="12" fill="#666">HTTP는 요청마다 상대를 잊어버리기 때문에(무상태), 번호표 역할을 하는 세션 ID로 같은 사용자임을 알아본다</text>
+  <text x="440" y="616" text-anchor="middle" font-size="12" fill="#666">세션 ID를 도둑맞으면 비밀번호 없이도 로그인된 상태를 빼앗길 수 있어서 HTTPS로 보호해야 한다</text>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 338" width="880" height="338" font-family="'Noto Sans CJK KR','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#555"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#27ae60"/></marker><marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#c0392b"/></marker></defs>
+  <rect width="880" height="338" fill="#ffffff"/>
+  <text x="440" y="30" text-anchor="middle" font-size="20" font-weight="bold" fill="#222">무손실 압축과 손실 압축 (Lossless / Lossy)</text>
+  <rect x="20" y="60" width="840" height="110" rx="8" fill="#eafaf1" stroke="#ddd" stroke-width="1.5"/>
+  <text x="80" y="112" text-anchor="middle" font-size="15" font-weight="bold" fill="#27ae60">무손실 압축</text>
+  <text x="80" y="132" text-anchor="middle" font-size="12" fill="#777">Lossless</text>
+  <rect x="150" y="85" width="180" height="60" rx="8" fill="#ffffff" stroke="#444" stroke-width="1.5"/>
+  <text x="240" y="110" text-anchor="middle" font-size="15" font-weight="bold" fill="#222">AAAAABBBCCCCCCCC</text>
+  <text x="240" y="132" text-anchor="middle" font-size="12" fill="#555">원본</text>
+  <path d="M333,115 L407,115" fill="none" stroke="#27ae60" stroke-width="3" marker-end="url(#g)"/>
+  <text x="370" y="104" text-anchor="middle" font-size="12" font-weight="bold" fill="#27ae60">압축</text>
+  <rect x="410" y="85" width="160" height="60" rx="8" fill="#ffffff" stroke="#444" stroke-width="1.5"/>
+  <text x="490" y="110" text-anchor="middle" font-size="15" font-weight="bold" fill="#222">A5B3C8</text>
+  <text x="490" y="132" text-anchor="middle" font-size="12" fill="#555">반복을 짧게 표현</text>
+  <path d="M573,115 L647,115" fill="none" stroke="#27ae60" stroke-width="3" marker-end="url(#g)"/>
+  <text x="610" y="104" text-anchor="middle" font-size="12" font-weight="bold" fill="#27ae60">해제</text>
+  <rect x="650" y="85" width="195" height="60" rx="8" fill="#ffffff" stroke="#444" stroke-width="1.5"/>
+  <text x="747.5" y="110" text-anchor="middle" font-size="15" font-weight="bold" fill="#222">AAAAABBBCCCCCCCC</text>
+  <text x="747.5" y="132" text-anchor="middle" font-size="12" fill="#555">원본과 똑같다</text>
+  <rect x="20" y="185" width="840" height="110" rx="8" fill="#fdf1f0" stroke="#ddd" stroke-width="1.5"/>
+  <text x="80" y="237" text-anchor="middle" font-size="15" font-weight="bold" fill="#c0392b">손실 압축</text>
+  <text x="80" y="257" text-anchor="middle" font-size="12" fill="#777">Lossy</text>
+  <rect x="150" y="210" width="180" height="60" rx="8" fill="#ffffff" stroke="#444" stroke-width="1.5"/>
+  <text x="240" y="235" text-anchor="middle" font-size="15" font-weight="bold" fill="#222">52, 51, 53, 80, 81</text>
+  <text x="240" y="257" text-anchor="middle" font-size="12" fill="#555">원본</text>
+  <path d="M333,240 L407,240" fill="none" stroke="#c0392b" stroke-width="3" marker-end="url(#r)"/>
+  <text x="370" y="229" text-anchor="middle" font-size="12" font-weight="bold" fill="#c0392b">압축</text>
+  <rect x="410" y="210" width="160" height="60" rx="8" fill="#ffffff" stroke="#444" stroke-width="1.5"/>
+  <text x="490" y="235" text-anchor="middle" font-size="15" font-weight="bold" fill="#222">52×3, 80×2</text>
+  <text x="490" y="257" text-anchor="middle" font-size="12" fill="#555">비슷한 값을 하나로 합침</text>
+  <path d="M573,240 L647,240" fill="none" stroke="#c0392b" stroke-width="3" marker-end="url(#r)"/>
+  <text x="610" y="229" text-anchor="middle" font-size="12" font-weight="bold" fill="#c0392b">해제</text>
+  <rect x="650" y="210" width="195" height="60" rx="8" fill="#ffffff" stroke="#444" stroke-width="1.5"/>
+  <text x="747.5" y="235" text-anchor="middle" font-size="15" font-weight="bold" fill="#222">52, 52, 52, 80, 80</text>
+  <text x="747.5" y="257" text-anchor="middle" font-size="12" fill="#555">원본과 비슷하지만 다르다</text>
+  <text x="440" y="320" text-anchor="middle" font-size="12" fill="#666">손실 압축은 원리를 단순하게 나타낸 예시이며, 버린 정보는 되돌릴 수 없다</text>
+</svg>

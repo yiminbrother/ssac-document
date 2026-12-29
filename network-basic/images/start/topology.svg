@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 320" width="880" height="320" font-family="'Noto Sans CJK KR','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif">
+  <defs><marker id="aO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#e67e22"/></marker></defs>
+  <rect width="880" height="320" fill="#ffffff"/>
+  <text x="440" y="30" text-anchor="middle" font-size="20" font-weight="bold" fill="#222">네트워크 토폴로지(Topology): 연결된 모양</text>
+  <text x="88" y="72" text-anchor="middle" font-size="16" font-weight="bold" fill="#222">Bus</text>
+  <text x="88" y="90" text-anchor="middle" font-size="12" fill="#666">버스형</text>
+  <text x="88" y="254" text-anchor="middle" font-size="12" fill="#333">케이블 하나를 함께 씀</text>
+  <text x="88" y="275" text-anchor="middle" font-size="11" fill="#922b21">선이 끊기면 전체 멈춤</text>
+  <line x1="16" y1="168" x2="160" y2="168" stroke="#555" stroke-width="5"/>
+  <line x1="38" y1="168" x2="38" y2="126" stroke="#8a94a0" stroke-width="2.5"/>
+  <circle cx="38" cy="126" r="13" fill="#fde2b8" stroke="#444" stroke-width="1.5"/>
+  <line x1="71" y1="168" x2="71" y2="210" stroke="#8a94a0" stroke-width="2.5"/>
+  <circle cx="71" cy="210" r="13" fill="#fde2b8" stroke="#444" stroke-width="1.5"/>
+  <line x1="105" y1="168" x2="105" y2="126" stroke="#8a94a0" stroke-width="2.5"/>
+  <circle cx="105" cy="126" r="13" fill="#fde2b8" stroke="#444" stroke-width="1.5"/>
+  <line x1="138" y1="168" x2="138" y2="210" stroke="#8a94a0" stroke-width="2.5"/>
+  <circle cx="138" cy="210" r="13" fill="#fde2b8" stroke="#444" stroke-width="1.5"/>
+  <line x1="176" y1="55" x2="176" y2="285" stroke="#ddd" stroke-width="1.5" stroke-dasharray="4,4"/>
+  <text x="264" y="72" text-anchor="middle" font-size="16" font-weight="bold" fill="#222">Star</text>
+  <text x="264" y="90" text-anchor="middle" font-size="12" fill="#666">스타형</text>
+  <text x="264" y="254" text-anchor="middle" font-size="12" fill="#333">가운데 장치에 모두 연결</text>
+  <text x="264" y="275" text-anchor="middle" font-size="11" fill="#922b21">가운데가 고장 나면 멈춤</text>
+  <line x1="264" y1="168" x2="264" y2="113" stroke="#8a94a0" stroke-width="2.5"/>
+  <line x1="264" y1="168" x2="316.308" y2="151.004" stroke="#8a94a0" stroke-width="2.5"/>
+  <line x1="264" y1="168" x2="296.328" y2="212.496" stroke="#8a94a0" stroke-width="2.5"/>
+  <line x1="264" y1="168" x2="231.672" y2="212.496" stroke="#8a94a0" stroke-width="2.5"/>
+  <line x1="264" y1="168" x2="211.692" y2="151.004" stroke="#8a94a0" stroke-width="2.5"/>
+  <circle cx="264" cy="113" r="13" fill="#fde2b8" stroke="#444" stroke-width="1.5"/>
+  <circle cx="316.308" cy="151.004" r="13" fill="#fde2b8" stroke="#444" stroke-width="1.5"/>
+  <circle cx="296.328" cy="212.496" r="13" fill="#fde2b8" stroke="#444" stroke-width="1.5"/>
+  <circle cx="231.672" cy="212.496" r="13" fill="#fde2b8" stroke="#444" stroke-width="1.5"/>
+  <circle cx="211.692" cy="151.004" r="13" fill="#fde2b8" stroke="#444" stroke-width="1.5"/>
+  <rect x="244" y="156" width="40" height="24" rx="6" fill="#2f3640" stroke="#111" stroke-width="1.5"/>
+  <line x1="352" y1="55" x2="352" y2="285" stroke="#ddd" stroke-width="1.5" stroke-dasharray="4,4"/>
+  <text x="440" y="72" text-anchor="middle" font-size="16" font-weight="bold" fill="#222">Ring</text>
+  <text x="440" y="90" text-anchor="middle" font-size="12" fill="#666">링형</text>
+  <text x="440" y="254" text-anchor="middle" font-size="12" fill="#333">한 방향으로 돌아감</text>
+  <text x="440" y="275" text-anchor="middle" font-size="11" fill="#922b21">한 곳이 끊기면 전체 영향</text>
+  <path d="M455.4,118.3 A52,52 0 0 1 481.3,136.4" fill="none" stroke="#e67e22" stroke-width="2.8" marker-end="url(#aO)"/>
+  <path d="M492.0,167.3 A52,52 0 0 1 482.8,197.5" fill="none" stroke="#e67e22" stroke-width="2.8" marker-end="url(#aO)"/>
+  <path d="M456.8,217.2 A52,52 0 0 1 425.2,217.9" fill="none" stroke="#e67e22" stroke-width="2.8" marker-end="url(#aO)"/>
+  <path d="M398.4,199.2 A52,52 0 0 1 388.0,169.3" fill="none" stroke="#e67e22" stroke-width="2.8" marker-end="url(#aO)"/>
+  <path d="M397.5,138.0 A52,52 0 0 1 422.7,119.0" fill="none" stroke="#e67e22" stroke-width="2.8" marker-end="url(#aO)"/>
+  <circle cx="440" cy="116" r="13" fill="#fde2b8" stroke="#444" stroke-width="1.5"/>
+  <circle cx="489.455" cy="151.931" r="13" fill="#fde2b8" stroke="#444" stroke-width="1.5"/>
+  <circle cx="470.565" cy="210.069" r="13" fill="#fde2b8" stroke="#444" stroke-width="1.5"/>
+  <circle cx="409.435" cy="210.069" r="13" fill="#fde2b8" stroke="#444" stroke-width="1.5"/>
+  <circle cx="390.545" cy="151.931" r="13" fill="#fde2b8" stroke="#444" stroke-width="1.5"/>
+  <line x1="528" y1="55" x2="528" y2="285" stroke="#ddd" stroke-width="1.5" stroke-dasharray="4,4"/>
+  <text x="616" y="72" text-anchor="middle" font-size="16" font-weight="bold" fill="#222">Tree</text>
+  <text x="616" y="90" text-anchor="middle" font-size="12" fill="#666">트리형</text>
+  <text x="616" y="254" text-anchor="middle" font-size="12" fill="#333">위에서 아래로 뻗음</text>
+  <text x="616" y="275" text-anchor="middle" font-size="11" fill="#922b21">위가 고장 나면 아래도 영향</text>
+  <line x1="616" y1="120" x2="576" y2="168" stroke="#8a94a0" stroke-width="2.5"/>
+  <line x1="576" y1="168" x2="556" y2="214" stroke="#8a94a0" stroke-width="2.5"/>
+  <line x1="576" y1="168" x2="596" y2="214" stroke="#8a94a0" stroke-width="2.5"/>
+  <line x1="616" y1="120" x2="656" y2="168" stroke="#8a94a0" stroke-width="2.5"/>
+  <line x1="656" y1="168" x2="636" y2="214" stroke="#8a94a0" stroke-width="2.5"/>
+  <line x1="656" y1="168" x2="676" y2="214" stroke="#8a94a0" stroke-width="2.5"/>
+  <rect x="596" y="108" width="40" height="24" rx="6" fill="#2f3640" stroke="#111" stroke-width="1.5"/>
+  <rect x="558" y="156" width="36" height="24" rx="6" fill="#2f3640" stroke="#111" stroke-width="1.5"/>
+  <circle cx="556" cy="214" r="13" fill="#fde2b8" stroke="#444" stroke-width="1.5"/>
+  <circle cx="596" cy="214" r="13" fill="#fde2b8" stroke="#444" stroke-width="1.5"/>
+  <rect x="638" y="156" width="36" height="24" rx="6" fill="#2f3640" stroke="#111" stroke-width="1.5"/>
+  <circle cx="636" cy="214" r="13" fill="#fde2b8" stroke="#444" stroke-width="1.5"/>
+  <circle cx="676" cy="214" r="13" fill="#fde2b8" stroke="#444" stroke-width="1.5"/>
+  <line x1="704" y1="55" x2="704" y2="285" stroke="#ddd" stroke-width="1.5" stroke-dasharray="4,4"/>
+  <text x="792" y="72" text-anchor="middle" font-size="16" font-weight="bold" fill="#222">Mesh</text>
+  <text x="792" y="90" text-anchor="middle" font-size="12" fill="#666">메시형</text>
+  <text x="792" y="254" text-anchor="middle" font-size="12" fill="#333">서로 모두 직접 연결</text>
+  <text x="792" y="275" text-anchor="middle" font-size="11" fill="#1e8449">하나 끊겨도 다른 길 있음</text>
+  <line x1="792" y1="113" x2="844.308" y2="151.004" stroke="#8a94a0" stroke-width="2"/>
+  <line x1="792" y1="113" x2="824.328" y2="212.496" stroke="#8a94a0" stroke-width="2"/>
+  <line x1="792" y1="113" x2="759.672" y2="212.496" stroke="#8a94a0" stroke-width="2"/>
+  <line x1="792" y1="113" x2="739.692" y2="151.004" stroke="#8a94a0" stroke-width="2"/>
+  <line x1="844.308" y1="151.004" x2="824.328" y2="212.496" stroke="#8a94a0" stroke-width="2"/>
+  <line x1="844.308" y1="151.004" x2="759.672" y2="212.496" stroke="#8a94a0" stroke-width="2"/>
+  <line x1="844.308" y1="151.004" x2="739.692" y2="151.004" stroke="#8a94a0" stroke-width="2"/>
+  <line x1="824.328" y1="212.496" x2="759.672" y2="212.496" stroke="#8a94a0" stroke-width="2"/>
+  <line x1="824.328" y1="212.496" x2="739.692" y2="151.004" stroke="#8a94a0" stroke-width="2"/>
+  <line x1="759.672" y1="212.496" x2="739.692" y2="151.004" stroke="#8a94a0" stroke-width="2"/>
+  <circle cx="792" cy="113" r="13" fill="#fde2b8" stroke="#444" stroke-width="1.5"/>
+  <circle cx="844.308" cy="151.004" r="13" fill="#fde2b8" stroke="#444" stroke-width="1.5"/>
+  <circle cx="824.328" cy="212.496" r="13" fill="#fde2b8" stroke="#444" stroke-width="1.5"/>
+  <circle cx="759.672" cy="212.496" r="13" fill="#fde2b8" stroke="#444" stroke-width="1.5"/>
+  <circle cx="739.692" cy="151.004" r="13" fill="#fde2b8" stroke="#444" stroke-width="1.5"/>
+  <text x="440" y="308" text-anchor="middle" font-size="12" fill="#666">동그라미는 PC 같은 장치, 검은 네모는 스위치 같은 중앙 장치</text>
+</svg>

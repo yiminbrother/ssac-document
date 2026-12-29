@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 370" width="880" height="370" font-family="'Noto Sans CJK KR','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif">
+  <defs><marker id="aG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#27ae60"/></marker><marker id="aR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#c0392b"/></marker></defs>
+  <rect width="880" height="370" fill="#ffffff"/>
+  <text x="440" y="30" text-anchor="middle" font-size="20" font-weight="bold" fill="#222">방화벽: 규칙에 맞는 통신만 통과시킨다</text>
+  <rect x="20" y="56" width="230" height="230" rx="12" fill="#fdecea" stroke="#c0392b" stroke-width="1.5" stroke-dasharray="6,4"/>
+  <text x="135" y="73" text-anchor="middle" font-size="12" font-weight="bold" fill="#922b21">인터넷</text>
+  <rect x="630" y="56" width="230" height="230" rx="12" fill="#eafaf1" stroke="#27ae60" stroke-width="1.5" stroke-dasharray="6,4"/>
+  <text x="745" y="73" text-anchor="middle" font-size="12" font-weight="bold" fill="#1e8449">회사 내부</text>
+  <rect x="385" y="66" width="110" height="210" rx="8" fill="#7b2d26" stroke="#4a1a15" stroke-width="1.5"/>
+  <text x="440" y="166" text-anchor="middle" font-size="16" font-weight="bold" fill="#fff">방화벽</text>
+  <text x="440" y="186" text-anchor="middle" font-size="12" fill="#f0d5d2">Firewall</text>
+  <rect x="40" y="90" width="130" height="44" rx="7" fill="#fff" stroke="#444" stroke-width="1.5"/>
+  <text x="105" y="110" text-anchor="middle" font-size="14" fill="#222">웹 접속</text>
+  <text x="105" y="127" text-anchor="middle" font-size="11" fill="#555">TCP 443</text>
+  <path d="M174,112 L380,112" fill="none" stroke="#27ae60" stroke-width="3.2" marker-end="url(#aG)"/>
+  <path d="M498,112 L672,112" fill="none" stroke="#27ae60" stroke-width="3.2" marker-end="url(#aG)"/>
+  <text x="312" y="103" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#1e8449">허용</text>
+  <text x="565" y="103" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#1e8449">통과</text>
+  <rect x="40" y="150" width="130" height="44" rx="7" fill="#fff" stroke="#444" stroke-width="1.5"/>
+  <text x="105" y="170" text-anchor="middle" font-size="14" fill="#222">SSH 접속</text>
+  <text x="105" y="187" text-anchor="middle" font-size="11" fill="#555">TCP 22</text>
+  <path d="M174,172 L356,172" fill="none" stroke="#c0392b" stroke-width="3.2" marker-end="url(#aR)"/>
+  <path d="M361,164 L377,180 M377,164 L361,180" stroke="#c0392b" stroke-width="3.5" fill="none"/>
+  <text x="312" y="163" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#922b21">차단</text>
+  <rect x="40" y="210" width="130" height="44" rx="7" fill="#fff" stroke="#444" stroke-width="1.5"/>
+  <text x="105" y="230" text-anchor="middle" font-size="14" fill="#222">DB 접속</text>
+  <text x="105" y="247" text-anchor="middle" font-size="11" fill="#555">TCP 3306</text>
+  <path d="M174,232 L356,232" fill="none" stroke="#c0392b" stroke-width="3.2" marker-end="url(#aR)"/>
+  <path d="M361,224 L377,240 M377,224 L361,240" stroke="#c0392b" stroke-width="3.5" fill="none"/>
+  <text x="312" y="223" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#922b21">차단</text>
+  <rect x="675" y="90" width="140" height="44" rx="7" fill="#d5f5e3" stroke="#444" stroke-width="1.5"/>
+  <text x="745" y="117" text-anchor="middle" font-size="14" fill="#222">웹 서버</text>
+  <rect x="675" y="180" width="140" height="44" rx="7" fill="#fff" stroke="#444" stroke-width="1.5"/>
+  <text x="745" y="207" text-anchor="middle" font-size="14" fill="#222">데이터베이스</text>
+  <line x1="745" y1="134" x2="745" y2="180" stroke="#8a94a0" stroke-width="2.5"/>
+  <text x="757" y="162" text-anchor="start" font-size="11" fill="#1e8449">내부끼리만</text>
+  <text x="440" y="320" text-anchor="middle" font-size="12" fill="#666">규칙 예: 443번은 누구나 허용, 나머지는 모두 차단 (꼭 필요한 것만 열고 나머지는 막는 것이 기본이다)</text>
+  <text x="440" y="340" text-anchor="middle" font-size="12" fill="#666">IP 주소와 포트 번호, 연결 상태를 보고 판단한다. 안에서 먼저 시작한 통신의 응답은 통과시킨다</text>
+</svg>

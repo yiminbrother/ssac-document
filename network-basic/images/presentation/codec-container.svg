@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 336" width="880" height="336" font-family="'Noto Sans CJK KR','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#555"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#27ae60"/></marker><marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#c0392b"/></marker></defs>
+  <rect width="880" height="336" fill="#ffffff"/>
+  <text x="440" y="30" text-anchor="middle" font-size="20" font-weight="bold" fill="#222">코덱과 컨테이너 (Codec / Container)</text>
+  <rect x="590" y="60" width="260" height="230" rx="8" fill="#fafafa" stroke="#444" stroke-width="1.5"/>
+  <text x="720" y="86" text-anchor="middle" font-size="15" font-weight="bold" fill="#222">컨테이너 (Container)</text>
+  <text x="720" y="106" text-anchor="middle" font-size="12" fill="#555">video.mp4</text>
+  <rect x="30" y="120" width="180" height="45" rx="8" fill="#d6eaf8" stroke="#444" stroke-width="1.5"/>
+  <text x="120" y="140" text-anchor="middle" font-size="14" font-weight="bold" fill="#222">영상 원본</text>
+  <text x="120" y="157" text-anchor="middle" font-size="11" fill="#555">초당 약 187MB</text>
+  <rect x="610" y="120" width="220" height="45" rx="8" fill="#d6eaf8" stroke="#444" stroke-width="1.5"/>
+  <text x="720" y="148" text-anchor="middle" font-size="14" font-weight="bold" fill="#222">영상 트랙 (H.264)</text>
+  <path d="M213,142 L317,142" fill="none" stroke="#555" stroke-width="3" marker-end="url(#a)"/>
+  <rect x="320" y="120" width="170" height="45" rx="8" fill="#e8daef" stroke="#444" stroke-width="1.5"/>
+  <text x="405" y="140" text-anchor="middle" font-size="14" font-weight="bold" fill="#222">코덱: H.264</text>
+  <text x="405" y="157" text-anchor="middle" font-size="11" fill="#555">압축(인코딩)</text>
+  <path d="M493,142 L607,142" fill="none" stroke="#555" stroke-width="3" marker-end="url(#a)"/>
+  <rect x="30" y="175" width="180" height="45" rx="8" fill="#d5f5e3" stroke="#444" stroke-width="1.5"/>
+  <text x="120" y="195" text-anchor="middle" font-size="14" font-weight="bold" fill="#222">음성 원본</text>
+  <text x="120" y="212" text-anchor="middle" font-size="11" fill="#555">초당 약 176KB</text>
+  <rect x="610" y="175" width="220" height="45" rx="8" fill="#d5f5e3" stroke="#444" stroke-width="1.5"/>
+  <text x="720" y="203" text-anchor="middle" font-size="14" font-weight="bold" fill="#222">음성 트랙 (AAC)</text>
+  <path d="M213,197 L317,197" fill="none" stroke="#555" stroke-width="3" marker-end="url(#a)"/>
+  <rect x="320" y="175" width="170" height="45" rx="8" fill="#e8daef" stroke="#444" stroke-width="1.5"/>
+  <text x="405" y="195" text-anchor="middle" font-size="14" font-weight="bold" fill="#222">코덱: AAC</text>
+  <text x="405" y="212" text-anchor="middle" font-size="11" fill="#555">압축(인코딩)</text>
+  <path d="M493,197 L607,197" fill="none" stroke="#555" stroke-width="3" marker-end="url(#a)"/>
+  <rect x="30" y="230" width="180" height="45" rx="8" fill="#fde2b8" stroke="#444" stroke-width="1.5"/>
+  <text x="120" y="250" text-anchor="middle" font-size="14" font-weight="bold" fill="#222">자막</text>
+  <text x="120" y="267" text-anchor="middle" font-size="11" fill="#555">텍스트</text>
+  <rect x="610" y="230" width="220" height="45" rx="8" fill="#fde2b8" stroke="#444" stroke-width="1.5"/>
+  <text x="720" y="258" text-anchor="middle" font-size="14" font-weight="bold" fill="#222">자막 트랙</text>
+  <path d="M213,252 L607,252" fill="none" stroke="#555" stroke-width="3" marker-end="url(#a)"/>
+  <text x="440" y="318" text-anchor="middle" font-size="12" fill="#666">코덱은 데이터를 압축하는 방법이고, 컨테이너는 압축한 영상, 음성, 자막을 한 파일에 담는 상자다</text>
+</svg>

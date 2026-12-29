@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 260" width="880" height="260" font-family="'Noto Sans CJK KR','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif">
+  <defs>
+    <marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#e67e22"/></marker>
+    <marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#27ae60"/></marker>
+  </defs>
+  <rect width="880" height="260" fill="#ffffff"/>
+  <text x="440" y="30" text-anchor="middle" font-size="20" font-weight="bold" fill="#222">직렬화와 역직렬화 (Serialization / Deserialization)</text>
+  <rect x="30" y="60" width="190" height="150" rx="8" fill="#fde2b8" stroke="#444" stroke-width="1.5"/>
+  <text x="125.0" y="84" text-anchor="middle" font-size="14" font-weight="bold" fill="#222">보내는 프로그램</text>
+  <text x="125.0" y="102" text-anchor="middle" font-size="12" fill="#555">Python 객체</text>
+  <text x="48" y="134" font-size="13" fill="#222" font-family="'D2Coding','Noto Sans Mono CJK KR','Consolas',monospace" xml:space="preserve">user.name = "김민수"</text>
+  <text x="48" y="156" font-size="13" fill="#222" font-family="'D2Coding','Noto Sans Mono CJK KR','Consolas',monospace" xml:space="preserve">user.age = 20</text>
+  <rect x="335" y="60" width="210" height="150" rx="8" fill="#d6eaf8" stroke="#444" stroke-width="1.5"/>
+  <text x="440.0" y="84" text-anchor="middle" font-size="14" font-weight="bold" fill="#222">전송하는 데이터</text>
+  <text x="440.0" y="102" text-anchor="middle" font-size="12" fill="#555">JSON 문자열</text>
+  <text x="353" y="134" font-size="13" fill="#222" font-family="'D2Coding','Noto Sans Mono CJK KR','Consolas',monospace" xml:space="preserve">{"name":"김민수",</text>
+  <text x="353" y="156" font-size="13" fill="#222" font-family="'D2Coding','Noto Sans Mono CJK KR','Consolas',monospace" xml:space="preserve"> "age":20}</text>
+  <rect x="660" y="60" width="190" height="150" rx="8" fill="#d5f5e3" stroke="#444" stroke-width="1.5"/>
+  <text x="755.0" y="84" text-anchor="middle" font-size="14" font-weight="bold" fill="#222">받는 프로그램</text>
+  <text x="755.0" y="102" text-anchor="middle" font-size="12" fill="#555">Java 객체</text>
+  <text x="678" y="134" font-size="13" fill="#222" font-family="'D2Coding','Noto Sans Mono CJK KR','Consolas',monospace" xml:space="preserve">user.name = "김민수"</text>
+  <text x="678" y="156" font-size="13" fill="#222" font-family="'D2Coding','Noto Sans Mono CJK KR','Consolas',monospace" xml:space="preserve">user.age = 20</text>
+  <path d="M223,135 L332,135" fill="none" stroke="#e67e22" stroke-width="3.5" marker-end="url(#o)"/>
+  <text x="277.5" y="122" text-anchor="middle" font-size="14" font-weight="bold" fill="#e67e22">직렬화</text>
+  <text x="277.5" y="158" text-anchor="middle" font-size="11" fill="#777">객체 → 문자열</text>
+  <path d="M548,135 L657,135" fill="none" stroke="#27ae60" stroke-width="3.5" marker-end="url(#g)"/>
+  <text x="602.5" y="122" text-anchor="middle" font-size="14" font-weight="bold" fill="#27ae60">역직렬화</text>
+  <text x="602.5" y="158" text-anchor="middle" font-size="11" fill="#777">문자열 → 객체</text>
+  <text x="440" y="240" text-anchor="middle" font-size="12" fill="#666">언어가 달라도 같은 형식(JSON 등)을 쓰면 데이터를 주고받을 수 있다</text>
+</svg>

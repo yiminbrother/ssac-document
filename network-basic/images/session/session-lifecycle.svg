@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 670" width="880" height="670" font-family="'Noto Sans CJK KR','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif">
+  <defs>
+    <marker id="aO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e67e22"/></marker>
+    <marker id="aG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#27ae60"/></marker>
+    <marker id="aB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2980b9"/></marker>
+  </defs>
+  <rect width="880" height="670" fill="#ffffff"/>
+  <text x="440" y="30" text-anchor="middle" font-size="20" font-weight="bold" fill="#222">세션의 생명주기 (Session Lifecycle)</text>
+  <rect x="20" y="105" width="840" height="150" rx="8" fill="#fdf6ec" stroke="#ddd" stroke-width="1"/>
+  <text x="95" y="180.0" text-anchor="middle" font-size="17" font-weight="bold" fill="#222">① 설정</text>
+  <text x="95" y="200.0" text-anchor="middle" font-size="12" fill="#777">Establishment</text>
+  <rect x="20" y="265" width="840" height="220" rx="8" fill="#f1f8fd" stroke="#ddd" stroke-width="1"/>
+  <text x="95" y="375.0" text-anchor="middle" font-size="17" font-weight="bold" fill="#222">② 유지</text>
+  <text x="95" y="395.0" text-anchor="middle" font-size="12" fill="#777">Maintenance</text>
+  <rect x="20" y="495" width="840" height="130" rx="8" fill="#f4f4f4" stroke="#ddd" stroke-width="1"/>
+  <text x="95" y="560.0" text-anchor="middle" font-size="17" font-weight="bold" fill="#222">③ 종료</text>
+  <text x="95" y="580.0" text-anchor="middle" font-size="12" fill="#777">Termination</text>
+  <line x1="260" y1="90" x2="260" y2="625" stroke="#999" stroke-width="2"/>
+  <rect x="175" y="50" width="170" height="40" rx="7" fill="#fde2b8" stroke="#444" stroke-width="1.5"/>
+  <text x="260" y="75" text-anchor="middle" font-size="15" font-weight="bold" fill="#222">클라이언트 (Client)</text>
+  <line x1="760" y1="90" x2="760" y2="625" stroke="#999" stroke-width="2"/>
+  <rect x="675" y="50" width="170" height="40" rx="7" fill="#d5f5e3" stroke="#444" stroke-width="1.5"/>
+  <text x="760" y="75" text-anchor="middle" font-size="15" font-weight="bold" fill="#222">서버 (Server)</text>
+  <path d="M263,145 L757,145" fill="none" stroke="#e67e22" stroke-width="3.5" marker-end="url(#aO)"/>
+  <rect x="350" y="121" width="320" height="48" rx="8" fill="#fef5e7" stroke="#e67e22" stroke-width="1.5"/>
+  <text x="510" y="141" text-anchor="middle" font-size="14" font-weight="bold" fill="#222">세션 요청</text>
+  <text x="510" y="159" text-anchor="middle" font-size="12" fill="#555">"세션을 시작하자" (필요하면 인증)</text>
+  <path d="M757,215 L263,215" fill="none" stroke="#27ae60" stroke-width="3.5" marker-end="url(#aG)"/>
+  <rect x="350" y="191" width="320" height="48" rx="8" fill="#eafaf1" stroke="#27ae60" stroke-width="1.5"/>
+  <text x="510" y="211" text-anchor="middle" font-size="14" font-weight="bold" fill="#222">세션 수락</text>
+  <text x="510" y="229" text-anchor="middle" font-size="12" fill="#555">"좋아, 시작하자"</text>
+  <path d="M263,305 L757,305" fill="none" stroke="#2980b9" stroke-width="3.5" marker-start="url(#aB)" marker-end="url(#aB)"/>
+  <rect x="350" y="281" width="320" height="48" rx="8" fill="#ebf5fb" stroke="#2980b9" stroke-width="1.5"/>
+  <text x="510" y="301" text-anchor="middle" font-size="14" font-weight="bold" fill="#222">데이터 교환</text>
+  <text x="510" y="319" text-anchor="middle" font-size="12" fill="#555">누가 언제 보낼지 조율 (대화 제어)</text>
+  <path d="M263,375 L757,375" fill="none" stroke="#2980b9" stroke-width="3.5" marker-start="url(#aB)" marker-end="url(#aB)"/>
+  <rect x="350" y="351" width="320" height="48" rx="8" fill="#ebf5fb" stroke="#2980b9" stroke-width="1.5"/>
+  <text x="510" y="371" text-anchor="middle" font-size="14" font-weight="bold" fill="#222">동기점 저장</text>
+  <text x="510" y="389" text-anchor="middle" font-size="12" fill="#555">"여기까지 확실히 주고받았다"</text>
+  <path d="M263,445 L757,445" fill="none" stroke="#2980b9" stroke-width="3.5" marker-start="url(#aB)" marker-end="url(#aB)"/>
+  <rect x="350" y="421" width="320" height="48" rx="8" fill="#ebf5fb" stroke="#2980b9" stroke-width="1.5"/>
+  <text x="510" y="441" text-anchor="middle" font-size="14" font-weight="bold" fill="#222">데이터 교환 (계속)</text>
+  <text x="510" y="459" text-anchor="middle" font-size="12" fill="#555">끊기면 마지막 동기점부터 다시 시작</text>
+  <path d="M263,530 L757,530" fill="none" stroke="#e67e22" stroke-width="3.5" marker-end="url(#aO)"/>
+  <rect x="350" y="506" width="320" height="48" rx="8" fill="#fef5e7" stroke="#e67e22" stroke-width="1.5"/>
+  <text x="510" y="526" text-anchor="middle" font-size="14" font-weight="bold" fill="#222">종료 요청</text>
+  <text x="510" y="544" text-anchor="middle" font-size="12" fill="#555">"세션을 끝내자"</text>
+  <path d="M757,590 L263,590" fill="none" stroke="#27ae60" stroke-width="3.5" marker-end="url(#aG)"/>
+  <rect x="350" y="566" width="320" height="48" rx="8" fill="#eafaf1" stroke="#27ae60" stroke-width="1.5"/>
+  <text x="510" y="586" text-anchor="middle" font-size="14" font-weight="bold" fill="#222">종료 확인</text>
+  <text x="510" y="604" text-anchor="middle" font-size="12" fill="#555">"확인했어, 자원을 정리할게"</text>
+  <text x="440" y="651" text-anchor="middle" font-size="12" fill="#666">세션 계층의 개념을 나타낸 예시이며, 실제 메시지 이름과 순서는 프로토콜마다 다르다</text>
+</svg>

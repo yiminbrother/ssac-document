@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 440" width="880" height="440" font-family="'Noto Sans CJK KR','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif">
+  <defs><marker id="aO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#e67e22"/></marker><marker id="aB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2980b9"/></marker><marker id="sB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2980b9"/></marker></defs>
+  <rect width="880" height="440" fill="#ffffff"/>
+  <text x="440" y="30" text-anchor="middle" font-size="20" font-weight="bold" fill="#222">VLAN 하나에 서브넷 하나를 짝지은 구성</text>
+  <rect x="20" y="215" width="400" height="150" rx="12" fill="#ebf5fb" stroke="#2980b9" stroke-width="1.5" stroke-dasharray="6,4"/>
+  <rect x="460" y="215" width="400" height="150" rx="12" fill="#eafaf1" stroke="#27ae60" stroke-width="1.5" stroke-dasharray="6,4"/>
+  <text x="220" y="354" text-anchor="middle" font-size="13" font-weight="bold" fill="#1a5276">VLAN 10 (영업팀) = 192.168.10.0/24</text>
+  <text x="660" y="354" text-anchor="middle" font-size="13" font-weight="bold" fill="#1e8449">VLAN 20 (개발팀) = 192.168.20.0/24</text>
+  <rect x="290" y="60" width="300" height="82" rx="10" fill="#1f4e79" stroke="#111" stroke-width="1.5"/>
+  <text x="440" y="84" text-anchor="middle" font-size="15" font-weight="bold" fill="#fff">L3 스위치</text>
+  <text x="365" y="108" text-anchor="middle" font-size="12" font-weight="bold" fill="#fff">192.168.10.1</text>
+  <text x="365" y="126" text-anchor="middle" font-size="11" fill="#c5d5e6">VLAN 10의 게이트웨이</text>
+  <text x="515" y="108" text-anchor="middle" font-size="12" font-weight="bold" fill="#fff">192.168.20.1</text>
+  <text x="515" y="126" text-anchor="middle" font-size="11" fill="#c5d5e6">VLAN 20의 게이트웨이</text>
+  <rect x="51" y="262" width="128" height="46" rx="7" fill="#fde2b8" stroke="#444" stroke-width="1.5"/>
+  <text x="115" y="282" text-anchor="middle" font-size="14" fill="#222">PC A</text>
+  <text x="115" y="299" text-anchor="middle" font-size="11" fill="#555">192.168.10.10</text>
+  <rect x="211" y="262" width="128" height="46" rx="7" fill="#fff" stroke="#444" stroke-width="1.5"/>
+  <text x="275" y="282" text-anchor="middle" font-size="14" fill="#222">PC B</text>
+  <text x="275" y="299" text-anchor="middle" font-size="11" fill="#555">192.168.10.20</text>
+  <rect x="521" y="262" width="128" height="46" rx="7" fill="#d5f5e3" stroke="#444" stroke-width="1.5"/>
+  <text x="585" y="282" text-anchor="middle" font-size="14" fill="#222">PC C</text>
+  <text x="585" y="299" text-anchor="middle" font-size="11" fill="#555">192.168.20.10</text>
+  <rect x="681" y="262" width="128" height="46" rx="7" fill="#fff" stroke="#444" stroke-width="1.5"/>
+  <text x="745" y="282" text-anchor="middle" font-size="14" fill="#222">PC D</text>
+  <text x="745" y="299" text-anchor="middle" font-size="11" fill="#555">192.168.20.20</text>
+  <path d="M182,276 L208,276" fill="none" stroke="#2980b9" stroke-width="3" marker-end="url(#aB)" marker-start="url(#sB)"/>
+  <text x="195" y="324" text-anchor="middle" font-size="12" font-weight="bold" fill="#1a5276">같은 VLAN: 바로 전달 (2계층)</text>
+  <path d="M115,259 L115,190 L365,190 L365,146" fill="none" stroke="#e67e22" stroke-width="3.5" marker-end="url(#aO)"/>
+  <path d="M515,144 L515,190 L585,190 L585,257" fill="none" stroke="#e67e22" stroke-width="3.5" marker-end="url(#aO)"/>
+  <path d="M368,152 C400,176 480,176 512,152" fill="none" stroke="#e67e22" stroke-width="2.5" stroke-dasharray="5,4"/>
+  <text x="232" y="182" text-anchor="middle" font-size="12" font-weight="bold" fill="#a04000">① PC A → 게이트웨이</text>
+  <text x="700" y="182" text-anchor="middle" font-size="12" font-weight="bold" fill="#a04000">② 게이트웨이 → PC C</text>
+  <text x="440" y="206" text-anchor="middle" font-size="12" font-weight="bold" fill="#a04000">다른 VLAN: 라우팅해서 전달 (3계층)</text>
+  <text x="440" y="392" text-anchor="middle" font-size="12" fill="#666">PC A는 서브넷 마스크(/24)로 PC C가 다른 네트워크임을 알고, 게이트웨이(192.168.10.1)로 보낸다</text>
+  <text x="440" y="412" text-anchor="middle" font-size="12" fill="#666">팀끼리 막고 싶으면 L3 스위치에서 이 길만 차단하면 된다</text>
+</svg>

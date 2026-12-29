@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 370" width="880" height="370" font-family="'Noto Sans CJK KR','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif">
+  <defs><marker id="aR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#c0392b"/></marker><marker id="sR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c0392b"/></marker></defs>
+  <rect width="880" height="370" fill="#ffffff"/>
+  <text x="440" y="30" text-anchor="middle" font-size="20" font-weight="bold" fill="#222">AS와 라우팅 프로토콜: 안에서는 IGP, 사이에서는 EGP</text>
+  <rect x="20" y="56" width="370" height="230" rx="12" fill="#ebf5fb" stroke="#2980b9" stroke-width="1.5" stroke-dasharray="6,4"/>
+  <text x="205" y="78" text-anchor="middle" font-size="14" font-weight="bold" fill="#1a5276">AS 100 (통신사 A)</text>
+  <rect x="490" y="56" width="370" height="230" rx="12" fill="#eafaf1" stroke="#27ae60" stroke-width="1.5" stroke-dasharray="6,4"/>
+  <text x="675" y="78" text-anchor="middle" font-size="14" font-weight="bold" fill="#1e8449">AS 200 (통신사 B)</text>
+  <line x1="90" y1="130" x2="90" y2="230" stroke="#2980b9" stroke-width="3"/>
+  <line x1="90" y1="130" x2="210" y2="180" stroke="#2980b9" stroke-width="3"/>
+  <line x1="90" y1="230" x2="210" y2="180" stroke="#2980b9" stroke-width="3"/>
+  <line x1="210" y1="180" x2="330" y2="180" stroke="#2980b9" stroke-width="3"/>
+  <line x1="550" y1="180" x2="670" y2="180" stroke="#27ae60" stroke-width="3"/>
+  <line x1="670" y1="180" x2="790" y2="130" stroke="#27ae60" stroke-width="3"/>
+  <line x1="670" y1="180" x2="790" y2="230" stroke="#27ae60" stroke-width="3"/>
+  <line x1="790" y1="130" x2="790" y2="230" stroke="#27ae60" stroke-width="3"/>
+  <path d="M371,180 L509,180" fill="none" stroke="#c0392b" stroke-width="4.5" marker-end="url(#aR)" marker-start="url(#sR)"/>
+  <rect x="55" y="112" width="70" height="36" rx="8" fill="#1f4e79" stroke="#111" stroke-width="1.5"/>
+  <text x="90" y="135" text-anchor="middle" font-size="14" font-weight="bold" fill="#fff">R1</text>
+  <rect x="55" y="212" width="70" height="36" rx="8" fill="#1f4e79" stroke="#111" stroke-width="1.5"/>
+  <text x="90" y="235" text-anchor="middle" font-size="14" font-weight="bold" fill="#fff">R2</text>
+  <rect x="175" y="162" width="70" height="36" rx="8" fill="#1f4e79" stroke="#111" stroke-width="1.5"/>
+  <text x="210" y="185" text-anchor="middle" font-size="14" font-weight="bold" fill="#fff">R3</text>
+  <rect x="295" y="162" width="70" height="36" rx="8" fill="#1f4e79" stroke="#111" stroke-width="1.5"/>
+  <text x="330" y="185" text-anchor="middle" font-size="14" font-weight="bold" fill="#fff">R4</text>
+  <rect x="515" y="162" width="70" height="36" rx="8" fill="#1f4e79" stroke="#111" stroke-width="1.5"/>
+  <text x="550" y="185" text-anchor="middle" font-size="14" font-weight="bold" fill="#fff">R5</text>
+  <rect x="635" y="162" width="70" height="36" rx="8" fill="#1f4e79" stroke="#111" stroke-width="1.5"/>
+  <text x="670" y="185" text-anchor="middle" font-size="14" font-weight="bold" fill="#fff">R6</text>
+  <rect x="755" y="112" width="70" height="36" rx="8" fill="#1f4e79" stroke="#111" stroke-width="1.5"/>
+  <text x="790" y="135" text-anchor="middle" font-size="14" font-weight="bold" fill="#fff">R7</text>
+  <rect x="755" y="212" width="70" height="36" rx="8" fill="#1f4e79" stroke="#111" stroke-width="1.5"/>
+  <text x="790" y="235" text-anchor="middle" font-size="14" font-weight="bold" fill="#fff">R8</text>
+  <text x="440" y="166" text-anchor="middle" font-size="17" font-weight="bold" fill="#922b21">BGP</text>
+  <text x="440" y="206" text-anchor="middle" font-size="12" fill="#922b21">AS와 AS 사이</text>
+  <text x="255" y="245" text-anchor="middle" font-size="14" font-weight="bold" fill="#1a5276">OSPF (IGP)</text>
+  <text x="255" y="264" text-anchor="middle" font-size="12" fill="#1a5276">AS 안에서 가장 빠른 길</text>
+  <text x="625" y="245" text-anchor="middle" font-size="14" font-weight="bold" fill="#1e8449">OSPF (IGP)</text>
+  <text x="625" y="264" text-anchor="middle" font-size="12" fill="#1e8449">AS 안에서 가장 빠른 길</text>
+  <text x="440" y="318" text-anchor="middle" font-size="12" fill="#666">IGP는 한 기관 안에서 빠른 길을 찾고, BGP는 계약과 정책까지 따져서 어느 AS를 거쳐 갈지 정한다</text>
+  <text x="440" y="338" text-anchor="middle" font-size="12" fill="#666">인터넷은 이런 AS 수만 개가 BGP로 이어진 네트워크다</text>
+</svg>

@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 400" width="880" height="400" font-family="'Noto Sans CJK KR','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif">
+  <defs><marker id="aO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#e67e22"/></marker><marker id="aG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#27ae60"/></marker><marker id="aB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2980b9"/></marker></defs>
+  <rect width="880" height="400" fill="#ffffff"/>
+  <text x="440" y="30" text-anchor="middle" font-size="20" font-weight="bold" fill="#222">분할과 재조립: 나눠 보내고, 순서대로 다시 합친다</text>
+  <text x="134" y="66" text-anchor="middle" font-size="15" font-weight="bold" fill="#222">① 나눈다</text>
+  <text x="134" y="84" text-anchor="middle" font-size="12" fill="#666">보내는 쪽</text>
+  <rect x="24" y="150" width="82" height="42" rx="0" fill="#fde2b8" stroke="#444" stroke-width="1.4"/>
+  <rect x="106" y="150" width="138" height="42" rx="0" fill="#fff7ea" stroke="#444" stroke-width="1.4"/>
+  <text x="65" y="168" text-anchor="middle" font-size="11.5" font-weight="bold" fill="#222">TCP 헤더</text>
+  <text x="65" y="184" text-anchor="middle" font-size="11.5" font-weight="bold" fill="#a04000">seq 1</text>
+  <text x="175" y="176" text-anchor="middle" font-size="12" fill="#222">1 ~ 1,000번</text>
+  <rect x="24" y="206" width="82" height="42" rx="0" fill="#fde2b8" stroke="#444" stroke-width="1.4"/>
+  <rect x="106" y="206" width="138" height="42" rx="0" fill="#eafaf1" stroke="#444" stroke-width="1.4"/>
+  <text x="65" y="224" text-anchor="middle" font-size="11.5" font-weight="bold" fill="#222">TCP 헤더</text>
+  <text x="65" y="240" text-anchor="middle" font-size="11.5" font-weight="bold" fill="#a04000">seq 1001</text>
+  <text x="175" y="232" text-anchor="middle" font-size="12" fill="#222">1,001 ~ 2,000번</text>
+  <rect x="24" y="262" width="82" height="42" rx="0" fill="#fde2b8" stroke="#444" stroke-width="1.4"/>
+  <rect x="106" y="262" width="138" height="42" rx="0" fill="#ebf5fb" stroke="#444" stroke-width="1.4"/>
+  <text x="65" y="280" text-anchor="middle" font-size="11.5" font-weight="bold" fill="#222">TCP 헤더</text>
+  <text x="65" y="296" text-anchor="middle" font-size="11.5" font-weight="bold" fill="#a04000">seq 2001</text>
+  <text x="175" y="288" text-anchor="middle" font-size="12" fill="#222">2,001 ~ 3,000번</text>
+  <text x="440" y="66" text-anchor="middle" font-size="15" font-weight="bold" fill="#222">② 도착한 순서</text>
+  <text x="440" y="84" text-anchor="middle" font-size="12" fill="#666">경로가 달라 뒤바뀔 수 있다</text>
+  <rect x="330" y="150" width="82" height="42" rx="0" fill="#fde2b8" stroke="#444" stroke-width="1.4"/>
+  <rect x="412" y="150" width="138" height="42" rx="0" fill="#fff7ea" stroke="#444" stroke-width="1.4"/>
+  <text x="371" y="168" text-anchor="middle" font-size="11.5" font-weight="bold" fill="#222">TCP 헤더</text>
+  <text x="371" y="184" text-anchor="middle" font-size="11.5" font-weight="bold" fill="#a04000">seq 1</text>
+  <text x="481" y="176" text-anchor="middle" font-size="12" fill="#222">1 ~ 1,000번</text>
+  <rect x="330" y="206" width="82" height="42" rx="0" fill="#fde2b8" stroke="#444" stroke-width="1.4"/>
+  <rect x="412" y="206" width="138" height="42" rx="0" fill="#ebf5fb" stroke="#444" stroke-width="1.4"/>
+  <text x="371" y="224" text-anchor="middle" font-size="11.5" font-weight="bold" fill="#222">TCP 헤더</text>
+  <text x="371" y="240" text-anchor="middle" font-size="11.5" font-weight="bold" fill="#a04000">seq 2001</text>
+  <text x="481" y="232" text-anchor="middle" font-size="12" fill="#222">2,001 ~ 3,000번</text>
+  <rect x="330" y="262" width="82" height="42" rx="0" fill="#fde2b8" stroke="#444" stroke-width="1.4"/>
+  <rect x="412" y="262" width="138" height="42" rx="0" fill="#eafaf1" stroke="#444" stroke-width="1.4"/>
+  <text x="371" y="280" text-anchor="middle" font-size="11.5" font-weight="bold" fill="#222">TCP 헤더</text>
+  <text x="371" y="296" text-anchor="middle" font-size="11.5" font-weight="bold" fill="#a04000">seq 1001</text>
+  <text x="481" y="288" text-anchor="middle" font-size="12" fill="#222">1,001 ~ 2,000번</text>
+  <text x="746" y="66" text-anchor="middle" font-size="15" font-weight="bold" fill="#222">③ 순서 번호대로 합친다</text>
+  <text x="746" y="84" text-anchor="middle" font-size="12" fill="#666">받는 쪽</text>
+  <rect x="636" y="150" width="82" height="42" rx="0" fill="#fde2b8" stroke="#444" stroke-width="1.4"/>
+  <rect x="718" y="150" width="138" height="42" rx="0" fill="#fff7ea" stroke="#444" stroke-width="1.4"/>
+  <text x="677" y="168" text-anchor="middle" font-size="11.5" font-weight="bold" fill="#222">TCP 헤더</text>
+  <text x="677" y="184" text-anchor="middle" font-size="11.5" font-weight="bold" fill="#a04000">seq 1</text>
+  <text x="787" y="176" text-anchor="middle" font-size="12" fill="#222">1 ~ 1,000번</text>
+  <rect x="636" y="206" width="82" height="42" rx="0" fill="#fde2b8" stroke="#444" stroke-width="1.4"/>
+  <rect x="718" y="206" width="138" height="42" rx="0" fill="#eafaf1" stroke="#444" stroke-width="1.4"/>
+  <text x="677" y="224" text-anchor="middle" font-size="11.5" font-weight="bold" fill="#222">TCP 헤더</text>
+  <text x="677" y="240" text-anchor="middle" font-size="11.5" font-weight="bold" fill="#a04000">seq 1001</text>
+  <text x="787" y="232" text-anchor="middle" font-size="12" fill="#222">1,001 ~ 2,000번</text>
+  <rect x="636" y="262" width="82" height="42" rx="0" fill="#fde2b8" stroke="#444" stroke-width="1.4"/>
+  <rect x="718" y="262" width="138" height="42" rx="0" fill="#ebf5fb" stroke="#444" stroke-width="1.4"/>
+  <text x="677" y="280" text-anchor="middle" font-size="11.5" font-weight="bold" fill="#222">TCP 헤더</text>
+  <text x="677" y="296" text-anchor="middle" font-size="11.5" font-weight="bold" fill="#a04000">seq 2001</text>
+  <text x="787" y="288" text-anchor="middle" font-size="12" fill="#222">2,001 ~ 3,000번</text>
+  <rect x="24" y="100" width="220" height="34" rx="7" fill="#dbe7f5" stroke="#444" stroke-width="1.5"/>
+  <text x="134" y="122" text-anchor="middle" font-size="13" font-weight="bold" fill="#222">데이터 3,000바이트</text>
+  <rect x="636" y="100" width="220" height="34" rx="7" fill="#dbe7f5" stroke="#444" stroke-width="1.5"/>
+  <text x="746" y="122" text-anchor="middle" font-size="13" font-weight="bold" fill="#222">데이터 3,000바이트</text>
+  <path d="M248,171 L326,171" fill="none" stroke="#e67e22" stroke-width="3" marker-end="url(#aO)"/>
+  <path d="M554,171 L632,171" fill="none" stroke="#e67e22" stroke-width="3" marker-end="url(#aO)"/>
+  <path d="M248,227 L326,283" fill="none" stroke="#27ae60" stroke-width="3" marker-end="url(#aG)"/>
+  <path d="M554,283 L632,227" fill="none" stroke="#27ae60" stroke-width="3" marker-end="url(#aG)"/>
+  <path d="M248,283 L326,227" fill="none" stroke="#2980b9" stroke-width="3" marker-end="url(#aB)"/>
+  <path d="M554,227 L632,283" fill="none" stroke="#2980b9" stroke-width="3" marker-end="url(#aB)"/>
+  <text x="440" y="338" text-anchor="middle" font-size="12" fill="#666">세그먼트(Segment) = TCP 헤더 + 데이터 한 조각. 순서 번호(seq)는 그 조각의 첫 바이트가 전체에서 몇 번째인지 나타낸다</text>
+  <text x="440" y="358" text-anchor="middle" font-size="12" fill="#666">보기 쉽게 1,000바이트로 나눈 예시다. 실제 이더넷에서는 한 조각이 보통 최대 1,460바이트다</text>
+  <text x="440" y="378" text-anchor="middle" font-size="12" fill="#666">(MTU 1,500 − IP 헤더 20 − TCP 헤더 20 = 1,460)</text>
+</svg>

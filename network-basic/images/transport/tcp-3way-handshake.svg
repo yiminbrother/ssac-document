@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 570" width="880" height="570" font-family="'Noto Sans CJK KR','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif">
+  <defs><marker id="aO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#e67e22"/></marker><marker id="aB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2980b9"/></marker><marker id="aG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#27ae60"/></marker></defs>
+  <rect width="880" height="570" fill="#ffffff"/>
+  <text x="440" y="30" text-anchor="middle" font-size="20" font-weight="bold" fill="#222">연결 맺기 (3-way Handshake)</text>
+  <line x1="220" y1="90" x2="220" y2="494" stroke="#999" stroke-width="2"/>
+  <rect x="135" y="50" width="170" height="40" rx="7" fill="#fde2b8" stroke="#444" stroke-width="1.5"/>
+  <text x="220" y="75" text-anchor="middle" font-size="15" font-weight="bold" fill="#222">클라이언트 (Client)</text>
+  <line x1="660" y1="90" x2="660" y2="494" stroke="#999" stroke-width="2"/>
+  <rect x="575" y="50" width="170" height="40" rx="7" fill="#d5f5e3" stroke="#444" stroke-width="1.5"/>
+  <text x="660" y="75" text-anchor="middle" font-size="15" font-weight="bold" fill="#222">서버 (Server)</text>
+  <path d="M223,138 L657,172" fill="none" stroke="#e67e22" stroke-width="3.5" marker-end="url(#aO)"/>
+  <rect x="290" y="117" width="300" height="76" rx="8" fill="#fef5e7" stroke="#e67e22" stroke-width="1.5"/>
+  <text x="440" y="140" text-anchor="middle" font-size="15" font-weight="bold" fill="#222">① 연결 요청 (SYN)</text>
+  <text x="440" y="160" text-anchor="middle" font-size="14" font-weight="bold" fill="#a04000">순서 번호(seq) = 100</text>
+  <text x="440" y="180" text-anchor="middle" font-size="12" fill="#555">"내 시작 번호는 100이야"</text>
+  <path d="M657,260 L223,294" fill="none" stroke="#27ae60" stroke-width="3.5" marker-end="url(#aG)"/>
+  <rect x="290" y="229" width="300" height="96" rx="8" fill="#eafaf1" stroke="#27ae60" stroke-width="1.5"/>
+  <text x="440" y="252" text-anchor="middle" font-size="15" font-weight="bold" fill="#222">② 연결 요청 + 확인 응답 (SYN + ACK)</text>
+  <text x="440" y="272" text-anchor="middle" font-size="14" font-weight="bold" fill="#1e8449">순서 번호(seq) = 300</text>
+  <text x="440" y="292" text-anchor="middle" font-size="14" font-weight="bold" fill="#1e8449">확인 응답 번호(ack) = 101</text>
+  <text x="440" y="312" text-anchor="middle" font-size="12" fill="#555">"내 시작 번호는 300, 다음엔 101을 보내 줘"</text>
+  <path d="M223,382 L657,416" fill="none" stroke="#e67e22" stroke-width="3.5" marker-end="url(#aO)"/>
+  <rect x="290" y="351" width="300" height="96" rx="8" fill="#fef5e7" stroke="#e67e22" stroke-width="1.5"/>
+  <text x="440" y="374" text-anchor="middle" font-size="15" font-weight="bold" fill="#222">③ 확인 응답 (ACK)</text>
+  <text x="440" y="394" text-anchor="middle" font-size="14" font-weight="bold" fill="#a04000">순서 번호(seq) = 101</text>
+  <text x="440" y="414" text-anchor="middle" font-size="14" font-weight="bold" fill="#a04000">확인 응답 번호(ack) = 301</text>
+  <text x="440" y="434" text-anchor="middle" font-size="12" fill="#555">"확인했어, 다음엔 301을 보내 줘"</text>
+  <text x="206" y="141" text-anchor="end" font-size="13" font-weight="bold" fill="#34495e">연결 요청 보냄</text>
+  <text x="206" y="158" text-anchor="end" font-size="11" fill="#777">SYN_SENT</text>
+  <text x="206" y="297" text-anchor="end" font-size="13" font-weight="bold" fill="#34495e">연결됨</text>
+  <text x="206" y="314" text-anchor="end" font-size="11" fill="#777">ESTABLISHED</text>
+  <text x="674" y="120.26" text-anchor="start" font-size="13" font-weight="bold" fill="#34495e">연결 대기</text>
+  <text x="674" y="137.26" text-anchor="start" font-size="11" fill="#777">LISTEN</text>
+  <text x="674" y="175" text-anchor="start" font-size="13" font-weight="bold" fill="#34495e">연결 요청 받음</text>
+  <text x="674" y="192" text-anchor="start" font-size="11" fill="#777">SYN_RECEIVED</text>
+  <text x="674" y="419" text-anchor="start" font-size="13" font-weight="bold" fill="#34495e">연결됨</text>
+  <text x="674" y="436" text-anchor="start" font-size="11" fill="#777">ESTABLISHED</text>
+  <text x="440" y="522" text-anchor="middle" font-size="12" fill="#666">확인 응답 번호(ack) = 받은 순서 번호(seq) + 1. 연결 요청(SYN)은 데이터가 없어도 번호를 1개 쓴다</text>
+  <text x="440" y="544" text-anchor="middle" font-size="12" fill="#666">시작 번호 100, 300은 예시이고, 실제로는 연결할 때마다 양쪽이 임의의 번호를 정한다</text>
+</svg>

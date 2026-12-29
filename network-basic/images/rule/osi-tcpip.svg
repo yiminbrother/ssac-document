@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 440" width="880" height="440" font-family="'Noto Sans CJK KR','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif">
+  <rect width="880" height="440" fill="#ffffff"/>
+  <text x="440" y="30" text-anchor="middle" font-size="20" font-weight="bold" fill="#222">OSI 7계층과 TCP/IP 4계층 비교</text>
+  <text x="170" y="66" text-anchor="middle" font-size="14" font-weight="bold" fill="#222">OSI 7계층 (설명용 모델)</text>
+  <text x="430" y="66" text-anchor="middle" font-size="14" font-weight="bold" fill="#222">TCP/IP 4계층 (실제 인터넷)</text>
+  <text x="710" y="66" text-anchor="middle" font-size="14" font-weight="bold" fill="#222">대표 프로토콜과 장비</text>
+  <rect x="50" y="78" width="240" height="44" rx="0" fill="#dbe7f5" stroke="#444" stroke-width="1.5"/>
+  <text x="130" y="105" text-anchor="middle" font-size="14" font-weight="bold" fill="#222">7 응용</text>
+  <text x="230" y="105" text-anchor="middle" font-size="12" fill="#666">Application</text>
+  <rect x="50" y="122" width="240" height="44" rx="0" fill="#dbe7f5" stroke="#444" stroke-width="1.5"/>
+  <text x="130" y="149" text-anchor="middle" font-size="14" font-weight="bold" fill="#222">6 표현</text>
+  <text x="230" y="149" text-anchor="middle" font-size="12" fill="#666">Presentation</text>
+  <rect x="50" y="166" width="240" height="44" rx="0" fill="#dbe7f5" stroke="#444" stroke-width="1.5"/>
+  <text x="130" y="193" text-anchor="middle" font-size="14" font-weight="bold" fill="#222">5 세션</text>
+  <text x="230" y="193" text-anchor="middle" font-size="12" fill="#666">Session</text>
+  <rect x="50" y="210" width="240" height="44" rx="0" fill="#fde2b8" stroke="#444" stroke-width="1.5"/>
+  <text x="130" y="237" text-anchor="middle" font-size="14" font-weight="bold" fill="#222">4 전송</text>
+  <text x="230" y="237" text-anchor="middle" font-size="12" fill="#666">Transport</text>
+  <rect x="50" y="254" width="240" height="44" rx="0" fill="#cdeccd" stroke="#444" stroke-width="1.5"/>
+  <text x="130" y="281" text-anchor="middle" font-size="14" font-weight="bold" fill="#222">3 네트워크</text>
+  <text x="230" y="281" text-anchor="middle" font-size="12" fill="#666">Network</text>
+  <rect x="50" y="298" width="240" height="44" rx="0" fill="#e2d4f0" stroke="#444" stroke-width="1.5"/>
+  <text x="130" y="325" text-anchor="middle" font-size="14" font-weight="bold" fill="#222">2 데이터링크</text>
+  <text x="230" y="325" text-anchor="middle" font-size="12" fill="#666">Data Link</text>
+  <rect x="50" y="342" width="240" height="44" rx="0" fill="#e2d4f0" stroke="#444" stroke-width="1.5"/>
+  <text x="130" y="369" text-anchor="middle" font-size="14" font-weight="bold" fill="#222">1 물리</text>
+  <text x="230" y="369" text-anchor="middle" font-size="12" fill="#666">Physical</text>
+  <path d="M290,78 L320,78 L320,210 L290,210 z" fill="#dbe7f5" opacity="0.45"/>
+  <rect x="320" y="78" width="220" height="132" rx="0" fill="#dbe7f5" stroke="#444" stroke-width="1.5"/>
+  <text x="430" y="142" text-anchor="middle" font-size="14" font-weight="bold" fill="#222">4 응용</text>
+  <text x="430" y="159" text-anchor="middle" font-size="12" fill="#666">Application</text>
+  <rect x="570" y="78" width="280" height="132" rx="0" fill="#fafafa" stroke="#bbb" stroke-width="1.2"/>
+  <text x="710" y="142" text-anchor="middle" font-size="13" fill="#222">HTTP, DNS, DHCP, SSH, TLS</text>
+  <text x="710" y="159" text-anchor="middle" font-size="12" fill="#666">PC, 서버</text>
+  <path d="M290,210 L320,210 L320,254 L290,254 z" fill="#fde2b8" opacity="0.45"/>
+  <rect x="320" y="210" width="220" height="44" rx="0" fill="#fde2b8" stroke="#444" stroke-width="1.5"/>
+  <text x="430" y="230" text-anchor="middle" font-size="14" font-weight="bold" fill="#222">3 전송</text>
+  <text x="430" y="247" text-anchor="middle" font-size="12" fill="#666">Transport</text>
+  <rect x="570" y="210" width="280" height="44" rx="0" fill="#fafafa" stroke="#bbb" stroke-width="1.2"/>
+  <text x="710" y="230" text-anchor="middle" font-size="13" fill="#222">TCP, UDP</text>
+  <text x="710" y="247" text-anchor="middle" font-size="12" fill="#666">L4 스위치</text>
+  <path d="M290,254 L320,254 L320,298 L290,298 z" fill="#cdeccd" opacity="0.45"/>
+  <rect x="320" y="254" width="220" height="44" rx="0" fill="#cdeccd" stroke="#444" stroke-width="1.5"/>
+  <text x="430" y="274" text-anchor="middle" font-size="14" font-weight="bold" fill="#222">2 인터넷</text>
+  <text x="430" y="291" text-anchor="middle" font-size="12" fill="#666">Internet</text>
+  <rect x="570" y="254" width="280" height="44" rx="0" fill="#fafafa" stroke="#bbb" stroke-width="1.2"/>
+  <text x="710" y="274" text-anchor="middle" font-size="13" fill="#222">IP, ICMP, ARP</text>
+  <text x="710" y="291" text-anchor="middle" font-size="12" fill="#666">라우터, L3 스위치</text>
+  <path d="M290,298 L320,298 L320,386 L290,386 z" fill="#e2d4f0" opacity="0.45"/>
+  <rect x="320" y="298" width="220" height="88" rx="0" fill="#e2d4f0" stroke="#444" stroke-width="1.5"/>
+  <text x="430" y="340" text-anchor="middle" font-size="14" font-weight="bold" fill="#222">1 네트워크 접근</text>
+  <text x="430" y="357" text-anchor="middle" font-size="12" fill="#666">Network Access</text>
+  <rect x="570" y="298" width="280" height="88" rx="0" fill="#fafafa" stroke="#bbb" stroke-width="1.2"/>
+  <text x="710" y="340" text-anchor="middle" font-size="13" fill="#222">이더넷(Ethernet), Wi-Fi</text>
+  <text x="710" y="357" text-anchor="middle" font-size="12" fill="#666">스위치, 무선 AP / 허브, 리피터</text>
+  <text x="440" y="412" text-anchor="middle" font-size="12" fill="#666">OSI의 응용·표현·세션(5~7계층)은 TCP/IP의 응용 계층 하나로, 물리·데이터링크(1~2계층)는 네트워크 접근 계층 하나로 묶인다</text>
+</svg>
